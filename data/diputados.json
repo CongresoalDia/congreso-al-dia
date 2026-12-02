@@ -1,9 +1,9 @@
 {
  "resumen": {
-  "actualizado": "2026-11-29T18:28",
+  "actualizado": "2026-12-02T07:30",
   "periodo": "2026-2030",
-  "sesiones": 102,
-  "votaciones": 1567,
+  "sesiones": 103,
+  "votaciones": 1580,
   "promedio_asistencia": 93.4,
   "promedio_votaciones": 84.7,
   "promedio_asistencia_ajustada": 98.7,
@@ -17,24 +17,24 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 2,
+   "sesiones": 103,
+   "asiste": 3,
    "inasistencias": 100,
    "falta_licencia": 100,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 0,
+   "votaciones": 1408,
+   "vota": 1,
    "dispensado": 0,
-   "no_vota": 1406,
-   "no_vota_presente": 2,
+   "no_vota": 1407,
+   "no_vota_presente": 3,
    "no_vota_licencia": 1404,
    "no_vota_trabajo": 0,
    "falta_excusada": 100,
    "no_vota_excusado": 1404,
-   "pct_asistencia": 2.0,
-   "pct_votaciones": 0.0,
+   "pct_asistencia": 2.9,
+   "pct_votaciones": 0.1,
    "pct_asistencia_ajustada": null,
    "pct_votaciones_ajustado": null,
    "motivos": {
@@ -661,6 +661,12 @@
      "sesion": 4859,
      "estado": "licencia",
      "motivo": "Licencia médica (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -670,15 +676,15 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 6,
+   "sesiones": 103,
+   "asiste": 7,
    "inasistencias": 96,
    "falta_licencia": 96,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 102,
+   "votaciones": 1408,
+   "vota": 104,
    "dispensado": 0,
    "no_vota": 1304,
    "no_vota_presente": 4,
@@ -686,10 +692,10 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 96,
    "no_vota_excusado": 1300,
-   "pct_asistencia": 5.9,
-   "pct_votaciones": 7.3,
+   "pct_asistencia": 6.8,
+   "pct_votaciones": 7.4,
    "pct_asistencia_ajustada": null,
-   "pct_votaciones_ajustado": 96.2,
+   "pct_votaciones_ajustado": 96.3,
    "motivos": {
     "Licencia médica (Art. 42)": 96
    },
@@ -1335,6 +1341,12 @@
      "sesion": 4859,
      "estado": "licencia",
      "motivo": "Licencia médica (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -1344,15 +1356,15 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "",
-   "sesiones": 102,
-   "asiste": 33,
+   "sesiones": 103,
+   "asiste": 34,
    "inasistencias": 69,
    "falta_licencia": 68,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 281,
+   "votaciones": 1408,
+   "vota": 283,
    "dispensado": 0,
    "no_vota": 1125,
    "no_vota_presente": 30,
@@ -1360,10 +1372,10 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 68,
    "no_vota_excusado": 1092,
-   "pct_asistencia": 32.4,
-   "pct_votaciones": 20.0,
+   "pct_asistencia": 33.0,
+   "pct_votaciones": 20.1,
    "pct_asistencia_ajustada": 97.1,
-   "pct_votaciones_ajustado": 89.5,
+   "pct_votaciones_ajustado": 89.6,
    "motivos": {
     "Licencia médica (Art. 42)": 46,
     "Permiso Parental (Art. 195 Cód. del Trabajo)": 22
@@ -2003,6 +2015,12 @@
      "sesion": 4859,
      "estado": "licencia",
      "motivo": "Permiso Parental (Art. 195 Cód. del Trabajo)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -2012,15 +2030,15 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 57,
+   "sesiones": 103,
+   "asiste": 58,
    "inasistencias": 45,
    "falta_licencia": 40,
    "falta_trabajo": 0,
    "falta_justificada": 3,
    "falta_sin_justificar": 2,
-   "votaciones": 1406,
-   "vota": 799,
+   "votaciones": 1408,
+   "vota": 801,
    "dispensado": 0,
    "no_vota": 607,
    "no_vota_presente": 214,
@@ -2028,9 +2046,9 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 43,
    "no_vota_excusado": 375,
-   "pct_asistencia": 55.9,
-   "pct_votaciones": 56.8,
-   "pct_asistencia_ajustada": 96.6,
+   "pct_asistencia": 56.3,
+   "pct_votaciones": 56.9,
+   "pct_asistencia_ajustada": 96.7,
    "pct_votaciones_ajustado": 77.5,
    "motivos": {
     "Licencia médica (Art. 42)": 40,
@@ -2678,6 +2696,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -2687,26 +2711,26 @@
    "partido": "RN",
    "partido_nombre": "Renovación Nacional",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 60,
+   "sesiones": 103,
+   "asiste": 61,
    "inasistencias": 42,
    "falta_licencia": 36,
    "falta_trabajo": 0,
    "falta_justificada": 4,
    "falta_sin_justificar": 2,
-   "votaciones": 1406,
-   "vota": 529,
+   "votaciones": 1408,
+   "vota": 530,
    "dispensado": 0,
-   "no_vota": 877,
-   "no_vota_presente": 27,
+   "no_vota": 878,
+   "no_vota_presente": 28,
    "no_vota_licencia": 813,
    "no_vota_trabajo": 0,
    "falta_excusada": 40,
    "no_vota_excusado": 838,
-   "pct_asistencia": 58.8,
+   "pct_asistencia": 59.2,
    "pct_votaciones": 37.6,
    "pct_asistencia_ajustada": 96.8,
-   "pct_votaciones_ajustado": 93.1,
+   "pct_votaciones_ajustado": 93.0,
    "motivos": {
     "Licencia médica (Art. 42)": 36,
     "Impedimento grave (Art. 42)": 4
@@ -3339,6 +3363,12 @@
      "sesion": 4859,
      "estado": "licencia",
      "motivo": "Licencia médica (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -3348,28 +3378,28 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Femenino",
-   "sesiones": 102,
+   "sesiones": 103,
    "asiste": 68,
-   "inasistencias": 34,
-   "falta_licencia": 18,
+   "inasistencias": 35,
+   "falta_licencia": 19,
    "falta_trabajo": 0,
    "falta_justificada": 6,
    "falta_sin_justificar": 10,
-   "votaciones": 1406,
+   "votaciones": 1408,
    "vota": 574,
    "dispensado": 0,
-   "no_vota": 832,
+   "no_vota": 834,
    "no_vota_presente": 109,
-   "no_vota_licencia": 422,
+   "no_vota_licencia": 424,
    "no_vota_trabajo": 0,
-   "falta_excusada": 24,
-   "no_vota_excusado": 553,
-   "pct_asistencia": 66.7,
+   "falta_excusada": 25,
+   "no_vota_excusado": 555,
+   "pct_asistencia": 66.0,
    "pct_votaciones": 40.8,
    "pct_asistencia_ajustada": 87.2,
    "pct_votaciones_ajustado": 67.3,
    "motivos": {
-    "Licencia médica (Art. 42)": 18,
+    "Licencia médica (Art. 42)": 19,
     "Impedimento grave (Art. 42)": 5,
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
    },
@@ -3384,8 +3414,8 @@
     {
      "estado": "licencia",
      "desde": "2026-11-12",
-     "hasta": "2026-11-25",
-     "sesiones": 7,
+     "hasta": "2026-11-30",
+     "sesiones": 8,
      "motivo": "Licencia médica (Art. 42)"
     }
    ],
@@ -4001,6 +4031,12 @@
      "sesion": 4859,
      "estado": "licencia",
      "motivo": "Licencia médica (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "licencia",
+     "motivo": "Licencia médica (Art. 42)"
     }
    ]
   },
@@ -4010,15 +4046,15 @@
    "partido": "PC",
    "partido_nombre": "Partido Comunista",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 68,
+   "sesiones": 103,
+   "asiste": 69,
    "inasistencias": 34,
    "falta_licencia": 13,
    "falta_trabajo": 0,
    "falta_justificada": 19,
    "falta_sin_justificar": 2,
-   "votaciones": 1406,
-   "vota": 604,
+   "votaciones": 1408,
+   "vota": 606,
    "dispensado": 0,
    "no_vota": 802,
    "no_vota_presente": 21,
@@ -4026,10 +4062,10 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 28,
    "no_vota_excusado": 736,
-   "pct_asistencia": 66.7,
+   "pct_asistencia": 67.0,
    "pct_votaciones": 43.0,
-   "pct_asistencia_ajustada": 91.9,
-   "pct_votaciones_ajustado": 90.1,
+   "pct_asistencia_ajustada": 92.0,
+   "pct_votaciones_ajustado": 90.2,
    "motivos": {
     "Impedimento grave (Art. 42)": 15,
     "Licencia médica (Art. 42)": 13,
@@ -4656,6 +4692,12 @@
      "sesion": 4859,
      "estado": "licencia",
      "motivo": "Licencia médica (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -4665,23 +4707,23 @@
    "partido": "PC",
    "partido_nombre": "Partido Comunista",
    "sexo": "",
-   "sesiones": 102,
-   "asiste": 78,
+   "sesiones": 103,
+   "asiste": 79,
    "inasistencias": 24,
    "falta_licencia": 13,
    "falta_trabajo": 0,
    "falta_justificada": 5,
    "falta_sin_justificar": 6,
-   "votaciones": 1406,
-   "vota": 1083,
+   "votaciones": 1408,
+   "vota": 1084,
    "dispensado": 0,
-   "no_vota": 323,
-   "no_vota_presente": 78,
+   "no_vota": 324,
+   "no_vota_presente": 79,
    "no_vota_licencia": 85,
    "no_vota_trabajo": 0,
    "falta_excusada": 18,
    "no_vota_excusado": 123,
-   "pct_asistencia": 76.5,
+   "pct_asistencia": 76.7,
    "pct_votaciones": 77.0,
    "pct_asistencia_ajustada": 92.9,
    "pct_votaciones_ajustado": 84.4,
@@ -5338,6 +5380,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -5347,15 +5395,15 @@
    "partido": "PNL",
    "partido_nombre": "Partido Nacional Libertario",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 82,
+   "sesiones": 103,
+   "asiste": 83,
    "inasistencias": 20,
    "falta_licencia": 7,
    "falta_trabajo": 0,
    "falta_justificada": 11,
    "falta_sin_justificar": 2,
-   "votaciones": 1406,
-   "vota": 858,
+   "votaciones": 1408,
+   "vota": 860,
    "dispensado": 0,
    "no_vota": 548,
    "no_vota_presente": 409,
@@ -5363,8 +5411,8 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 18,
    "no_vota_excusado": 109,
-   "pct_asistencia": 80.4,
-   "pct_votaciones": 61.0,
+   "pct_asistencia": 80.6,
+   "pct_votaciones": 61.1,
    "pct_asistencia_ajustada": 97.6,
    "pct_votaciones_ajustado": 66.2,
    "motivos": {
@@ -6000,6 +6048,12 @@
      "sesion": 4859,
      "estado": "justificada",
      "motivo": "Permiso por motivos particulares sin goce de Dieta (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -6009,24 +6063,24 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 82,
+   "sesiones": 103,
+   "asiste": 83,
    "inasistencias": 20,
    "falta_licencia": 15,
    "falta_trabajo": 4,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1164,
+   "votaciones": 1408,
+   "vota": 1165,
    "dispensado": 0,
-   "no_vota": 242,
-   "no_vota_presente": 74,
+   "no_vota": 243,
+   "no_vota_presente": 75,
    "no_vota_licencia": 134,
    "no_vota_trabajo": 26,
    "falta_excusada": 20,
    "no_vota_excusado": 168,
-   "pct_asistencia": 80.4,
-   "pct_votaciones": 82.8,
+   "pct_asistencia": 80.6,
+   "pct_votaciones": 82.7,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 94.0,
    "motivos": {
@@ -6669,6 +6723,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -6678,26 +6738,26 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Femenino",
-   "sesiones": 98,
-   "asiste": 81,
+   "sesiones": 99,
+   "asiste": 82,
    "inasistencias": 17,
    "falta_licencia": 4,
    "falta_trabajo": 0,
    "falta_justificada": 9,
    "falta_sin_justificar": 4,
-   "votaciones": 1406,
-   "vota": 797,
+   "votaciones": 1408,
+   "vota": 798,
    "dispensado": 0,
-   "no_vota": 609,
-   "no_vota_presente": 227,
+   "no_vota": 610,
+   "no_vota_presente": 228,
    "no_vota_licencia": 33,
    "no_vota_trabajo": 0,
    "falta_excusada": 11,
    "no_vota_excusado": 305,
-   "pct_asistencia": 82.7,
+   "pct_asistencia": 82.8,
    "pct_votaciones": 56.7,
-   "pct_asistencia_ajustada": 93.1,
-   "pct_votaciones_ajustado": 72.4,
+   "pct_asistencia_ajustada": 93.2,
+   "pct_votaciones_ajustado": 72.3,
    "motivos": {
     "Impedimento grave (Art. 42)": 7,
     "Licencia médica (Art. 42)": 4,
@@ -7307,6 +7367,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -7316,23 +7382,23 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 86,
+   "sesiones": 103,
+   "asiste": 87,
    "inasistencias": 16,
    "falta_licencia": 10,
    "falta_trabajo": 5,
    "falta_justificada": 0,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 638,
+   "votaciones": 1408,
+   "vota": 639,
    "dispensado": 0,
-   "no_vota": 768,
-   "no_vota_presente": 157,
+   "no_vota": 769,
+   "no_vota_presente": 158,
    "no_vota_licencia": 474,
    "no_vota_trabajo": 94,
    "falta_excusada": 15,
    "no_vota_excusado": 568,
-   "pct_asistencia": 84.3,
+   "pct_asistencia": 84.5,
    "pct_votaciones": 45.4,
    "pct_asistencia_ajustada": 98.9,
    "pct_votaciones_ajustado": 76.1,
@@ -7975,6 +8041,12 @@
      "sesion": 4859,
      "estado": "licencia",
      "motivo": "Licencia médica (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -7984,26 +8056,26 @@
    "partido": "FRVS",
    "partido_nombre": "Federación Regionalista Verde Social",
    "sexo": "Masculino",
-   "sesiones": 102,
+   "sesiones": 103,
    "asiste": 88,
-   "inasistencias": 14,
+   "inasistencias": 15,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 11,
-   "falta_sin_justificar": 3,
-   "votaciones": 1406,
+   "falta_sin_justificar": 4,
+   "votaciones": 1408,
    "vota": 778,
    "dispensado": 0,
-   "no_vota": 628,
+   "no_vota": 630,
    "no_vota_presente": 293,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 8,
    "no_vota_excusado": 46,
-   "pct_asistencia": 86.3,
+   "pct_asistencia": 85.4,
    "pct_votaciones": 55.3,
-   "pct_asistencia_ajustada": 93.6,
-   "pct_votaciones_ajustado": 57.2,
+   "pct_asistencia_ajustada": 92.6,
+   "pct_votaciones_ajustado": 57.1,
    "motivos": {
     "Impedimento grave (Art. 42)": 7,
     "Permiso especial Comités Parlamentarios": 3,
@@ -8622,6 +8694,12 @@
      "sesion": 4859,
      "estado": "justificada",
      "motivo": "Permiso especial Comités Parlamentarios"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "sin_justificar",
+     "motivo": null
     }
    ]
   },
@@ -8631,15 +8709,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 88,
+   "sesiones": 103,
+   "asiste": 89,
    "inasistencias": 14,
    "falta_licencia": 0,
    "falta_trabajo": 7,
    "falta_justificada": 6,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1162,
+   "votaciones": 1408,
+   "vota": 1164,
    "dispensado": 0,
    "no_vota": 244,
    "no_vota_presente": 53,
@@ -8647,8 +8725,8 @@
    "no_vota_trabajo": 98,
    "falta_excusada": 10,
    "no_vota_excusado": 125,
-   "pct_asistencia": 86.3,
-   "pct_votaciones": 82.6,
+   "pct_asistencia": 86.4,
+   "pct_votaciones": 82.7,
    "pct_asistencia_ajustada": 95.7,
    "pct_votaciones_ajustado": 90.7,
    "motivos": {
@@ -9284,6 +9362,12 @@
      "sesion": 4859,
      "estado": "justificada",
      "motivo": "Permiso especial Comités Parlamentarios"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -9293,15 +9377,15 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 88,
+   "sesiones": 103,
+   "asiste": 89,
    "inasistencias": 14,
    "falta_licencia": 4,
    "falta_trabajo": 2,
    "falta_justificada": 8,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1192,
+   "votaciones": 1408,
+   "vota": 1194,
    "dispensado": 0,
    "no_vota": 214,
    "no_vota_presente": 94,
@@ -9309,7 +9393,7 @@
    "no_vota_trabajo": 12,
    "falta_excusada": 14,
    "no_vota_excusado": 120,
-   "pct_asistencia": 86.3,
+   "pct_asistencia": 86.4,
    "pct_votaciones": 84.8,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 92.7,
@@ -9955,6 +10039,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -9964,15 +10054,15 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 89,
+   "sesiones": 103,
+   "asiste": 90,
    "inasistencias": 13,
    "falta_licencia": 0,
    "falta_trabajo": 6,
    "falta_justificada": 7,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 769,
+   "votaciones": 1408,
+   "vota": 771,
    "dispensado": 0,
    "no_vota": 637,
    "no_vota_presente": 454,
@@ -9980,10 +10070,10 @@
    "no_vota_trabajo": 77,
    "falta_excusada": 9,
    "no_vota_excusado": 156,
-   "pct_asistencia": 87.3,
-   "pct_votaciones": 54.7,
+   "pct_asistencia": 87.4,
+   "pct_votaciones": 54.8,
    "pct_asistencia_ajustada": 95.7,
-   "pct_votaciones_ajustado": 61.5,
+   "pct_votaciones_ajustado": 61.6,
    "motivos": {
     "Permiso especial Comités Parlamentarios": 4,
     "Misión oficial con aviso de salida del país (Art. 37)": 3,
@@ -10626,6 +10716,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -10635,15 +10731,15 @@
    "partido": "PNL",
    "partido_nombre": "Partido Nacional Libertario",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 89,
+   "sesiones": 103,
+   "asiste": 90,
    "inasistencias": 13,
    "falta_licencia": 5,
    "falta_trabajo": 0,
    "falta_justificada": 8,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1054,
+   "votaciones": 1408,
+   "vota": 1056,
    "dispensado": 0,
    "no_vota": 352,
    "no_vota_presente": 221,
@@ -10651,7 +10747,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 13,
    "no_vota_excusado": 131,
-   "pct_asistencia": 87.3,
+   "pct_asistencia": 87.4,
    "pct_votaciones": 75.0,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 82.7,
@@ -11288,652 +11384,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
-    }
-   ]
-  },
-  {
-   "id": 1240,
-   "nombre": "Zandra Parisi Fernández",
-   "partido": "PDG",
-   "partido_nombre": "Partido de la Gente",
-   "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 90,
-   "inasistencias": 12,
-   "falta_licencia": 0,
-   "falta_trabajo": 0,
-   "falta_justificada": 12,
-   "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1153,
-   "dispensado": 0,
-   "no_vota": 253,
-   "no_vota_presente": 104,
-   "no_vota_licencia": 0,
-   "no_vota_trabajo": 0,
-   "falta_excusada": 9,
-   "no_vota_excusado": 101,
-   "pct_asistencia": 88.2,
-   "pct_votaciones": 82.0,
-   "pct_asistencia_ajustada": 96.8,
-   "pct_votaciones_ajustado": 88.4,
-   "motivos": {
-    "Impedimento grave (Art. 42)": 9,
-    "Permiso especial Comités Parlamentarios": 3
-   },
-   "periodos": [],
-   "historial": [
-    {
-     "fecha": "2026-03-11",
-     "sesion": 4755,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-17",
-     "sesion": 4756,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-18",
-     "sesion": 4757,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-23",
-     "sesion": 4758,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-24",
-     "sesion": 4759,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-24",
-     "sesion": 4760,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-25",
-     "sesion": 4761,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-25",
-     "sesion": 4762,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-06",
-     "sesion": 4763,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-07",
-     "sesion": 4764,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-08",
-     "sesion": 4765,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-13",
-     "sesion": 4766,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-14",
-     "sesion": 4767,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-15",
-     "sesion": 4768,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-20",
-     "sesion": 4769,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-21",
-     "sesion": 4770,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-22",
-     "sesion": 4771,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-04",
-     "sesion": 4772,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-05",
-     "sesion": 4773,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-05",
-     "sesion": 4774,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-06",
-     "sesion": 4775,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-11",
-     "sesion": 4776,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-12",
-     "sesion": 4777,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-12",
-     "sesion": 4778,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-13",
-     "sesion": 4779,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-18",
-     "sesion": 4780,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-19",
-     "sesion": 4781,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-20",
-     "sesion": 4782,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-01",
-     "sesion": 4785,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-02",
-     "sesion": 4783,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-03",
-     "sesion": 4784,
-     "estado": "justificada",
-     "motivo": "Impedimento grave (Art. 42)"
-    },
-    {
-     "fecha": "2026-06-08",
-     "sesion": 4786,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-09",
-     "sesion": 4787,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-10",
-     "sesion": 4788,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-15",
-     "sesion": 4789,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-16",
-     "sesion": 4790,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-17",
-     "sesion": 4791,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-22",
-     "sesion": 4792,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-23",
-     "sesion": 4793,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-24",
-     "sesion": 4794,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-06",
-     "sesion": 4795,
-     "estado": "justificada",
-     "motivo": "Permiso especial Comités Parlamentarios"
-    },
-    {
-     "fecha": "2026-07-07",
-     "sesion": 4796,
-     "estado": "justificada",
-     "motivo": "Permiso especial Comités Parlamentarios"
-    },
-    {
-     "fecha": "2026-07-08",
-     "sesion": 4797,
-     "estado": "justificada",
-     "motivo": "Permiso especial Comités Parlamentarios"
-    },
-    {
-     "fecha": "2026-07-13",
-     "sesion": 4798,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-14",
-     "sesion": 4799,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-15",
-     "sesion": 4800,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-15",
-     "sesion": 4805,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-20",
-     "sesion": 4801,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-21",
-     "sesion": 4802,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-22",
-     "sesion": 4803,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-22",
-     "sesion": 4804,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-03",
-     "sesion": 4806,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-04",
-     "sesion": 4807,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-04",
-     "sesion": 4808,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-05",
-     "sesion": 4809,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-10",
-     "sesion": 4810,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-11",
-     "sesion": 4811,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-11",
-     "sesion": 4812,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-12",
-     "sesion": 4813,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-17",
-     "sesion": 4814,
-     "estado": "justificada",
-     "motivo": "Impedimento grave (Art. 42)"
-    },
-    {
-     "fecha": "2026-08-18",
-     "sesion": 4815,
-     "estado": "justificada",
-     "motivo": "Impedimento grave (Art. 42)"
-    },
-    {
-     "fecha": "2026-08-18",
-     "sesion": 4816,
-     "estado": "justificada",
-     "motivo": "Impedimento grave (Art. 42)"
-    },
-    {
-     "fecha": "2026-08-19",
-     "sesion": 4817,
-     "estado": "justificada",
-     "motivo": "Impedimento grave (Art. 42)"
-    },
-    {
-     "fecha": "2026-08-31",
-     "sesion": 4818,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-01",
-     "sesion": 4819,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-02",
-     "sesion": 4820,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-07",
-     "sesion": 4821,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-08",
-     "sesion": 4822,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-09",
-     "sesion": 4823,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-21",
-     "sesion": 4824,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-22",
-     "sesion": 4825,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-22",
-     "sesion": 4826,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-23",
-     "sesion": 4827,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-28",
-     "sesion": 4828,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-29",
-     "sesion": 4832,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-30",
-     "sesion": 4833,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-05",
-     "sesion": 4834,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-06",
-     "sesion": 4835,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-06",
-     "sesion": 4836,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-07",
-     "sesion": 4837,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-19",
-     "sesion": 4838,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-20",
-     "sesion": 4839,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-21",
-     "sesion": 4840,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-26",
-     "sesion": 4841,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-27",
-     "sesion": 4842,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-27",
-     "sesion": 4843,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-28",
-     "sesion": 4844,
-     "estado": "asiste",
-     "motivo": null
     },
     {
-     "fecha": "2026-10-28",
-     "sesion": 4845,
+     "fecha": "2026-11-30",
+     "sesion": 4860,
      "estado": "asiste",
      "motivo": null
-    },
-    {
-     "fecha": "2026-11-02",
-     "sesion": 4846,
-     "estado": "justificada",
-     "motivo": "Impedimento grave (Art. 42)"
-    },
-    {
-     "fecha": "2026-11-03",
-     "sesion": 4847,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-04",
-     "sesion": 4848,
-     "estado": "justificada",
-     "motivo": "Impedimento grave (Art. 42)"
-    },
-    {
-     "fecha": "2026-11-09",
-     "sesion": 4849,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-09",
-     "sesion": 4850,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-10",
-     "sesion": 4851,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-11",
-     "sesion": 4852,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-12",
-     "sesion": 4853,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-16",
-     "sesion": 4854,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-17",
-     "sesion": 4855,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-18",
-     "sesion": 4856,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-23",
-     "sesion": 4857,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-24",
-     "sesion": 4858,
-     "estado": "justificada",
-     "motivo": "Impedimento grave (Art. 42)"
-    },
-    {
-     "fecha": "2026-11-25",
-     "sesion": 4859,
-     "estado": "justificada",
-     "motivo": "Impedimento grave (Art. 42)"
     }
    ]
   },
@@ -11943,15 +11399,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 90,
+   "sesiones": 103,
+   "asiste": 91,
    "inasistencias": 12,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 11,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1183,
+   "votaciones": 1408,
+   "vota": 1185,
    "dispensado": 0,
    "no_vota": 223,
    "no_vota_presente": 102,
@@ -11959,9 +11415,9 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 7,
    "no_vota_excusado": 57,
-   "pct_asistencia": 88.2,
-   "pct_votaciones": 84.1,
-   "pct_asistencia_ajustada": 94.7,
+   "pct_asistencia": 88.3,
+   "pct_votaciones": 84.2,
+   "pct_asistencia_ajustada": 94.8,
    "pct_votaciones_ajustado": 87.7,
    "motivos": {
     "Impedimento grave (Art. 42)": 5,
@@ -12581,6 +12037,658 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
+    }
+   ]
+  },
+  {
+   "id": 1240,
+   "nombre": "Zandra Parisi Fernández",
+   "partido": "PDG",
+   "partido_nombre": "Partido de la Gente",
+   "sexo": "Femenino",
+   "sesiones": 102,
+   "asiste": 91,
+   "inasistencias": 11,
+   "falta_licencia": 0,
+   "falta_trabajo": 0,
+   "falta_justificada": 11,
+   "falta_sin_justificar": 0,
+   "votaciones": 1408,
+   "vota": 1155,
+   "dispensado": 0,
+   "no_vota": 253,
+   "no_vota_presente": 104,
+   "no_vota_licencia": 0,
+   "no_vota_trabajo": 0,
+   "falta_excusada": 8,
+   "no_vota_excusado": 92,
+   "pct_asistencia": 89.2,
+   "pct_votaciones": 82.0,
+   "pct_asistencia_ajustada": 96.8,
+   "pct_votaciones_ajustado": 87.8,
+   "motivos": {
+    "Impedimento grave (Art. 42)": 8,
+    "Permiso especial Comités Parlamentarios": 3
+   },
+   "periodos": [],
+   "historial": [
+    {
+     "fecha": "2026-03-11",
+     "sesion": 4755,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-17",
+     "sesion": 4756,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-18",
+     "sesion": 4757,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-23",
+     "sesion": 4758,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-24",
+     "sesion": 4759,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-24",
+     "sesion": 4760,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-25",
+     "sesion": 4761,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-25",
+     "sesion": 4762,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-06",
+     "sesion": 4763,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-07",
+     "sesion": 4764,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-08",
+     "sesion": 4765,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-13",
+     "sesion": 4766,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-14",
+     "sesion": 4767,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-15",
+     "sesion": 4768,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-20",
+     "sesion": 4769,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-21",
+     "sesion": 4770,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-22",
+     "sesion": 4771,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-04",
+     "sesion": 4772,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-05",
+     "sesion": 4773,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-05",
+     "sesion": 4774,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-06",
+     "sesion": 4775,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-11",
+     "sesion": 4776,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-12",
+     "sesion": 4777,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-12",
+     "sesion": 4778,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-13",
+     "sesion": 4779,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-18",
+     "sesion": 4780,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-19",
+     "sesion": 4781,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-20",
+     "sesion": 4782,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-01",
+     "sesion": 4785,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-02",
+     "sesion": 4783,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-03",
+     "sesion": 4784,
+     "estado": "justificada",
+     "motivo": "Impedimento grave (Art. 42)"
+    },
+    {
+     "fecha": "2026-06-08",
+     "sesion": 4786,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-09",
+     "sesion": 4787,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-10",
+     "sesion": 4788,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-15",
+     "sesion": 4789,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-16",
+     "sesion": 4790,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-17",
+     "sesion": 4791,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-22",
+     "sesion": 4792,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-23",
+     "sesion": 4793,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-24",
+     "sesion": 4794,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-06",
+     "sesion": 4795,
+     "estado": "justificada",
+     "motivo": "Permiso especial Comités Parlamentarios"
+    },
+    {
+     "fecha": "2026-07-07",
+     "sesion": 4796,
+     "estado": "justificada",
+     "motivo": "Permiso especial Comités Parlamentarios"
+    },
+    {
+     "fecha": "2026-07-08",
+     "sesion": 4797,
+     "estado": "justificada",
+     "motivo": "Permiso especial Comités Parlamentarios"
+    },
+    {
+     "fecha": "2026-07-13",
+     "sesion": 4798,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-14",
+     "sesion": 4799,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-15",
+     "sesion": 4800,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-15",
+     "sesion": 4805,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-20",
+     "sesion": 4801,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-21",
+     "sesion": 4802,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-22",
+     "sesion": 4803,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-22",
+     "sesion": 4804,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-03",
+     "sesion": 4806,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-04",
+     "sesion": 4807,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-04",
+     "sesion": 4808,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-05",
+     "sesion": 4809,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-10",
+     "sesion": 4810,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-11",
+     "sesion": 4811,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-11",
+     "sesion": 4812,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-12",
+     "sesion": 4813,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-17",
+     "sesion": 4814,
+     "estado": "justificada",
+     "motivo": "Impedimento grave (Art. 42)"
+    },
+    {
+     "fecha": "2026-08-18",
+     "sesion": 4815,
+     "estado": "justificada",
+     "motivo": "Impedimento grave (Art. 42)"
+    },
+    {
+     "fecha": "2026-08-18",
+     "sesion": 4816,
+     "estado": "justificada",
+     "motivo": "Impedimento grave (Art. 42)"
+    },
+    {
+     "fecha": "2026-08-19",
+     "sesion": 4817,
+     "estado": "justificada",
+     "motivo": "Impedimento grave (Art. 42)"
+    },
+    {
+     "fecha": "2026-08-31",
+     "sesion": 4818,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-01",
+     "sesion": 4819,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-02",
+     "sesion": 4820,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-07",
+     "sesion": 4821,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-08",
+     "sesion": 4822,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-09",
+     "sesion": 4823,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-21",
+     "sesion": 4824,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-22",
+     "sesion": 4825,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-22",
+     "sesion": 4826,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-23",
+     "sesion": 4827,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-28",
+     "sesion": 4828,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-29",
+     "sesion": 4832,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-30",
+     "sesion": 4833,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-05",
+     "sesion": 4834,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-06",
+     "sesion": 4835,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-06",
+     "sesion": 4836,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-07",
+     "sesion": 4837,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-19",
+     "sesion": 4838,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-20",
+     "sesion": 4839,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-21",
+     "sesion": 4840,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-26",
+     "sesion": 4841,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-27",
+     "sesion": 4842,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-27",
+     "sesion": 4843,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-28",
+     "sesion": 4844,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-28",
+     "sesion": 4845,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-02",
+     "sesion": 4846,
+     "estado": "justificada",
+     "motivo": "Impedimento grave (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-03",
+     "sesion": 4847,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-04",
+     "sesion": 4848,
+     "estado": "justificada",
+     "motivo": "Impedimento grave (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-09",
+     "sesion": 4849,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-09",
+     "sesion": 4850,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-10",
+     "sesion": 4851,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-11",
+     "sesion": 4852,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-12",
+     "sesion": 4853,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-16",
+     "sesion": 4854,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-17",
+     "sesion": 4855,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-18",
+     "sesion": 4856,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-23",
+     "sesion": 4857,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-24",
+     "sesion": 4858,
+     "estado": "justificada",
+     "motivo": "Impedimento grave (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -12590,15 +12698,15 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 91,
+   "sesiones": 103,
+   "asiste": 92,
    "inasistencias": 11,
    "falta_licencia": 0,
    "falta_trabajo": 5,
    "falta_justificada": 5,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 834,
+   "votaciones": 1408,
+   "vota": 836,
    "dispensado": 0,
    "no_vota": 572,
    "no_vota_presente": 94,
@@ -12606,10 +12714,10 @@
    "no_vota_trabajo": 53,
    "falta_excusada": 5,
    "no_vota_excusado": 53,
-   "pct_asistencia": 89.2,
-   "pct_votaciones": 59.3,
-   "pct_asistencia_ajustada": 93.8,
-   "pct_votaciones_ajustado": 61.6,
+   "pct_asistencia": 89.3,
+   "pct_votaciones": 59.4,
+   "pct_asistencia_ajustada": 93.9,
+   "pct_votaciones_ajustado": 61.7,
    "motivos": {
     "Permiso especial Comités Parlamentarios": 5,
     "Misión oficial con aviso de salida del país (Art. 37)": 5
@@ -13235,6 +13343,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -13244,15 +13358,15 @@
    "partido": "PAH",
    "partido_nombre": "Partido Acción Humanista",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 91,
+   "sesiones": 103,
+   "asiste": 92,
    "inasistencias": 11,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 11,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1256,
+   "votaciones": 1408,
+   "vota": 1258,
    "dispensado": 0,
    "no_vota": 150,
    "no_vota_presente": 51,
@@ -13260,7 +13374,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 4,
    "no_vota_excusado": 36,
-   "pct_asistencia": 89.2,
+   "pct_asistencia": 89.3,
    "pct_votaciones": 89.3,
    "pct_asistencia_ajustada": 92.9,
    "pct_votaciones_ajustado": 91.7,
@@ -13881,6 +13995,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -13890,15 +14010,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 92,
+   "sesiones": 103,
+   "asiste": 93,
    "inasistencias": 10,
    "falta_licencia": 7,
    "falta_trabajo": 0,
    "falta_justificada": 3,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1180,
+   "votaciones": 1408,
+   "vota": 1182,
    "dispensado": 0,
    "no_vota": 226,
    "no_vota_presente": 125,
@@ -13906,9 +14026,9 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 7,
    "no_vota_excusado": 53,
-   "pct_asistencia": 90.2,
+   "pct_asistencia": 90.3,
    "pct_votaciones": 83.9,
-   "pct_asistencia_ajustada": 96.8,
+   "pct_asistencia_ajustada": 96.9,
    "pct_votaciones_ajustado": 87.2,
    "motivos": {
     "Licencia médica (Art. 42)": 7,
@@ -14542,6 +14662,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -14551,26 +14677,26 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 92,
+   "sesiones": 103,
+   "asiste": 93,
    "inasistencias": 10,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 9,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1202,
+   "votaciones": 1408,
+   "vota": 1203,
    "dispensado": 0,
-   "no_vota": 204,
-   "no_vota_presente": 103,
+   "no_vota": 205,
+   "no_vota_presente": 104,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 9,
    "no_vota_excusado": 92,
-   "pct_asistencia": 90.2,
-   "pct_votaciones": 85.5,
+   "pct_asistencia": 90.3,
+   "pct_votaciones": 85.4,
    "pct_asistencia_ajustada": 98.9,
-   "pct_votaciones_ajustado": 91.5,
+   "pct_votaciones_ajustado": 91.4,
    "motivos": {
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 5,
     "Impedimento grave (Art. 42)": 4
@@ -15188,6 +15314,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -15197,15 +15329,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 92,
+   "sesiones": 103,
+   "asiste": 93,
    "inasistencias": 10,
    "falta_licencia": 0,
    "falta_trabajo": 9,
    "falta_justificada": 0,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1267,
+   "votaciones": 1408,
+   "vota": 1269,
    "dispensado": 1,
    "no_vota": 138,
    "no_vota_presente": 51,
@@ -15213,7 +15345,7 @@
    "no_vota_trabajo": 78,
    "falta_excusada": 9,
    "no_vota_excusado": 78,
-   "pct_asistencia": 90.2,
+   "pct_asistencia": 90.3,
    "pct_votaciones": 90.2,
    "pct_asistencia_ajustada": 98.9,
    "pct_votaciones_ajustado": 95.5,
@@ -15857,6 +15989,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -15866,15 +16004,15 @@
    "partido": "PPD",
    "partido_nombre": "Partido Por la Democracia",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 93,
+   "sesiones": 103,
+   "asiste": 94,
    "inasistencias": 9,
    "falta_licencia": 0,
    "falta_trabajo": 4,
    "falta_justificada": 5,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 874,
+   "votaciones": 1408,
+   "vota": 876,
    "dispensado": 0,
    "no_vota": 532,
    "no_vota_presente": 410,
@@ -15882,10 +16020,10 @@
    "no_vota_trabajo": 26,
    "falta_excusada": 5,
    "no_vota_excusado": 88,
-   "pct_asistencia": 91.2,
+   "pct_asistencia": 91.3,
    "pct_votaciones": 62.2,
    "pct_asistencia_ajustada": 95.9,
-   "pct_votaciones_ajustado": 66.3,
+   "pct_votaciones_ajustado": 66.4,
    "motivos": {
     "Permiso especial Comités Parlamentarios": 4,
     "Misión oficial con aviso de salida del país (Art. 37)": 4,
@@ -16512,6 +16650,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -16521,15 +16665,15 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 93,
+   "sesiones": 103,
+   "asiste": 94,
    "inasistencias": 9,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 9,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1113,
+   "votaciones": 1408,
+   "vota": 1115,
    "dispensado": 0,
    "no_vota": 293,
    "no_vota_presente": 156,
@@ -16537,7 +16681,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 9,
    "no_vota_excusado": 137,
-   "pct_asistencia": 91.2,
+   "pct_asistencia": 91.3,
    "pct_votaciones": 79.2,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 87.7,
@@ -17157,6 +17301,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -17166,15 +17316,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 93,
+   "sesiones": 103,
+   "asiste": 94,
    "inasistencias": 9,
    "falta_licencia": 0,
    "falta_trabajo": 1,
    "falta_justificada": 6,
    "falta_sin_justificar": 2,
-   "votaciones": 1406,
-   "vota": 1156,
+   "votaciones": 1408,
+   "vota": 1158,
    "dispensado": 0,
    "no_vota": 250,
    "no_vota_presente": 160,
@@ -17182,7 +17332,7 @@
    "no_vota_trabajo": 15,
    "falta_excusada": 7,
    "no_vota_excusado": 82,
-   "pct_asistencia": 91.2,
+   "pct_asistencia": 91.3,
    "pct_votaciones": 82.2,
    "pct_asistencia_ajustada": 97.9,
    "pct_votaciones_ajustado": 87.3,
@@ -17812,6 +17962,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -17821,26 +17977,26 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 94,
+   "sesiones": 103,
+   "asiste": 95,
    "inasistencias": 8,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 8,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1019,
+   "votaciones": 1408,
+   "vota": 1020,
    "dispensado": 0,
-   "no_vota": 387,
-   "no_vota_presente": 306,
+   "no_vota": 388,
+   "no_vota_presente": 307,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 0,
    "no_vota_excusado": 0,
    "pct_asistencia": 92.2,
-   "pct_votaciones": 72.5,
+   "pct_votaciones": 72.4,
    "pct_asistencia_ajustada": 92.2,
-   "pct_votaciones_ajustado": 72.5,
+   "pct_votaciones_ajustado": 72.4,
    "motivos": {
     "Permiso especial Comités Parlamentarios": 5,
     "Acuerdo de Comités Parlamentarios": 3
@@ -18458,6 +18614,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -18467,15 +18629,15 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 94,
+   "sesiones": 103,
+   "asiste": 95,
    "inasistencias": 8,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 3,
    "falta_sin_justificar": 5,
-   "votaciones": 1406,
-   "vota": 1114,
+   "votaciones": 1408,
+   "vota": 1116,
    "dispensado": 0,
    "no_vota": 292,
    "no_vota_presente": 208,
@@ -18484,9 +18646,9 @@
    "falta_excusada": 0,
    "no_vota_excusado": 0,
    "pct_asistencia": 92.2,
-   "pct_votaciones": 79.2,
+   "pct_votaciones": 79.3,
    "pct_asistencia_ajustada": 92.2,
-   "pct_votaciones_ajustado": 79.2,
+   "pct_votaciones_ajustado": 79.3,
    "motivos": {
     "Permiso especial Comités Parlamentarios": 3
    },
@@ -19103,6 +19265,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -19112,15 +19280,15 @@
    "partido": "PS",
    "partido_nombre": "Partido Socialista",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 94,
+   "sesiones": 103,
+   "asiste": 95,
    "inasistencias": 8,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 8,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1130,
+   "votaciones": 1408,
+   "vota": 1132,
    "dispensado": 0,
    "no_vota": 276,
    "no_vota_presente": 231,
@@ -19748,6 +19916,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -19757,18 +19931,18 @@
    "partido": "RN",
    "partido_nombre": "Renovación Nacional",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 94,
+   "sesiones": 103,
+   "asiste": 95,
    "inasistencias": 8,
    "falta_licencia": 0,
    "falta_trabajo": 2,
    "falta_justificada": 6,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1151,
+   "votaciones": 1408,
+   "vota": 1152,
    "dispensado": 20,
-   "no_vota": 235,
-   "no_vota_presente": 169,
+   "no_vota": 236,
+   "no_vota_presente": 170,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 16,
    "falta_excusada": 5,
@@ -19776,7 +19950,7 @@
    "pct_asistencia": 92.2,
    "pct_votaciones": 83.0,
    "pct_asistencia_ajustada": 96.9,
-   "pct_votaciones_ajustado": 85.1,
+   "pct_votaciones_ajustado": 85.0,
    "motivos": {
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3,
     "Acuerdo de Comités Parlamentarios": 3,
@@ -20403,6 +20577,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -20412,15 +20592,15 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 94,
+   "sesiones": 103,
+   "asiste": 95,
    "inasistencias": 8,
    "falta_licencia": 0,
    "falta_trabajo": 8,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1207,
+   "votaciones": 1408,
+   "vota": 1209,
    "dispensado": 0,
    "no_vota": 199,
    "no_vota_presente": 151,
@@ -20429,7 +20609,7 @@
    "falta_excusada": 8,
    "no_vota_excusado": 48,
    "pct_asistencia": 92.2,
-   "pct_votaciones": 85.8,
+   "pct_votaciones": 85.9,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 88.9,
    "motivos": {
@@ -21063,6 +21243,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -21072,15 +21258,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 94,
+   "sesiones": 103,
+   "asiste": 95,
    "inasistencias": 8,
    "falta_licencia": 3,
    "falta_trabajo": 0,
    "falta_justificada": 4,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1272,
+   "votaciones": 1408,
+   "vota": 1274,
    "dispensado": 0,
    "no_vota": 134,
    "no_vota_presente": 81,
@@ -21090,7 +21276,7 @@
    "no_vota_excusado": 50,
    "pct_asistencia": 92.2,
    "pct_votaciones": 90.5,
-   "pct_asistencia_ajustada": 98.9,
+   "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 93.8,
    "motivos": {
     "Impedimento grave (Art. 42)": 4,
@@ -21717,6 +21903,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -21726,15 +21918,15 @@
    "partido": "PC",
    "partido_nombre": "Partido Comunista",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 94,
+   "sesiones": 103,
+   "asiste": 95,
    "inasistencias": 8,
    "falta_licencia": 0,
    "falta_trabajo": 4,
    "falta_justificada": 3,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1340,
+   "votaciones": 1408,
+   "vota": 1342,
    "dispensado": 0,
    "no_vota": 66,
    "no_vota_presente": 8,
@@ -21744,7 +21936,7 @@
    "no_vota_excusado": 50,
    "pct_asistencia": 92.2,
    "pct_votaciones": 95.3,
-   "pct_asistencia_ajustada": 98.9,
+   "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 98.8,
    "motivos": {
     "Misión oficial con aviso de salida del país (Art. 37)": 4,
@@ -22371,6 +22563,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -22380,15 +22578,15 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 95,
+   "sesiones": 103,
+   "asiste": 96,
    "inasistencias": 7,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 7,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1148,
+   "votaciones": 1408,
+   "vota": 1150,
    "dispensado": 0,
    "no_vota": 258,
    "no_vota_presente": 214,
@@ -22396,7 +22594,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 1,
    "no_vota_excusado": 9,
-   "pct_asistencia": 93.1,
+   "pct_asistencia": 93.2,
    "pct_votaciones": 81.7,
    "pct_asistencia_ajustada": 94.1,
    "pct_votaciones_ajustado": 82.2,
@@ -23017,6 +23215,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -23026,26 +23230,26 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 95,
+   "sesiones": 103,
+   "asiste": 96,
    "inasistencias": 7,
    "falta_licencia": 4,
    "falta_trabajo": 0,
    "falta_justificada": 2,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1182,
+   "votaciones": 1408,
+   "vota": 1183,
    "dispensado": 0,
-   "no_vota": 224,
-   "no_vota_presente": 151,
+   "no_vota": 225,
+   "no_vota_presente": 152,
    "no_vota_licencia": 41,
    "no_vota_trabajo": 0,
    "falta_excusada": 6,
    "no_vota_excusado": 53,
-   "pct_asistencia": 93.1,
-   "pct_votaciones": 84.1,
+   "pct_asistencia": 93.2,
+   "pct_votaciones": 84.0,
    "pct_asistencia_ajustada": 99.0,
-   "pct_votaciones_ajustado": 87.4,
+   "pct_votaciones_ajustado": 87.3,
    "motivos": {
     "Licencia médica (Art. 42)": 4,
     "Impedimento grave (Art. 42)": 2
@@ -23671,6 +23875,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -23680,15 +23890,15 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 95,
+   "sesiones": 103,
+   "asiste": 96,
    "inasistencias": 7,
    "falta_licencia": 1,
    "falta_trabajo": 2,
    "falta_justificada": 3,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1220,
+   "votaciones": 1408,
+   "vota": 1222,
    "dispensado": 0,
    "no_vota": 186,
    "no_vota_presente": 142,
@@ -23696,10 +23906,10 @@
    "no_vota_trabajo": 13,
    "falta_excusada": 6,
    "no_vota_excusado": 42,
-   "pct_asistencia": 93.1,
+   "pct_asistencia": 93.2,
    "pct_votaciones": 86.8,
    "pct_asistencia_ajustada": 99.0,
-   "pct_votaciones_ajustado": 89.4,
+   "pct_votaciones_ajustado": 89.5,
    "motivos": {
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3,
     "Actividad propia de la labor parlamentaria (Art. 42)": 2,
@@ -24340,6 +24550,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -24349,15 +24565,15 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "",
-   "sesiones": 102,
-   "asiste": 95,
+   "sesiones": 103,
+   "asiste": 96,
    "inasistencias": 7,
    "falta_licencia": 4,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 2,
-   "votaciones": 1406,
-   "vota": 1256,
+   "votaciones": 1408,
+   "vota": 1258,
    "dispensado": 0,
    "no_vota": 150,
    "no_vota_presente": 43,
@@ -24365,9 +24581,9 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 4,
    "no_vota_excusado": 47,
-   "pct_asistencia": 93.1,
+   "pct_asistencia": 93.2,
    "pct_votaciones": 89.3,
-   "pct_asistencia_ajustada": 96.9,
+   "pct_asistencia_ajustada": 97.0,
    "pct_votaciones_ajustado": 92.4,
    "motivos": {
     "Licencia médica (Art. 42)": 4,
@@ -25008,6 +25224,12 @@
      "sesion": 4859,
      "estado": "licencia",
      "motivo": "Licencia médica (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -25017,15 +25239,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 95,
+   "sesiones": 103,
+   "asiste": 96,
    "inasistencias": 7,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 7,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1286,
+   "votaciones": 1408,
+   "vota": 1288,
    "dispensado": 0,
    "no_vota": 120,
    "no_vota_presente": 82,
@@ -25033,7 +25255,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 3,
    "no_vota_excusado": 12,
-   "pct_asistencia": 93.1,
+   "pct_asistencia": 93.2,
    "pct_votaciones": 91.5,
    "pct_asistencia_ajustada": 96.0,
    "pct_votaciones_ajustado": 92.3,
@@ -25654,6 +25876,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -25663,15 +25891,15 @@
    "partido": "PC",
    "partido_nombre": "Partido Comunista",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 95,
+   "sesiones": 103,
+   "asiste": 96,
    "inasistencias": 7,
    "falta_licencia": 3,
    "falta_trabajo": 0,
    "falta_justificada": 4,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1286,
+   "votaciones": 1408,
+   "vota": 1288,
    "dispensado": 0,
    "no_vota": 120,
    "no_vota_presente": 23,
@@ -25679,7 +25907,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 7,
    "no_vota_excusado": 97,
-   "pct_asistencia": 93.1,
+   "pct_asistencia": 93.2,
    "pct_votaciones": 91.5,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 98.2,
@@ -26308,6 +26536,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -26317,15 +26551,15 @@
    "partido": "PR",
    "partido_nombre": "Partido Radical de Chile",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 95,
+   "sesiones": 103,
+   "asiste": 96,
    "inasistencias": 7,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 7,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1289,
+   "votaciones": 1408,
+   "vota": 1291,
    "dispensado": 0,
    "no_vota": 117,
    "no_vota_presente": 54,
@@ -26333,9 +26567,9 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 0,
    "no_vota_excusado": 0,
-   "pct_asistencia": 93.1,
+   "pct_asistencia": 93.2,
    "pct_votaciones": 91.7,
-   "pct_asistencia_ajustada": 93.1,
+   "pct_asistencia_ajustada": 93.2,
    "pct_votaciones_ajustado": 91.7,
    "motivos": {
     "Permiso especial Comités Parlamentarios": 7
@@ -26953,6 +27187,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -26962,15 +27202,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 95,
+   "sesiones": 103,
+   "asiste": 96,
    "inasistencias": 7,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 6,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1311,
+   "votaciones": 1408,
+   "vota": 1313,
    "dispensado": 0,
    "no_vota": 95,
    "no_vota_presente": 40,
@@ -26978,10 +27218,10 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 2,
    "no_vota_excusado": 12,
-   "pct_asistencia": 93.1,
-   "pct_votaciones": 93.2,
+   "pct_asistencia": 93.2,
+   "pct_votaciones": 93.3,
    "pct_asistencia_ajustada": 95.0,
-   "pct_votaciones_ajustado": 94.0,
+   "pct_votaciones_ajustado": 94.1,
    "motivos": {
     "Permiso especial Comités Parlamentarios": 4,
     "Impedimento grave (Art. 42)": 2
@@ -27599,6 +27839,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -27608,26 +27854,26 @@
    "partido": "RN",
    "partido_nombre": "Renovación Nacional",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 95,
+   "sesiones": 103,
+   "asiste": 96,
    "inasistencias": 7,
    "falta_licencia": 1,
    "falta_trabajo": 0,
    "falta_justificada": 5,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1318,
+   "votaciones": 1408,
+   "vota": 1319,
    "dispensado": 0,
-   "no_vota": 88,
-   "no_vota_presente": 48,
+   "no_vota": 89,
+   "no_vota_presente": 49,
    "no_vota_licencia": 2,
    "no_vota_trabajo": 0,
    "falta_excusada": 6,
    "no_vota_excusado": 39,
-   "pct_asistencia": 93.1,
+   "pct_asistencia": 93.2,
    "pct_votaciones": 93.7,
    "pct_asistencia_ajustada": 99.0,
-   "pct_votaciones_ajustado": 96.4,
+   "pct_votaciones_ajustado": 96.3,
    "motivos": {
     "Impedimento grave (Art. 42)": 5,
     "Licencia médica (Art. 42)": 1
@@ -28253,6 +28499,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -28262,15 +28514,15 @@
    "partido": "PS",
    "partido_nombre": "Partido Socialista",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 96,
+   "sesiones": 103,
+   "asiste": 97,
    "inasistencias": 6,
    "falta_licencia": 0,
    "falta_trabajo": 2,
    "falta_justificada": 3,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 835,
+   "votaciones": 1408,
+   "vota": 837,
    "dispensado": 2,
    "no_vota": 569,
    "no_vota_presente": 496,
@@ -28278,10 +28530,10 @@
    "no_vota_trabajo": 24,
    "falta_excusada": 2,
    "no_vota_excusado": 24,
-   "pct_asistencia": 94.1,
+   "pct_asistencia": 94.2,
    "pct_votaciones": 59.5,
    "pct_asistencia_ajustada": 96.0,
-   "pct_votaciones_ajustado": 60.5,
+   "pct_votaciones_ajustado": 60.6,
    "motivos": {
     "Permiso especial Comités Parlamentarios": 3,
     "Misión oficial con aviso de salida del país (Art. 37)": 2
@@ -28907,6 +29159,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -28916,15 +29174,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 96,
+   "sesiones": 103,
+   "asiste": 97,
    "inasistencias": 6,
    "falta_licencia": 6,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1000,
+   "votaciones": 1408,
+   "vota": 1002,
    "dispensado": 0,
    "no_vota": 406,
    "no_vota_presente": 313,
@@ -28932,8 +29190,8 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 6,
    "no_vota_excusado": 93,
-   "pct_asistencia": 94.1,
-   "pct_votaciones": 71.1,
+   "pct_asistencia": 94.2,
+   "pct_votaciones": 71.2,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 76.2,
    "motivos": {
@@ -29567,6 +29825,12 @@
      "sesion": 4859,
      "estado": "licencia",
      "motivo": "Licencia médica (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -29576,15 +29840,15 @@
    "partido": "PS",
    "partido_nombre": "Partido Socialista",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 96,
+   "sesiones": 103,
+   "asiste": 97,
    "inasistencias": 6,
    "falta_licencia": 0,
    "falta_trabajo": 5,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1190,
+   "votaciones": 1408,
+   "vota": 1192,
    "dispensado": 0,
    "no_vota": 216,
    "no_vota_presente": 149,
@@ -29592,8 +29856,8 @@
    "no_vota_trabajo": 53,
    "falta_excusada": 5,
    "no_vota_excusado": 53,
-   "pct_asistencia": 94.1,
-   "pct_votaciones": 84.6,
+   "pct_asistencia": 94.2,
+   "pct_votaciones": 84.7,
    "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 88.0,
    "motivos": {
@@ -30221,6 +30485,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -30230,15 +30500,15 @@
    "partido": "DC",
    "partido_nombre": "Partido Demócrata Cristiano",
    "sexo": "",
-   "sesiones": 102,
-   "asiste": 96,
+   "sesiones": 103,
+   "asiste": 97,
    "inasistencias": 6,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 5,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1210,
+   "votaciones": 1408,
+   "vota": 1212,
    "dispensado": 0,
    "no_vota": 196,
    "no_vota_presente": 136,
@@ -30246,7 +30516,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 5,
    "no_vota_excusado": 52,
-   "pct_asistencia": 94.1,
+   "pct_asistencia": 94.2,
    "pct_votaciones": 86.1,
    "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 89.4,
@@ -30866,6 +31136,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -30875,15 +31151,15 @@
    "partido": "PPD",
    "partido_nombre": "Partido Por la Democracia",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 96,
+   "sesiones": 103,
+   "asiste": 97,
    "inasistencias": 6,
    "falta_licencia": 0,
    "falta_trabajo": 3,
    "falta_justificada": 2,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1234,
+   "votaciones": 1408,
+   "vota": 1236,
    "dispensado": 0,
    "no_vota": 172,
    "no_vota_presente": 69,
@@ -30891,7 +31167,7 @@
    "no_vota_trabajo": 76,
    "falta_excusada": 5,
    "no_vota_excusado": 94,
-   "pct_asistencia": 94.1,
+   "pct_asistencia": 94.2,
    "pct_votaciones": 87.8,
    "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 94.1,
@@ -31520,6 +31796,12 @@
      "sesion": 4859,
      "estado": "sin_justificar",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -31529,24 +31811,24 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 96,
+   "sesiones": 103,
+   "asiste": 97,
    "inasistencias": 6,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 6,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1248,
+   "votaciones": 1408,
+   "vota": 1249,
    "dispensado": 0,
-   "no_vota": 158,
-   "no_vota_presente": 111,
+   "no_vota": 159,
+   "no_vota_presente": 112,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 6,
    "no_vota_excusado": 47,
-   "pct_asistencia": 94.1,
-   "pct_votaciones": 88.8,
+   "pct_asistencia": 94.2,
+   "pct_votaciones": 88.7,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 91.8,
    "motivos": {
@@ -32165,6 +32447,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -32174,26 +32462,26 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 96,
+   "sesiones": 103,
+   "asiste": 97,
    "inasistencias": 6,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 4,
    "falta_sin_justificar": 2,
-   "votaciones": 1406,
-   "vota": 1250,
+   "votaciones": 1408,
+   "vota": 1251,
    "dispensado": 0,
-   "no_vota": 156,
-   "no_vota_presente": 115,
+   "no_vota": 157,
+   "no_vota_presente": 116,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 4,
    "no_vota_excusado": 32,
-   "pct_asistencia": 94.1,
-   "pct_votaciones": 88.9,
+   "pct_asistencia": 94.2,
+   "pct_votaciones": 88.8,
    "pct_asistencia_ajustada": 98.0,
-   "pct_votaciones_ajustado": 91.0,
+   "pct_votaciones_ajustado": 90.9,
    "motivos": {
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 2,
     "Impedimento grave (Art. 42)": 2
@@ -32811,6 +33099,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -32820,15 +33114,15 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 96,
+   "sesiones": 103,
+   "asiste": 97,
    "inasistencias": 6,
    "falta_licencia": 4,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1290,
+   "votaciones": 1408,
+   "vota": 1292,
    "dispensado": 0,
    "no_vota": 116,
    "no_vota_presente": 74,
@@ -32836,8 +33130,8 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 5,
    "no_vota_excusado": 37,
-   "pct_asistencia": 94.1,
-   "pct_votaciones": 91.7,
+   "pct_asistencia": 94.2,
+   "pct_votaciones": 91.8,
    "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 94.2,
    "motivos": {
@@ -33465,6 +33759,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -33474,25 +33774,25 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "",
-   "sesiones": 102,
-   "asiste": 97,
+   "sesiones": 103,
+   "asiste": 98,
    "inasistencias": 5,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 4,
-   "votaciones": 1406,
-   "vota": 912,
+   "votaciones": 1408,
+   "vota": 913,
    "dispensado": 0,
-   "no_vota": 494,
-   "no_vota_presente": 444,
+   "no_vota": 495,
+   "no_vota_presente": 445,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 1,
    "no_vota_excusado": 9,
    "pct_asistencia": 95.1,
-   "pct_votaciones": 64.9,
-   "pct_asistencia_ajustada": 96.0,
+   "pct_votaciones": 64.8,
+   "pct_asistencia_ajustada": 96.1,
    "pct_votaciones_ajustado": 65.3,
    "motivos": {
     "Impedimento grave (Art. 42)": 1
@@ -34110,6 +34410,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -34119,18 +34425,18 @@
    "partido": "DEM",
    "partido_nombre": "Partido Demócratas Chile",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 97,
+   "sesiones": 103,
+   "asiste": 98,
    "inasistencias": 5,
    "falta_licencia": 0,
    "falta_trabajo": 1,
    "falta_justificada": 2,
    "falta_sin_justificar": 2,
-   "votaciones": 1406,
-   "vota": 1038,
+   "votaciones": 1408,
+   "vota": 1039,
    "dispensado": 0,
-   "no_vota": 368,
-   "no_vota_presente": 322,
+   "no_vota": 369,
+   "no_vota_presente": 323,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 15,
    "falta_excusada": 3,
@@ -34138,7 +34444,7 @@
    "pct_asistencia": 95.1,
    "pct_votaciones": 73.8,
    "pct_asistencia_ajustada": 98.0,
-   "pct_votaciones_ajustado": 75.4,
+   "pct_votaciones_ajustado": 75.3,
    "motivos": {
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 2,
     "Gestión encomendada por la Corporación (Art. 42)": 1
@@ -34764,6 +35070,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -34773,15 +35085,15 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 97,
+   "sesiones": 103,
+   "asiste": 98,
    "inasistencias": 5,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 5,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1079,
+   "votaciones": 1408,
+   "vota": 1081,
    "dispensado": 0,
    "no_vota": 327,
    "no_vota_presente": 281,
@@ -34790,8 +35102,8 @@
    "falta_excusada": 1,
    "no_vota_excusado": 5,
    "pct_asistencia": 95.1,
-   "pct_votaciones": 76.7,
-   "pct_asistencia_ajustada": 96.0,
+   "pct_votaciones": 76.8,
+   "pct_asistencia_ajustada": 96.1,
    "pct_votaciones_ajustado": 77.0,
    "motivos": {
     "Permiso especial Comités Parlamentarios": 4,
@@ -35410,6 +35722,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -35419,15 +35737,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 97,
+   "sesiones": 103,
+   "asiste": 98,
    "inasistencias": 5,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 4,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1119,
+   "votaciones": 1408,
+   "vota": 1121,
    "dispensado": 0,
    "no_vota": 287,
    "no_vota_presente": 254,
@@ -35438,7 +35756,7 @@
    "pct_asistencia": 95.1,
    "pct_votaciones": 79.6,
    "pct_asistencia_ajustada": 99.0,
-   "pct_votaciones_ajustado": 81.4,
+   "pct_votaciones_ajustado": 81.5,
    "motivos": {
     "Impedimento grave (Art. 42)": 4
    },
@@ -36055,6 +36373,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -36064,15 +36388,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 97,
+   "sesiones": 103,
+   "asiste": 98,
    "inasistencias": 5,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 5,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1171,
+   "votaciones": 1408,
+   "vota": 1173,
    "dispensado": 0,
    "no_vota": 235,
    "no_vota_presente": 180,
@@ -36701,6 +37025,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -36710,15 +37040,15 @@
    "partido": "RN",
    "partido_nombre": "Renovación Nacional",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 97,
+   "sesiones": 103,
+   "asiste": 98,
    "inasistencias": 5,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 4,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1195,
+   "votaciones": 1408,
+   "vota": 1197,
    "dispensado": 0,
    "no_vota": 211,
    "no_vota_presente": 175,
@@ -36728,7 +37058,7 @@
    "no_vota_excusado": 3,
    "pct_asistencia": 95.1,
    "pct_votaciones": 85.0,
-   "pct_asistencia_ajustada": 96.0,
+   "pct_asistencia_ajustada": 96.1,
    "pct_votaciones_ajustado": 85.2,
    "motivos": {
     "Acuerdo de Comités Parlamentarios": 3,
@@ -37347,6 +37677,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -37356,15 +37692,15 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 97,
+   "sesiones": 103,
+   "asiste": 98,
    "inasistencias": 5,
    "falta_licencia": 0,
    "falta_trabajo": 5,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1198,
+   "votaciones": 1408,
+   "vota": 1200,
    "dispensado": 0,
    "no_vota": 208,
    "no_vota_presente": 114,
@@ -38000,6 +38336,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -38009,15 +38351,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 97,
+   "sesiones": 103,
+   "asiste": 98,
    "inasistencias": 5,
    "falta_licencia": 3,
    "falta_trabajo": 0,
    "falta_justificada": 2,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1229,
+   "votaciones": 1408,
+   "vota": 1231,
    "dispensado": 0,
    "no_vota": 177,
    "no_vota_presente": 48,
@@ -38654,6 +38996,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -38663,15 +39011,15 @@
    "partido": "EVOP",
    "partido_nombre": "Evolución Política",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 97,
+   "sesiones": 103,
+   "asiste": 98,
    "inasistencias": 5,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 5,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1243,
+   "votaciones": 1408,
+   "vota": 1245,
    "dispensado": 7,
    "no_vota": 156,
    "no_vota_presente": 116,
@@ -38680,7 +39028,7 @@
    "falta_excusada": 5,
    "no_vota_excusado": 40,
    "pct_asistencia": 95.1,
-   "pct_votaciones": 88.8,
+   "pct_votaciones": 88.9,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 91.5,
    "motivos": {
@@ -39299,6 +39647,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -39308,15 +39662,15 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "",
-   "sesiones": 102,
-   "asiste": 97,
+   "sesiones": 103,
+   "asiste": 98,
    "inasistencias": 5,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 4,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1261,
+   "votaciones": 1408,
+   "vota": 1263,
    "dispensado": 0,
    "no_vota": 145,
    "no_vota_presente": 110,
@@ -39944,6 +40298,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -39953,15 +40313,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 97,
+   "sesiones": 103,
+   "asiste": 98,
    "inasistencias": 5,
    "falta_licencia": 0,
    "falta_trabajo": 4,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1325,
+   "votaciones": 1408,
+   "vota": 1327,
    "dispensado": 0,
    "no_vota": 81,
    "no_vota_presente": 28,
@@ -40598,6 +40958,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -40607,15 +40973,15 @@
    "partido": "PNL",
    "partido_nombre": "Partido Nacional Libertario",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 3,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 812,
+   "votaciones": 1408,
+   "vota": 814,
    "dispensado": 0,
    "no_vota": 594,
    "no_vota_presente": 576,
@@ -41244,6 +41610,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -41253,15 +41625,15 @@
    "partido": "PS",
    "partido_nombre": "Partido Socialista",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 3,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1008,
+   "votaciones": 1408,
+   "vota": 1010,
    "dispensado": 0,
    "no_vota": 398,
    "no_vota_presente": 362,
@@ -41272,7 +41644,7 @@
    "pct_asistencia": 96.1,
    "pct_votaciones": 71.7,
    "pct_asistencia_ajustada": 99.0,
-   "pct_votaciones_ajustado": 73.4,
+   "pct_votaciones_ajustado": 73.5,
    "motivos": {
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3
    },
@@ -41889,6 +42261,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -41898,26 +42276,26 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 4,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1092,
+   "votaciones": 1408,
+   "vota": 1093,
    "dispensado": 0,
-   "no_vota": 314,
-   "no_vota_presente": 289,
+   "no_vota": 315,
+   "no_vota_presente": 290,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 4,
    "no_vota_excusado": 25,
    "pct_asistencia": 96.1,
-   "pct_votaciones": 77.7,
+   "pct_votaciones": 77.6,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 79.1,
+   "pct_votaciones_ajustado": 79.0,
    "motivos": {
     "Impedimento grave (Art. 42)": 4
    },
@@ -42534,6 +42912,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -42543,15 +42927,15 @@
    "partido": "RN",
    "partido_nombre": "Renovación Nacional",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 0,
    "falta_trabajo": 4,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1122,
+   "votaciones": 1408,
+   "vota": 1124,
    "dispensado": 2,
    "no_vota": 282,
    "no_vota_presente": 260,
@@ -43187,6 +43571,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -43196,15 +43586,15 @@
    "partido": "PS",
    "partido_nombre": "Partido Socialista",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 3,
-   "votaciones": 1406,
-   "vota": 1123,
+   "votaciones": 1408,
+   "vota": 1125,
    "dispensado": 0,
    "no_vota": 283,
    "no_vota_presente": 252,
@@ -43214,7 +43604,7 @@
    "no_vota_excusado": 9,
    "pct_asistencia": 96.1,
    "pct_votaciones": 79.9,
-   "pct_asistencia_ajustada": 97.0,
+   "pct_asistencia_ajustada": 97.1,
    "pct_votaciones_ajustado": 80.4,
    "motivos": {
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
@@ -43832,6 +44222,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -43841,18 +44237,18 @@
    "partido": "PNL",
    "partido_nombre": "Partido Nacional Libertario",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 4,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1245,
+   "votaciones": 1408,
+   "vota": 1246,
    "dispensado": 0,
-   "no_vota": 161,
-   "no_vota_presente": 119,
+   "no_vota": 162,
+   "no_vota_presente": 120,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 0,
@@ -44478,6 +44874,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -44487,15 +44889,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 1,
    "falta_trabajo": 2,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1248,
+   "votaciones": 1408,
+   "vota": 1250,
    "dispensado": 0,
    "no_vota": 158,
    "no_vota_presente": 110,
@@ -45147,6 +45549,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -45156,15 +45564,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 4,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1277,
+   "votaciones": 1408,
+   "vota": 1279,
    "dispensado": 0,
    "no_vota": 129,
    "no_vota_presente": 98,
@@ -45814,6 +46222,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -45823,15 +46237,15 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 4,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1287,
+   "votaciones": 1408,
+   "vota": 1289,
    "dispensado": 0,
    "no_vota": 119,
    "no_vota_presente": 78,
@@ -46459,6 +46873,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -46468,15 +46888,15 @@
    "partido": "DC",
    "partido_nombre": "Partido Demócrata Cristiano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 0,
    "falta_trabajo": 1,
    "falta_justificada": 3,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1287,
+   "votaciones": 1408,
+   "vota": 1289,
    "dispensado": 3,
    "no_vota": 116,
    "no_vota_presente": 85,
@@ -47113,6 +47533,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -47122,15 +47548,15 @@
    "partido": "PPD",
    "partido_nombre": "Partido Por la Democracia",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 4,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1292,
+   "votaciones": 1408,
+   "vota": 1294,
    "dispensado": 0,
    "no_vota": 114,
    "no_vota_presente": 84,
@@ -47758,6 +48184,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -47767,15 +48199,15 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 3,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1315,
+   "votaciones": 1408,
+   "vota": 1317,
    "dispensado": 0,
    "no_vota": 91,
    "no_vota_presente": 68,
@@ -48412,6 +48844,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -48421,15 +48859,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 4,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1321,
+   "votaciones": 1408,
+   "vota": 1323,
    "dispensado": 0,
    "no_vota": 85,
    "no_vota_presente": 44,
@@ -49065,6 +49503,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -49074,15 +49518,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 0,
    "falta_trabajo": 2,
    "falta_justificada": 1,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1341,
+   "votaciones": 1408,
+   "vota": 1343,
    "dispensado": 5,
    "no_vota": 60,
    "no_vota_presente": 20,
@@ -49719,6 +50163,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -49728,15 +50178,15 @@
    "partido": "DC",
    "partido_nombre": "Partido Demócrata Cristiano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 98,
+   "sesiones": 103,
+   "asiste": 99,
    "inasistencias": 4,
    "falta_licencia": 0,
    "falta_trabajo": 4,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1347,
+   "votaciones": 1408,
+   "vota": 1349,
    "dispensado": 0,
    "no_vota": 59,
    "no_vota_presente": 25,
@@ -50372,6 +50822,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -50381,15 +50837,15 @@
    "partido": "PPD",
    "partido_nombre": "Partido Por la Democracia",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 99,
+   "sesiones": 103,
+   "asiste": 100,
    "inasistencias": 3,
    "falta_licencia": 0,
    "falta_trabajo": 3,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1157,
+   "votaciones": 1408,
+   "vota": 1159,
    "dispensado": 0,
    "no_vota": 249,
    "no_vota_presente": 209,
@@ -51039,6 +51495,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -51048,15 +51510,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 99,
+   "sesiones": 103,
+   "asiste": 100,
    "inasistencias": 3,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 3,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1231,
+   "votaciones": 1408,
+   "vota": 1233,
    "dispensado": 0,
    "no_vota": 175,
    "no_vota_presente": 148,
@@ -51685,6 +52147,12 @@
      "sesion": 4859,
      "estado": "justificada",
      "motivo": "Permiso por motivos particulares sin goce de Dieta (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -51694,15 +52162,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 99,
+   "sesiones": 103,
+   "asiste": 100,
    "inasistencias": 3,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 3,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1293,
+   "votaciones": 1408,
+   "vota": 1295,
    "dispensado": 0,
    "no_vota": 113,
    "no_vota_presente": 103,
@@ -52330,6 +52798,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -52339,15 +52813,15 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 99,
+   "sesiones": 103,
+   "asiste": 100,
    "inasistencias": 3,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 3,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1293,
+   "votaciones": 1408,
+   "vota": 1295,
    "dispensado": 0,
    "no_vota": 113,
    "no_vota_presente": 81,
@@ -52975,6 +53449,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -52984,15 +53464,15 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 99,
+   "sesiones": 103,
+   "asiste": 100,
    "inasistencias": 3,
    "falta_licencia": 0,
    "falta_trabajo": 2,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1295,
+   "votaciones": 1408,
+   "vota": 1297,
    "dispensado": 0,
    "no_vota": 111,
    "no_vota_presente": 89,
@@ -53636,6 +54116,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -53645,26 +54131,26 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 99,
+   "sesiones": 103,
+   "asiste": 100,
    "inasistencias": 3,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 3,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1302,
+   "votaciones": 1408,
+   "vota": 1303,
    "dispensado": 0,
-   "no_vota": 104,
-   "no_vota_presente": 72,
+   "no_vota": 105,
+   "no_vota_presente": 73,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 3,
    "no_vota_excusado": 32,
    "pct_asistencia": 97.1,
-   "pct_votaciones": 92.6,
+   "pct_votaciones": 92.5,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 94.8,
+   "pct_votaciones_ajustado": 94.7,
    "motivos": {
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3
    },
@@ -54281,6 +54767,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -54290,15 +54782,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 99,
+   "sesiones": 103,
+   "asiste": 100,
    "inasistencias": 3,
    "falta_licencia": 0,
    "falta_trabajo": 3,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1315,
+   "votaciones": 1408,
+   "vota": 1317,
    "dispensado": 0,
    "no_vota": 91,
    "no_vota_presente": 47,
@@ -54309,7 +54801,7 @@
    "pct_asistencia": 97.1,
    "pct_votaciones": 93.5,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 96.5,
+   "pct_votaciones_ajustado": 96.6,
    "motivos": {
     "Misión oficial con aviso de salida del país (Art. 37)": 2,
     "Actividad propia de la labor parlamentaria (Art. 42)": 1
@@ -54942,6 +55434,12 @@
      "sesion": 4859,
      "estado": "trabajo",
      "motivo": "Misión oficial con aviso de salida del país (Art. 37)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -54951,15 +55449,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 99,
+   "sesiones": 103,
+   "asiste": 100,
    "inasistencias": 3,
    "falta_licencia": 0,
    "falta_trabajo": 1,
    "falta_justificada": 2,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1342,
+   "votaciones": 1408,
+   "vota": 1344,
    "dispensado": 0,
    "no_vota": 64,
    "no_vota_presente": 32,
@@ -54968,7 +55466,7 @@
    "falta_excusada": 3,
    "no_vota_excusado": 32,
    "pct_asistencia": 97.1,
-   "pct_votaciones": 95.4,
+   "pct_votaciones": 95.5,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 97.7,
    "motivos": {
@@ -55596,6 +56094,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -55605,18 +56109,18 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 99,
+   "sesiones": 103,
+   "asiste": 100,
    "inasistencias": 3,
    "falta_licencia": 0,
    "falta_trabajo": 2,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1360,
+   "votaciones": 1408,
+   "vota": 1361,
    "dispensado": 0,
-   "no_vota": 46,
-   "no_vota_presente": 33,
+   "no_vota": 47,
+   "no_vota_presente": 34,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 4,
    "falta_excusada": 3,
@@ -56250,6 +56754,12 @@
      "sesion": 4859,
      "estado": "justificada",
      "motivo": "Permiso por motivos particulares sin goce de Dieta (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -56259,23 +56769,23 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 2,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1070,
+   "votaciones": 1408,
+   "vota": 1071,
    "dispensado": 0,
-   "no_vota": 336,
-   "no_vota_presente": 318,
+   "no_vota": 337,
+   "no_vota_presente": 319,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 2,
    "no_vota_excusado": 18,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 76.1,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 77.1,
@@ -56895,6 +57405,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -56904,15 +57420,15 @@
    "partido": "PC",
    "partido_nombre": "Partido Comunista",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1151,
+   "votaciones": 1408,
+   "vota": 1153,
    "dispensado": 0,
    "no_vota": 255,
    "no_vota_presente": 247,
@@ -56920,7 +57436,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 1,
    "no_vota_excusado": 5,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 81.9,
    "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 82.2,
@@ -57540,6 +58056,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -57549,15 +58071,15 @@
    "partido": "PCCH",
    "partido_nombre": "Partido Cristiano de Chile",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 2,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1154,
+   "votaciones": 1408,
+   "vota": 1156,
    "dispensado": 0,
    "no_vota": 252,
    "no_vota_presente": 235,
@@ -57565,7 +58087,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 2,
    "no_vota_excusado": 17,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 82.1,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 83.1,
@@ -58185,6 +58707,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -58194,15 +58722,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 2,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1199,
+   "votaciones": 1408,
+   "vota": 1201,
    "dispensado": 0,
    "no_vota": 207,
    "no_vota_presente": 196,
@@ -58210,10 +58738,10 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 2,
    "no_vota_excusado": 11,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 85.3,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 85.9,
+   "pct_votaciones_ajustado": 86.0,
    "motivos": {
     "Impedimento grave (Art. 42)": 2
    },
@@ -58830,6 +59358,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -58839,15 +59373,15 @@
    "partido": "PL",
    "partido_nombre": "Partido Liberal de Chile",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 2,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1232,
+   "votaciones": 1408,
+   "vota": 1234,
    "dispensado": 0,
    "no_vota": 174,
    "no_vota_presente": 151,
@@ -58855,7 +59389,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 2,
    "no_vota_excusado": 23,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 87.6,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 89.1,
@@ -59475,6 +60009,12 @@
      "sesion": 4859,
      "estado": "justificada",
      "motivo": "Permiso por motivos particulares sin goce de Dieta (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -59484,15 +60024,15 @@
    "partido": "PNL",
    "partido_nombre": "Partido Nacional Libertario",
    "sexo": "",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 1,
    "falta_justificada": 0,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1279,
+   "votaciones": 1408,
+   "vota": 1281,
    "dispensado": 0,
    "no_vota": 127,
    "no_vota_presente": 100,
@@ -59500,7 +60040,7 @@
    "no_vota_trabajo": 22,
    "falta_excusada": 1,
    "no_vota_excusado": 22,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 91.0,
    "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 92.4,
@@ -60128,6 +60668,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -60137,15 +60683,15 @@
    "partido": "DC",
    "partido_nombre": "Partido Demócrata Cristiano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 2,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1285,
+   "votaciones": 1408,
+   "vota": 1287,
    "dispensado": 0,
    "no_vota": 121,
    "no_vota_presente": 94,
@@ -60153,7 +60699,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 2,
    "no_vota_excusado": 27,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 91.4,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 93.2,
@@ -60774,6 +61320,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -60783,15 +61335,15 @@
    "partido": "RN",
    "partido_nombre": "Renovación Nacional",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 2,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1296,
+   "votaciones": 1408,
+   "vota": 1298,
    "dispensado": 0,
    "no_vota": 110,
    "no_vota_presente": 104,
@@ -60799,7 +61351,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 2,
    "no_vota_excusado": 6,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 92.2,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 92.6,
@@ -61420,6 +61972,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -61429,15 +61987,15 @@
    "partido": "PS",
    "partido_nombre": "Partido Socialista",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 2,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1306,
+   "votaciones": 1408,
+   "vota": 1308,
    "dispensado": 0,
    "no_vota": 100,
    "no_vota_presente": 82,
@@ -61445,7 +62003,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 2,
    "no_vota_excusado": 18,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 92.9,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 94.1,
@@ -62065,6 +62623,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -62074,15 +62638,15 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 2,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1310,
+   "votaciones": 1408,
+   "vota": 1312,
    "dispensado": 0,
    "no_vota": 96,
    "no_vota_presente": 78,
@@ -62090,7 +62654,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 2,
    "no_vota_excusado": 18,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 93.2,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 94.4,
@@ -62710,6 +63274,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -62719,15 +63289,15 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1320,
+   "votaciones": 1408,
+   "vota": 1322,
    "dispensado": 0,
    "no_vota": 86,
    "no_vota_presente": 78,
@@ -62735,7 +63305,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 1,
    "no_vota_excusado": 5,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 93.9,
    "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 94.2,
@@ -63355,6 +63925,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -63364,15 +63940,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 2,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1306,
+   "votaciones": 1408,
+   "vota": 1308,
    "dispensado": 20,
    "no_vota": 80,
    "no_vota_presente": 64,
@@ -63380,7 +63956,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 2,
    "no_vota_excusado": 16,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 94.2,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 95.3,
@@ -64000,6 +64576,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -64009,15 +64591,15 @@
    "partido": "RN",
    "partido_nombre": "Renovación Nacional",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 2,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1328,
+   "votaciones": 1408,
+   "vota": 1330,
    "dispensado": 0,
    "no_vota": 78,
    "no_vota_presente": 68,
@@ -64025,7 +64607,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 2,
    "no_vota_excusado": 10,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 94.5,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 95.1,
@@ -64645,6 +65227,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -64654,15 +65242,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 1,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1347,
+   "votaciones": 1408,
+   "vota": 1349,
    "dispensado": 0,
    "no_vota": 59,
    "no_vota_presente": 24,
@@ -64670,10 +65258,10 @@
    "no_vota_trabajo": 22,
    "falta_excusada": 2,
    "no_vota_excusado": 35,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 95.8,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 98.2,
+   "pct_votaciones_ajustado": 98.3,
    "motivos": {
     "Actividad propia de la labor parlamentaria (Art. 42)": 1,
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
@@ -65299,6 +65887,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -65308,15 +65902,15 @@
    "partido": "PNL",
    "partido_nombre": "Partido Nacional Libertario",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1363,
+   "votaciones": 1408,
+   "vota": 1365,
    "dispensado": 0,
    "no_vota": 43,
    "no_vota_presente": 21,
@@ -65324,7 +65918,7 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 1,
    "no_vota_excusado": 22,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 96.9,
    "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 98.5,
@@ -65944,6 +66538,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -65953,15 +66553,15 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 100,
+   "sesiones": 103,
+   "asiste": 101,
    "inasistencias": 2,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 2,
-   "votaciones": 1406,
-   "vota": 1380,
+   "votaciones": 1408,
+   "vota": 1382,
    "dispensado": 0,
    "no_vota": 26,
    "no_vota_presente": 17,
@@ -65969,9 +66569,9 @@
    "no_vota_trabajo": 0,
    "falta_excusada": 0,
    "no_vota_excusado": 0,
-   "pct_asistencia": 98.0,
+   "pct_asistencia": 98.1,
    "pct_votaciones": 98.2,
-   "pct_asistencia_ajustada": 98.0,
+   "pct_asistencia_ajustada": 98.1,
    "pct_votaciones_ajustado": 98.2,
    "motivos": {},
    "periodos": [],
@@ -66587,6 +67187,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -66596,15 +67202,15 @@
    "partido": "PL",
    "partido_nombre": "Partido Liberal de Chile",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1049,
+   "votaciones": 1408,
+   "vota": 1051,
    "dispensado": 0,
    "no_vota": 357,
    "no_vota_presente": 348,
@@ -67232,6 +67838,12 @@
      "sesion": 4859,
      "estado": "justificada",
      "motivo": "Impedimento grave (Art. 42)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -67241,26 +67853,26 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 1,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1059,
+   "votaciones": 1408,
+   "vota": 1060,
    "dispensado": 8,
-   "no_vota": 339,
-   "no_vota_presente": 317,
+   "no_vota": 340,
+   "no_vota_presente": 318,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 22,
    "falta_excusada": 1,
    "no_vota_excusado": 22,
    "pct_asistencia": 99.0,
-   "pct_votaciones": 75.8,
+   "pct_votaciones": 75.7,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 77.0,
+   "pct_votaciones_ajustado": 76.9,
    "motivos": {
     "Actividad propia de la labor parlamentaria (Art. 42)": 1
    },
@@ -67885,6 +68497,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -67894,15 +68512,15 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1088,
+   "votaciones": 1408,
+   "vota": 1090,
    "dispensado": 0,
    "no_vota": 318,
    "no_vota_presente": 314,
@@ -68530,6 +69148,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -68539,15 +69163,15 @@
    "partido": "RN",
    "partido_nombre": "Renovación Nacional",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1125,
+   "votaciones": 1408,
+   "vota": 1127,
    "dispensado": 0,
    "no_vota": 281,
    "no_vota_presente": 279,
@@ -68558,7 +69182,7 @@
    "pct_asistencia": 99.0,
    "pct_votaciones": 80.0,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 80.1,
+   "pct_votaciones_ajustado": 80.2,
    "motivos": {
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
    },
@@ -69175,6 +69799,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -69184,18 +69814,18 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1229,
+   "votaciones": 1408,
+   "vota": 1230,
    "dispensado": 0,
-   "no_vota": 177,
-   "no_vota_presente": 166,
+   "no_vota": 178,
+   "no_vota_presente": 167,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 1,
@@ -69203,7 +69833,7 @@
    "pct_asistencia": 99.0,
    "pct_votaciones": 87.4,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 88.1,
+   "pct_votaciones_ajustado": 88.0,
    "motivos": {
     "Impedimento grave (Art. 42)": 1
    },
@@ -69820,6 +70450,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -69829,15 +70465,15 @@
    "partido": "EVOP",
    "partido_nombre": "Evolución Política",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1249,
+   "votaciones": 1408,
+   "vota": 1251,
    "dispensado": 0,
    "no_vota": 157,
    "no_vota_presente": 150,
@@ -70463,6 +71099,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -70472,18 +71114,18 @@
    "partido": "PS",
    "partido_nombre": "Partido Socialista",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1259,
+   "votaciones": 1408,
+   "vota": 1260,
    "dispensado": 0,
-   "no_vota": 147,
-   "no_vota_presente": 147,
+   "no_vota": 148,
+   "no_vota_presente": 148,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 1,
@@ -71108,6 +71750,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -71117,24 +71765,24 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1262,
+   "votaciones": 1408,
+   "vota": 1263,
    "dispensado": 0,
-   "no_vota": 144,
-   "no_vota_presente": 135,
+   "no_vota": 145,
+   "no_vota_presente": 136,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 1,
    "no_vota_excusado": 9,
    "pct_asistencia": 99.0,
-   "pct_votaciones": 89.8,
+   "pct_votaciones": 89.7,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 90.3,
    "motivos": {
@@ -71753,6 +72401,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -71762,15 +72416,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1293,
+   "votaciones": 1408,
+   "vota": 1295,
    "dispensado": 0,
    "no_vota": 113,
    "no_vota_presente": 110,
@@ -72398,6 +73052,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -72407,15 +73067,15 @@
    "partido": "RN",
    "partido_nombre": "Renovación Nacional",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1294,
+   "votaciones": 1408,
+   "vota": 1296,
    "dispensado": 7,
    "no_vota": 105,
    "no_vota_presente": 103,
@@ -73043,6 +73703,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -73052,15 +73718,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1317,
+   "votaciones": 1408,
+   "vota": 1319,
    "dispensado": 0,
    "no_vota": 89,
    "no_vota_presente": 75,
@@ -73686,6 +74352,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -73695,15 +74367,15 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1330,
+   "votaciones": 1408,
+   "vota": 1332,
    "dispensado": 0,
    "no_vota": 76,
    "no_vota_presente": 70,
@@ -74331,6 +75003,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -74340,15 +75018,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1334,
+   "votaciones": 1408,
+   "vota": 1336,
    "dispensado": 0,
    "no_vota": 72,
    "no_vota_presente": 63,
@@ -74974,6 +75652,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -74983,15 +75667,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1337,
+   "votaciones": 1408,
+   "vota": 1339,
    "dispensado": 0,
    "no_vota": 69,
    "no_vota_presente": 66,
@@ -75619,6 +76303,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -75628,15 +76318,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1357,
+   "votaciones": 1408,
+   "vota": 1359,
    "dispensado": 0,
    "no_vota": 49,
    "no_vota_presente": 44,
@@ -76262,6 +76952,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -76271,15 +76967,15 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1357,
+   "votaciones": 1408,
+   "vota": 1359,
    "dispensado": 0,
    "no_vota": 49,
    "no_vota_presente": 40,
@@ -76905,6 +77601,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -76914,15 +77616,15 @@
    "partido": "PS",
    "partido_nombre": "Partido Socialista",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 1,
-   "votaciones": 1406,
-   "vota": 1360,
+   "votaciones": 1408,
+   "vota": 1362,
    "dispensado": 0,
    "no_vota": 46,
    "no_vota_presente": 40,
@@ -77548,6 +78250,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -77557,15 +78265,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1365,
+   "votaciones": 1408,
+   "vota": 1367,
    "dispensado": 0,
    "no_vota": 41,
    "no_vota_presente": 33,
@@ -78193,6 +78901,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -78202,15 +78916,15 @@
    "partido": "PC",
    "partido_nombre": "Partido Comunista",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1387,
+   "votaciones": 1408,
+   "vota": 1389,
    "dispensado": 0,
    "no_vota": 19,
    "no_vota_presente": 18,
@@ -78219,7 +78933,7 @@
    "falta_excusada": 1,
    "no_vota_excusado": 1,
    "pct_asistencia": 99.0,
-   "pct_votaciones": 98.6,
+   "pct_votaciones": 98.7,
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 98.7,
    "motivos": {
@@ -78838,6 +79552,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -78847,15 +79567,15 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 101,
+   "sesiones": 103,
+   "asiste": 102,
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 1,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1389,
+   "votaciones": 1408,
+   "vota": 1391,
    "dispensado": 0,
    "no_vota": 17,
    "no_vota_presente": 12,
@@ -79483,6 +80203,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -79492,15 +80218,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1065,
+   "votaciones": 1408,
+   "vota": 1067,
    "dispensado": 0,
    "no_vota": 341,
    "no_vota_presente": 341,
@@ -79509,9 +80235,9 @@
    "falta_excusada": 0,
    "no_vota_excusado": 0,
    "pct_asistencia": 100.0,
-   "pct_votaciones": 75.7,
+   "pct_votaciones": 75.8,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 75.7,
+   "pct_votaciones_ajustado": 75.8,
    "motivos": {},
    "periodos": [],
    "historial": [
@@ -80126,6 +80852,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -80135,15 +80867,15 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1154,
+   "votaciones": 1408,
+   "vota": 1156,
    "dispensado": 0,
    "no_vota": 252,
    "no_vota_presente": 252,
@@ -80769,6 +81501,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -80778,15 +81516,15 @@
    "partido": "PS",
    "partido_nombre": "Partido Socialista",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1242,
+   "votaciones": 1408,
+   "vota": 1244,
    "dispensado": 0,
    "no_vota": 164,
    "no_vota_presente": 164,
@@ -80795,9 +81533,9 @@
    "falta_excusada": 0,
    "no_vota_excusado": 0,
    "pct_asistencia": 100.0,
-   "pct_votaciones": 88.3,
+   "pct_votaciones": 88.4,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 88.3,
+   "pct_votaciones_ajustado": 88.4,
    "motivos": {},
    "periodos": [],
    "historial": [
@@ -81410,6 +82148,12 @@
     {
      "fecha": "2026-11-25",
      "sesion": 4859,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
      "estado": "asiste",
      "motivo": null
     }
@@ -81421,15 +82165,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1266,
+   "votaciones": 1408,
+   "vota": 1268,
    "dispensado": 0,
    "no_vota": 140,
    "no_vota_presente": 140,
@@ -81438,9 +82182,9 @@
    "falta_excusada": 0,
    "no_vota_excusado": 0,
    "pct_asistencia": 100.0,
-   "pct_votaciones": 90.0,
+   "pct_votaciones": 90.1,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 90.0,
+   "pct_votaciones_ajustado": 90.1,
    "motivos": {},
    "periodos": [],
    "historial": [
@@ -82055,6 +82799,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -82064,18 +82814,18 @@
    "partido": "RN",
    "partido_nombre": "Renovación Nacional",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1284,
+   "votaciones": 1408,
+   "vota": 1285,
    "dispensado": 0,
-   "no_vota": 122,
-   "no_vota_presente": 122,
+   "no_vota": 123,
+   "no_vota_presente": 123,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 0,
@@ -82698,6 +83448,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -82707,15 +83463,15 @@
    "partido": "PC",
    "partido_nombre": "Partido Comunista",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1304,
+   "votaciones": 1408,
+   "vota": 1306,
    "dispensado": 0,
    "no_vota": 102,
    "no_vota_presente": 102,
@@ -82724,9 +83480,9 @@
    "falta_excusada": 0,
    "no_vota_excusado": 0,
    "pct_asistencia": 100.0,
-   "pct_votaciones": 92.7,
+   "pct_votaciones": 92.8,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 92.7,
+   "pct_votaciones_ajustado": 92.8,
    "motivos": {},
    "periodos": [],
    "historial": [
@@ -83339,6 +84095,12 @@
     {
      "fecha": "2026-11-25",
      "sesion": 4859,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
      "estado": "asiste",
      "motivo": null
     }
@@ -83350,15 +84112,15 @@
    "partido": "PCCH",
    "partido_nombre": "Partido Cristiano de Chile",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1317,
+   "votaciones": 1408,
+   "vota": 1319,
    "dispensado": 0,
    "no_vota": 89,
    "no_vota_presente": 89,
@@ -83982,6 +84744,12 @@
     {
      "fecha": "2026-11-25",
      "sesion": 4859,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
      "estado": "asiste",
      "motivo": null
     }
@@ -83993,15 +84761,15 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1317,
+   "votaciones": 1408,
+   "vota": 1319,
    "dispensado": 0,
    "no_vota": 89,
    "no_vota_presente": 89,
@@ -84627,6 +85395,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -84636,15 +85410,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1318,
+   "votaciones": 1408,
+   "vota": 1320,
    "dispensado": 0,
    "no_vota": 88,
    "no_vota_presente": 88,
@@ -84653,9 +85427,9 @@
    "falta_excusada": 0,
    "no_vota_excusado": 0,
    "pct_asistencia": 100.0,
-   "pct_votaciones": 93.7,
+   "pct_votaciones": 93.8,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 93.7,
+   "pct_votaciones_ajustado": 93.8,
    "motivos": {},
    "periodos": [],
    "historial": [
@@ -85270,6 +86044,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -85279,15 +86059,15 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1330,
+   "votaciones": 1408,
+   "vota": 1332,
    "dispensado": 0,
    "no_vota": 76,
    "no_vota_presente": 76,
@@ -85913,6 +86693,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -85922,15 +86708,15 @@
    "partido": "DC",
    "partido_nombre": "Partido Demócrata Cristiano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1330,
+   "votaciones": 1408,
+   "vota": 1332,
    "dispensado": 11,
    "no_vota": 65,
    "no_vota_presente": 65,
@@ -86556,6 +87342,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -86565,15 +87357,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1342,
+   "votaciones": 1408,
+   "vota": 1344,
    "dispensado": 0,
    "no_vota": 64,
    "no_vota_presente": 64,
@@ -86582,9 +87374,9 @@
    "falta_excusada": 0,
    "no_vota_excusado": 0,
    "pct_asistencia": 100.0,
-   "pct_votaciones": 95.4,
+   "pct_votaciones": 95.5,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 95.4,
+   "pct_votaciones_ajustado": 95.5,
    "motivos": {},
    "periodos": [],
    "historial": [
@@ -87199,6 +87991,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -87208,15 +88006,15 @@
    "partido": "DC",
    "partido_nombre": "Partido Demócrata Cristiano",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1343,
+   "votaciones": 1408,
+   "vota": 1345,
    "dispensado": 1,
    "no_vota": 62,
    "no_vota_presente": 62,
@@ -87842,6 +88640,661 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
+    }
+   ]
+  },
+  {
+   "id": 1228,
+   "nombre": "Paulina Muñoz Minte",
+   "partido": "PNL",
+   "partido_nombre": "Partido Nacional Libertario",
+   "sexo": "Femenino",
+   "sesiones": 103,
+   "asiste": 103,
+   "inasistencias": 0,
+   "falta_licencia": 0,
+   "falta_trabajo": 0,
+   "falta_justificada": 0,
+   "falta_sin_justificar": 0,
+   "votaciones": 1408,
+   "vota": 1346,
+   "dispensado": 0,
+   "no_vota": 62,
+   "no_vota_presente": 62,
+   "no_vota_licencia": 0,
+   "no_vota_trabajo": 0,
+   "falta_excusada": 0,
+   "no_vota_excusado": 0,
+   "pct_asistencia": 100.0,
+   "pct_votaciones": 95.6,
+   "pct_asistencia_ajustada": 100.0,
+   "pct_votaciones_ajustado": 95.6,
+   "motivos": {},
+   "periodos": [],
+   "historial": [
+    {
+     "fecha": "2026-03-11",
+     "sesion": 4755,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-17",
+     "sesion": 4756,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-18",
+     "sesion": 4757,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-23",
+     "sesion": 4758,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-24",
+     "sesion": 4759,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-24",
+     "sesion": 4760,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-25",
+     "sesion": 4761,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-03-25",
+     "sesion": 4762,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-06",
+     "sesion": 4763,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-07",
+     "sesion": 4764,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-08",
+     "sesion": 4765,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-13",
+     "sesion": 4766,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-14",
+     "sesion": 4767,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-15",
+     "sesion": 4768,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-20",
+     "sesion": 4769,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-21",
+     "sesion": 4770,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-04-22",
+     "sesion": 4771,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-04",
+     "sesion": 4772,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-05",
+     "sesion": 4773,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-05",
+     "sesion": 4774,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-06",
+     "sesion": 4775,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-11",
+     "sesion": 4776,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-12",
+     "sesion": 4777,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-12",
+     "sesion": 4778,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-13",
+     "sesion": 4779,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-18",
+     "sesion": 4780,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-19",
+     "sesion": 4781,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-05-20",
+     "sesion": 4782,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-01",
+     "sesion": 4785,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-02",
+     "sesion": 4783,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-03",
+     "sesion": 4784,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-08",
+     "sesion": 4786,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-09",
+     "sesion": 4787,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-10",
+     "sesion": 4788,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-15",
+     "sesion": 4789,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-16",
+     "sesion": 4790,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-17",
+     "sesion": 4791,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-22",
+     "sesion": 4792,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-23",
+     "sesion": 4793,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-06-24",
+     "sesion": 4794,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-06",
+     "sesion": 4795,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-07",
+     "sesion": 4796,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-08",
+     "sesion": 4797,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-13",
+     "sesion": 4798,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-14",
+     "sesion": 4799,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-15",
+     "sesion": 4800,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-15",
+     "sesion": 4805,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-20",
+     "sesion": 4801,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-21",
+     "sesion": 4802,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-22",
+     "sesion": 4803,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-07-22",
+     "sesion": 4804,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-03",
+     "sesion": 4806,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-04",
+     "sesion": 4807,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-04",
+     "sesion": 4808,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-05",
+     "sesion": 4809,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-10",
+     "sesion": 4810,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-11",
+     "sesion": 4811,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-11",
+     "sesion": 4812,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-12",
+     "sesion": 4813,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-17",
+     "sesion": 4814,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-18",
+     "sesion": 4815,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-18",
+     "sesion": 4816,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-19",
+     "sesion": 4817,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-08-31",
+     "sesion": 4818,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-01",
+     "sesion": 4819,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-02",
+     "sesion": 4820,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-07",
+     "sesion": 4821,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-08",
+     "sesion": 4822,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-09",
+     "sesion": 4823,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-21",
+     "sesion": 4824,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-22",
+     "sesion": 4825,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-22",
+     "sesion": 4826,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-23",
+     "sesion": 4827,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-28",
+     "sesion": 4828,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-29",
+     "sesion": 4832,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-09-30",
+     "sesion": 4833,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-05",
+     "sesion": 4834,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-06",
+     "sesion": 4835,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-06",
+     "sesion": 4836,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-07",
+     "sesion": 4837,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-19",
+     "sesion": 4838,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-20",
+     "sesion": 4839,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-21",
+     "sesion": 4840,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-26",
+     "sesion": 4841,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-27",
+     "sesion": 4842,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-27",
+     "sesion": 4843,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-28",
+     "sesion": 4844,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-10-28",
+     "sesion": 4845,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-02",
+     "sesion": 4846,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-03",
+     "sesion": 4847,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-04",
+     "sesion": 4848,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-09",
+     "sesion": 4849,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-09",
+     "sesion": 4850,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-10",
+     "sesion": 4851,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-11",
+     "sesion": 4852,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-12",
+     "sesion": 4853,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-16",
+     "sesion": 4854,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-17",
+     "sesion": 4855,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-18",
+     "sesion": 4856,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-23",
+     "sesion": 4857,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-24",
+     "sesion": 4858,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-25",
+     "sesion": 4859,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -87851,15 +89304,15 @@
    "partido": "UDI",
    "partido_nombre": "Unión Demócrata Independiente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1345,
+   "votaciones": 1408,
+   "vota": 1347,
    "dispensado": 0,
    "no_vota": 61,
    "no_vota_presente": 61,
@@ -88485,6 +89938,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -88494,15 +89953,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1346,
+   "votaciones": 1408,
+   "vota": 1348,
    "dispensado": 0,
    "no_vota": 60,
    "no_vota_presente": 60,
@@ -89128,647 +90587,10 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
-    }
-   ]
-  },
-  {
-   "id": 1228,
-   "nombre": "Paulina Muñoz Minte",
-   "partido": "PNL",
-   "partido_nombre": "Partido Nacional Libertario",
-   "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 102,
-   "inasistencias": 0,
-   "falta_licencia": 0,
-   "falta_trabajo": 0,
-   "falta_justificada": 0,
-   "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1345,
-   "dispensado": 0,
-   "no_vota": 61,
-   "no_vota_presente": 61,
-   "no_vota_licencia": 0,
-   "no_vota_trabajo": 0,
-   "falta_excusada": 0,
-   "no_vota_excusado": 0,
-   "pct_asistencia": 100.0,
-   "pct_votaciones": 95.7,
-   "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 95.7,
-   "motivos": {},
-   "periodos": [],
-   "historial": [
-    {
-     "fecha": "2026-03-11",
-     "sesion": 4755,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-17",
-     "sesion": 4756,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-18",
-     "sesion": 4757,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-23",
-     "sesion": 4758,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-24",
-     "sesion": 4759,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-24",
-     "sesion": 4760,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-25",
-     "sesion": 4761,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-03-25",
-     "sesion": 4762,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-06",
-     "sesion": 4763,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-07",
-     "sesion": 4764,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-08",
-     "sesion": 4765,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-13",
-     "sesion": 4766,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-14",
-     "sesion": 4767,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-15",
-     "sesion": 4768,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-20",
-     "sesion": 4769,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-21",
-     "sesion": 4770,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-04-22",
-     "sesion": 4771,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-04",
-     "sesion": 4772,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-05",
-     "sesion": 4773,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-05",
-     "sesion": 4774,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-06",
-     "sesion": 4775,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-11",
-     "sesion": 4776,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-12",
-     "sesion": 4777,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-12",
-     "sesion": 4778,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-13",
-     "sesion": 4779,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-18",
-     "sesion": 4780,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-19",
-     "sesion": 4781,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-05-20",
-     "sesion": 4782,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-01",
-     "sesion": 4785,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-02",
-     "sesion": 4783,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-03",
-     "sesion": 4784,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-08",
-     "sesion": 4786,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-09",
-     "sesion": 4787,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-10",
-     "sesion": 4788,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-15",
-     "sesion": 4789,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-16",
-     "sesion": 4790,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-17",
-     "sesion": 4791,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-22",
-     "sesion": 4792,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-23",
-     "sesion": 4793,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-06-24",
-     "sesion": 4794,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-06",
-     "sesion": 4795,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-07",
-     "sesion": 4796,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-08",
-     "sesion": 4797,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-13",
-     "sesion": 4798,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-14",
-     "sesion": 4799,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-15",
-     "sesion": 4800,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-15",
-     "sesion": 4805,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-20",
-     "sesion": 4801,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-21",
-     "sesion": 4802,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-22",
-     "sesion": 4803,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-07-22",
-     "sesion": 4804,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-03",
-     "sesion": 4806,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-04",
-     "sesion": 4807,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-04",
-     "sesion": 4808,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-05",
-     "sesion": 4809,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-10",
-     "sesion": 4810,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-11",
-     "sesion": 4811,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-11",
-     "sesion": 4812,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-12",
-     "sesion": 4813,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-17",
-     "sesion": 4814,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-18",
-     "sesion": 4815,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-18",
-     "sesion": 4816,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-19",
-     "sesion": 4817,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-08-31",
-     "sesion": 4818,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-01",
-     "sesion": 4819,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-02",
-     "sesion": 4820,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-07",
-     "sesion": 4821,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-08",
-     "sesion": 4822,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-09",
-     "sesion": 4823,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-21",
-     "sesion": 4824,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-22",
-     "sesion": 4825,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-22",
-     "sesion": 4826,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-23",
-     "sesion": 4827,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-28",
-     "sesion": 4828,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-29",
-     "sesion": 4832,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-09-30",
-     "sesion": 4833,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-05",
-     "sesion": 4834,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-06",
-     "sesion": 4835,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-06",
-     "sesion": 4836,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-07",
-     "sesion": 4837,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-19",
-     "sesion": 4838,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-20",
-     "sesion": 4839,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-21",
-     "sesion": 4840,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-26",
-     "sesion": 4841,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-27",
-     "sesion": 4842,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-27",
-     "sesion": 4843,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-28",
-     "sesion": 4844,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-10-28",
-     "sesion": 4845,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-02",
-     "sesion": 4846,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-03",
-     "sesion": 4847,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-04",
-     "sesion": 4848,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-09",
-     "sesion": 4849,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-09",
-     "sesion": 4850,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-10",
-     "sesion": 4851,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-11",
-     "sesion": 4852,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-12",
-     "sesion": 4853,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-16",
-     "sesion": 4854,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-17",
-     "sesion": 4855,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-18",
-     "sesion": 4856,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-23",
-     "sesion": 4857,
-     "estado": "asiste",
-     "motivo": null
-    },
-    {
-     "fecha": "2026-11-24",
-     "sesion": 4858,
-     "estado": "asiste",
-     "motivo": null
     },
     {
-     "fecha": "2026-11-25",
-     "sesion": 4859,
+     "fecha": "2026-11-30",
+     "sesion": 4860,
      "estado": "asiste",
      "motivo": null
     }
@@ -89780,15 +90602,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1349,
+   "votaciones": 1408,
+   "vota": 1351,
    "dispensado": 0,
    "no_vota": 57,
    "no_vota_presente": 57,
@@ -89797,9 +90619,9 @@
    "falta_excusada": 0,
    "no_vota_excusado": 0,
    "pct_asistencia": 100.0,
-   "pct_votaciones": 95.9,
+   "pct_votaciones": 96.0,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 95.9,
+   "pct_votaciones_ajustado": 96.0,
    "motivos": {},
    "periodos": [],
    "historial": [
@@ -90414,6 +91236,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -90423,15 +91251,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1352,
+   "votaciones": 1408,
+   "vota": 1354,
    "dispensado": 0,
    "no_vota": 54,
    "no_vota_presente": 54,
@@ -91057,6 +91885,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -91066,15 +91900,15 @@
    "partido": "FA",
    "partido_nombre": "Frente Amplio",
    "sexo": "",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1356,
+   "votaciones": 1408,
+   "vota": 1358,
    "dispensado": 0,
    "no_vota": 50,
    "no_vota_presente": 50,
@@ -91700,6 +92534,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -91709,15 +92549,15 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1355,
+   "votaciones": 1408,
+   "vota": 1357,
    "dispensado": 0,
    "no_vota": 51,
    "no_vota_presente": 51,
@@ -92341,6 +93181,12 @@
     {
      "fecha": "2026-11-25",
      "sesion": 4859,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
      "estado": "asiste",
      "motivo": null
     }
@@ -92352,15 +93198,15 @@
    "partido": "PNL",
    "partido_nombre": "Partido Nacional Libertario",
    "sexo": "",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1355,
+   "votaciones": 1408,
+   "vota": 1357,
    "dispensado": 0,
    "no_vota": 51,
    "no_vota_presente": 51,
@@ -92986,6 +93832,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -92995,15 +93847,15 @@
    "partido": "PS",
    "partido_nombre": "Partido Socialista",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1357,
+   "votaciones": 1408,
+   "vota": 1359,
    "dispensado": 0,
    "no_vota": 49,
    "no_vota_presente": 49,
@@ -93629,6 +94481,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -93638,15 +94496,15 @@
    "partido": "DC",
    "partido_nombre": "Partido Demócrata Cristiano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1358,
+   "votaciones": 1408,
+   "vota": 1360,
    "dispensado": 0,
    "no_vota": 48,
    "no_vota_presente": 48,
@@ -94272,6 +95130,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -94281,15 +95145,15 @@
    "partido": "RN",
    "partido_nombre": "Renovación Nacional",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1366,
+   "votaciones": 1408,
+   "vota": 1368,
    "dispensado": 0,
    "no_vota": 40,
    "no_vota_presente": 40,
@@ -94915,6 +95779,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -94924,15 +95794,15 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1375,
+   "votaciones": 1408,
+   "vota": 1377,
    "dispensado": 0,
    "no_vota": 31,
    "no_vota_presente": 31,
@@ -95558,6 +96428,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -95567,26 +96443,26 @@
    "partido": "IND",
    "partido_nombre": "Independientes",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1378,
+   "votaciones": 1408,
+   "vota": 1379,
    "dispensado": 0,
-   "no_vota": 28,
-   "no_vota_presente": 28,
+   "no_vota": 29,
+   "no_vota_presente": 29,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 0,
    "no_vota_excusado": 0,
    "pct_asistencia": 100.0,
-   "pct_votaciones": 98.0,
+   "pct_votaciones": 97.9,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 98.0,
+   "pct_votaciones_ajustado": 97.9,
    "motivos": {},
    "periodos": [],
    "historial": [
@@ -96201,24 +97077,30 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
   {
-   "id": 1247,
-   "nombre": "Javiera Rodríguez Pascual",
-   "partido": "PREP",
-   "partido_nombre": "Partido Republicano",
-   "sexo": "",
-   "sesiones": 102,
-   "asiste": 102,
+   "id": 1209,
+   "nombre": "Matías Fernández Hartwig",
+   "partido": "FA",
+   "partido_nombre": "Frente Amplio",
+   "sexo": "Masculino",
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1379,
+   "votaciones": 1408,
+   "vota": 1381,
    "dispensado": 0,
    "no_vota": 27,
    "no_vota_presente": 27,
@@ -96844,35 +97726,41 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
   {
-   "id": 1209,
-   "nombre": "Matías Fernández Hartwig",
-   "partido": "FA",
-   "partido_nombre": "Frente Amplio",
-   "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "id": 1247,
+   "nombre": "Javiera Rodríguez Pascual",
+   "partido": "PREP",
+   "partido_nombre": "Partido Republicano",
+   "sexo": "",
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1380,
+   "votaciones": 1408,
+   "vota": 1381,
    "dispensado": 0,
-   "no_vota": 26,
-   "no_vota_presente": 26,
+   "no_vota": 27,
+   "no_vota_presente": 27,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
    "falta_excusada": 0,
    "no_vota_excusado": 0,
    "pct_asistencia": 100.0,
-   "pct_votaciones": 98.2,
+   "pct_votaciones": 98.1,
    "pct_asistencia_ajustada": 100.0,
-   "pct_votaciones_ajustado": 98.2,
+   "pct_votaciones_ajustado": 98.1,
    "motivos": {},
    "periodos": [],
    "historial": [
@@ -97487,6 +98375,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -97496,15 +98390,15 @@
    "partido": "PC",
    "partido_nombre": "Partido Comunista",
    "sexo": "Femenino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1381,
+   "votaciones": 1408,
+   "vota": 1383,
    "dispensado": 0,
    "no_vota": 25,
    "no_vota_presente": 25,
@@ -98130,6 +99024,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -98139,15 +99039,15 @@
    "partido": "PDG",
    "partido_nombre": "Partido de la Gente",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1382,
+   "votaciones": 1408,
+   "vota": 1384,
    "dispensado": 0,
    "no_vota": 24,
    "no_vota_presente": 24,
@@ -98773,6 +99673,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -98782,15 +99688,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1385,
+   "votaciones": 1408,
+   "vota": 1387,
    "dispensado": 0,
    "no_vota": 21,
    "no_vota_presente": 21,
@@ -99416,6 +100322,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -99425,15 +100337,15 @@
    "partido": "PREP",
    "partido_nombre": "Partido Republicano",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1392,
+   "votaciones": 1408,
+   "vota": 1394,
    "dispensado": 0,
    "no_vota": 14,
    "no_vota_presente": 14,
@@ -100059,6 +100971,12 @@
      "sesion": 4859,
      "estado": "asiste",
      "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
+     "estado": "asiste",
+     "motivo": null
     }
    ]
   },
@@ -100068,15 +100986,15 @@
    "partido": "PC",
    "partido_nombre": "Partido Comunista",
    "sexo": "Masculino",
-   "sesiones": 102,
-   "asiste": 102,
+   "sesiones": 103,
+   "asiste": 103,
    "inasistencias": 0,
    "falta_licencia": 0,
    "falta_trabajo": 0,
    "falta_justificada": 0,
    "falta_sin_justificar": 0,
-   "votaciones": 1406,
-   "vota": 1394,
+   "votaciones": 1408,
+   "vota": 1396,
    "dispensado": 0,
    "no_vota": 12,
    "no_vota_presente": 12,
@@ -100700,6 +101618,12 @@
     {
      "fecha": "2026-11-25",
      "sesion": 4859,
+     "estado": "asiste",
+     "motivo": null
+    },
+    {
+     "fecha": "2026-11-30",
+     "sesion": 4860,
      "estado": "asiste",
      "motivo": null
     }
