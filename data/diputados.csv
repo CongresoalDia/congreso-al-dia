@@ -1,156 +1,156 @@
 ﻿id;nombre;partido;partido_nombre;sexo;sesiones;asiste;inasistencias;falta_licencia;falta_trabajo;falta_justificada;falta_sin_justificar;votaciones;vota;dispensado;no_vota;no_vota_presente;no_vota_licencia;no_vota_trabajo;falta_excusada;no_vota_excusado;pct_asistencia;pct_votaciones;pct_asistencia_ajustada;pct_votaciones_ajustado
-1107;María Francisca Bello Campos;FA;Frente Amplio;Femenino;105;3;102;102;0;0;0;1429;1;0;1428;3;1425;0;102;1425;2.9;0.1;;
-1148;Javiera Morales Alvarado;FA;Frente Amplio;Femenino;105;7;98;98;0;0;0;1429;104;0;1325;4;1321;0;98;1321;6.7;7.3;;96.3
-1153;Coca Ericka Ñanco Vásquez;FA;Frente Amplio;;105;34;71;70;0;0;1;1429;283;0;1146;30;1113;0;70;1113;32.4;19.8;97.1;89.6
-1192;Lilian Betancurt Delgado;PDG;Partido de la Gente;Femenino;105;60;45;40;0;3;2;1429;817;0;612;219;333;0;43;375;57.1;57.2;96.8;77.5
-1021;Andrés Celis Montt;RN;Renovación Nacional;Masculino;105;61;44;36;0;4;4;1429;530;0;899;28;813;0;40;838;58.1;37.1;93.8;89.7
-1157;Marlene Pérez Cartes;IND;Independientes;Femenino;105;68;37;21;0;6;10;1429;574;0;855;109;445;0;27;576;64.8;40.2;87.2;67.3
-1012;Boris Barrera Moreno;PC;Partido Comunista;Masculino;105;69;36;15;0;19;2;1429;606;0;823;21;576;0;30;757;65.7;42.4;92.0;90.2
-1117;Nathalie Castillo Rojas;PC;Partido Comunista;;105;81;24;13;0;5;6;1429;1103;0;326;81;85;0;18;123;77.1;77.2;93.1;84.5
-1152;Gloria Naveillan Arriagada;PNL;Partido Nacional Libertario;Femenino;105;85;20;7;0;11;2;1429;876;0;553;414;37;0;18;109;81.0;61.3;97.7;66.4
-1015;Jorge Brito Hasbún;FA;Frente Amplio;Masculino;105;85;20;15;4;1;0;1429;1181;0;248;80;134;26;20;168;81.0;82.6;100.0;93.7
-1039;Pamela Jiles Moreno;PDG;Partido de la Gente;Femenino;105;87;18;12;5;0;1;1429;639;0;790;158;495;94;17;589;82.9;44.7;98.9;76.1
-1074;Marisela Santibáñez Novoa;IND;Independientes;Femenino;101;84;17;4;0;9;4;1429;815;0;614;232;33;0;11;305;83.2;57.0;93.3;72.5
-872;Jaime Mulet Martínez;FRVS;Federación Regionalista Verde Social;Masculino;105;88;17;0;0;11;6;1429;778;0;651;293;0;0;8;46;83.8;54.4;90.7;56.3
-1009;Jorge Alessandri Vergara;UDI;Unión Demócrata Independiente;Masculino;105;91;14;0;7;7;0;1429;771;0;658;464;0;88;10;167;86.7;54.0;95.8;61.1
-1100;Cristián Araya Lerdo de Tejada;PREP;Partido Republicano;Masculino;105;91;14;0;7;6;1;1429;1183;0;246;55;0;98;10;125;86.7;82.8;95.8;90.7
-1236;Paula Olmos Contreras;PDG;Partido de la Gente;Femenino;105;91;14;4;2;8;0;1429;1210;0;219;99;49;12;14;120;86.7;84.7;100.0;92.4
-1212;Erich Grohs Marín;PNL;Partido Nacional Libertario;Masculino;105;92;13;5;0;8;0;1429;1073;0;356;225;66;0;13;131;87.6;75.1;100.0;82.7
-1240;Zandra Parisi Fernández;PDG;Partido de la Gente;Femenino;104;92;12;0;0;11;1;1429;1163;0;266;106;0;0;8;92;88.5;81.4;95.8;87.0
-1025;Catalina Del Real Mihovilovic;PREP;Partido Republicano;Femenino;105;93;12;0;0;11;1;1429;1204;0;225;104;0;0;7;57;88.6;84.3;94.9;87.8
-1086;Gonzalo Winter Etcheberry;FA;Frente Amplio;Masculino;105;94;11;0;5;5;1;1429;857;0;572;94;0;53;5;53;89.5;60.0;94.0;62.3
-1128;Ana María Gazmuri Vieira;PAH;Partido Acción Humanista;Femenino;105;94;11;0;0;11;0;1429;1278;0;151;52;0;0;4;36;89.5;89.4;93.1;91.7
-1102;Roberto Arroyo Muñoz;IND;Independientes;Masculino;105;95;10;7;0;3;0;1429;1203;0;226;125;53;0;7;53;90.5;84.2;96.9;87.4
-1176;Hotuiti Teao Drago;IND;Independientes;Masculino;105;95;10;0;0;9;1;1429;1220;0;209;108;0;0;9;92;90.5;85.4;99.0;91.2
-1172;Stephan Schubert Rubio;PREP;Partido Republicano;Masculino;105;95;10;0;9;0;1;1429;1289;1;139;52;0;78;9;78;90.5;90.3;99.0;95.5
-1077;Raúl Soto Mardones;PPD;Partido Por la Democracia;Masculino;105;96;9;0;4;5;0;1429;892;0;537;415;0;26;5;88;91.4;62.4;96.0;66.5
-1140;Daniel Lilayu Vivanco;UDI;Unión Demócrata Independiente;Masculino;105;96;9;0;0;9;0;1429;1132;0;297;160;0;0;9;137;91.4;79.2;100.0;87.6
-1175;Cristián Tapia Ramos;IND;Independientes;Masculino;105;96;9;0;1;6;2;1429;1177;0;252;162;0;15;7;82;91.4;82.4;98.0;87.4
-1065;Guillermo Ramírez Diez;UDI;Unión Demócrata Independiente;Masculino;105;97;8;0;0;8;0;1429;1033;0;396;315;0;0;0;0;92.4;72.3;92.4;72.3
-1234;Mario Olavarría Rodríguez;UDI;Unión Demócrata Independiente;Masculino;105;97;8;0;0;3;5;1429;1134;0;295;211;0;0;0;0;92.4;79.4;92.4;79.4
-1142;Daniel Manouchehri Lobos;PS;Partido Socialista;Masculino;105;97;8;0;0;8;0;1429;1147;0;282;237;0;0;0;0;92.4;80.3;92.4;80.3
-1131;Mauro González Villarroel;RN;Renovación Nacional;Masculino;105;97;8;0;2;6;0;1429;1162;20;247;181;0;16;5;33;92.4;82.5;97.0;84.4
-1183;Flor Weisse Novoa;UDI;Unión Demócrata Independiente;Femenino;105;97;8;0;8;0;0;1429;1229;0;200;152;0;48;8;48;92.4;86.0;100.0;89.0
-1180;Consuelo Veloso Ávila;FA;Frente Amplio;Femenino;105;97;8;0;2;4;2;1429;1251;0;178;116;0;21;6;53;92.4;87.5;98.0;90.9
-1216;Stephanie Jéldrez Ortiz;PREP;Partido Republicano;Femenino;105;97;8;3;0;4;1;1429;1292;0;137;84;38;0;7;50;92.4;90.4;99.0;93.7
-1211;Sofía González Cortés;PC;Partido Comunista;Femenino;105;97;8;0;4;3;1;1429;1363;0;66;8;0;26;7;50;92.4;95.4;99.0;98.8
-1143;Cristóbal Martínez Ramírez;UDI;Unión Demócrata Independiente;Masculino;105;98;7;0;0;7;0;1429;1167;0;262;218;0;0;1;9;93.3;81.7;94.2;82.2
-1116;Felipe Camaño Cárdenas;IND;Independientes;Masculino;105;98;7;4;0;2;1;1429;1194;0;235;162;41;0;6;53;93.3;83.6;99.0;86.8
-815;Sergio Bobadilla Muñoz;UDI;Unión Demócrata Independiente;Masculino;105;98;7;0;7;0;0;1429;1200;0;229;114;0;115;7;115;93.3;84.0;100.0;91.3
-1087;Gael Yeomans Araya;FA;Frente Amplio;Femenino;105;98;7;1;2;3;1;1429;1240;0;189;145;4;13;6;42;93.3;86.8;99.0;89.4
-1252;Constanza Schonhaut Soto;FA;Frente Amplio;;105;98;7;4;0;1;2;1429;1279;0;150;43;47;0;4;47;93.3;89.5;97.0;92.5
-1165;Agustín Romero Leiva;PREP;Partido Republicano;Masculino;105;98;7;0;0;7;0;1429;1307;0;122;84;0;0;3;12;93.3;91.5;96.1;92.2
-1250;Bernardo Salinas Maya;PC;Partido Comunista;Masculino;105;98;7;3;0;4;0;1429;1309;0;120;23;48;0;7;97;93.3;91.6;100.0;98.3
-986;Marcela Hernando Pérez;PR;Partido Radical de Chile;Femenino;105;98;7;0;0;7;0;1429;1310;0;119;56;0;0;0;0;93.3;91.7;93.3;91.7
-1248;Felipe Ross Correa;PREP;Partido Republicano;Masculino;105;98;7;0;0;6;1;1429;1333;0;96;41;0;0;2;12;93.3;93.3;95.1;94.1
-1108;Juan Carlos Beltrán Silva;RN;Renovación Nacional;Masculino;105;98;7;1;0;5;1;1429;1339;0;90;50;2;0;6;39;93.3;93.7;99.0;96.3
-1044;Raúl Leiva Carvajal;PS;Partido Socialista;Masculino;105;99;6;0;2;3;1;1429;846;2;581;508;0;24;2;24;94.3;59.3;96.1;60.3
-1225;Cristian Menchaca Pinochet;IND;Independientes;Masculino;105;99;6;6;0;0;0;1429;1021;0;408;315;93;0;6;93;94.3;71.4;100.0;76.4
-1038;Marcos Ilabaca Cerda;PS;Partido Socialista;Masculino;105;99;6;0;5;1;0;1429;1212;0;217;150;0;53;5;53;94.3;84.8;99.0;88.1
-1105;Héctor Barría Angulo;DC;Partido Demócrata Cristiano;;105;99;6;0;0;5;1;1429;1226;0;203;143;0;0;5;52;94.3;85.8;99.0;89.0
-1061;Andrea Parra Sauterel;PPD;Partido Por la Democracia;Femenino;105;99;6;0;3;2;1;1429;1254;0;175;72;0;76;5;94;94.3;87.8;99.0;93.9
-1251;Macarena Santelices Cañas;IND;Independientes;Femenino;105;99;6;0;0;6;0;1429;1266;0;163;116;0;0;6;47;94.3;88.6;100.0;91.6
-1189;Jaime Bassa Mercado;FA;Frente Amplio;Masculino;105;99;6;4;0;1;1;1429;1308;0;121;79;30;0;5;37;94.3;91.5;99.0;94.0
-1099;Jaime Araya Guerrero;IND;Independientes;;105;100;5;0;0;1;4;1429;928;0;501;451;0;0;1;9;95.2;64.9;96.2;65.4
-1062;Joanna Pérez Olea;DEM;Partido Demócratas Chile;Femenino;105;100;5;0;1;2;2;1429;1048;0;381;335;0;15;3;29;95.2;73.3;98.0;74.9
-1127;Lorena Fries Monleón;FA;Frente Amplio;Femenino;105;100;5;0;0;5;0;1429;1101;0;328;282;0;0;1;5;95.2;77.0;96.2;77.3
-1207;Valentina Cáceres Monsálvez;IND;Independientes;Femenino;105;100;5;0;0;4;1;1429;1137;0;292;259;0;0;4;32;95.2;79.6;99.0;81.4
-1221;Benjamín Lorca Inzunza;PREP;Partido Republicano;Masculino;105;100;5;0;0;5;0;1429;1192;0;237;182;0;0;5;55;95.2;83.4;100.0;86.8
-1075;Diego Schalper Sepúlveda;RN;Renovación Nacional;Masculino;105;100;5;0;0;4;1;1429;1212;0;217;181;0;0;1;3;95.2;84.8;96.2;85.0
-1220;Leandro Kunstmann Collado;PREP;Partido Republicano;Masculino;105;100;5;3;0;2;0;1429;1250;0;179;50;111;0;5;129;95.2;87.5;100.0;96.2
-1219;Tomás Kast Sommerhoff;EVOP;Evolución Política;Masculino;105;100;5;0;0;5;0;1429;1264;7;158;118;0;0;5;40;95.2;88.9;100.0;91.5
-1114;Félix Bugueño Sotelo;FA;Frente Amplio;;105;100;5;0;0;4;1;1429;1284;0;145;110;0;0;4;32;95.2;89.9;99.0;91.9
-1254;Ignacio Urcullú Clèment-Lund;PREP;Partido Republicano;Masculino;105;100;5;0;4;1;0;1429;1348;0;81;28;0;26;5;53;95.2;94.3;100.0;98.0
-1082;Cristóbal Urruticoechea Ríos;PNL;Partido Nacional Libertario;Masculino;105;101;4;0;0;3;1;1429;822;0;607;589;0;0;3;15;96.2;57.5;99.0;58.1
-1181;Nelson Venegas Salazar;PS;Partido Socialista;Masculino;105;101;4;0;0;3;1;1429;1027;0;402;366;0;0;3;33;96.2;71.9;99.0;73.6
-1178;Héctor Ulloa Aguilera;IND;Independientes;Masculino;105;101;4;0;0;4;0;1429;1109;0;320;295;0;0;4;25;96.2;77.6;100.0;79.0
-1073;Juan Santana Castillo;PS;Partido Socialista;Masculino;105;101;4;0;0;1;3;1429;1144;0;285;254;0;0;1;9;96.2;80.1;97.1;80.6
-843;René Manuel García García;RN;Renovación Nacional;Masculino;105;101;4;0;4;0;0;1429;1145;2;282;260;0;22;4;22;96.2;80.2;100.0;81.5
-1261;Daniel Valenzuela Salazar;IND;Independientes;Masculino;105;101;4;1;2;1;0;1429;1250;0;179;131;15;27;4;48;96.2;87.5;100.0;90.5
-1217;Pier Karlezi Hazleby;PNL;Partido Nacional Libertario;Masculino;105;101;4;0;0;4;0;1429;1262;0;167;125;0;0;0;0;96.2;88.3;96.2;88.3
-1146;José Carlos Meza Pereira;PREP;Partido Republicano;Masculino;105;101;4;4;0;0;0;1429;1297;0;132;101;31;0;4;31;96.2;90.8;100.0;92.8
-1259;Juan Marcelo Valenzuela Henríquez;PDG;Partido de la Gente;Masculino;105;101;4;0;2;2;0;1429;1304;0;125;92;0;17;3;28;96.2;91.3;99.0;93.1
-1241;Patricio Pinilla Valencia;DC;Partido Demócrata Cristiano;Masculino;105;101;4;0;1;3;0;1429;1306;3;120;89;0;5;4;31;96.2;91.6;100.0;93.6
-1256;Tatiana Urrutia Herrera;FA;Frente Amplio;;105;101;4;0;0;4;0;1429;1309;0;120;79;0;0;4;41;96.2;91.6;100.0;94.3
-1264;Fernando Zamorano Peralta;PPD;Partido Por la Democracia;Masculino;105;101;4;0;0;4;0;1429;1309;0;120;90;0;0;4;30;96.2;91.6;100.0;93.6
-1243;Tamara Ramírez Ramírez;PDG;Partido de la Gente;Femenino;105;101;4;3;0;1;0;1429;1333;0;96;73;10;0;4;23;96.2;93.3;100.0;94.8
-1244;Claudia Reyes Larenas;PREP;Partido Republicano;Femenino;105;101;4;4;0;0;0;1429;1340;0;89;48;41;0;4;41;96.2;93.8;100.0;96.5
-1245;Alejandro Riquelme Ducci;PREP;Partido Republicano;Masculino;105;101;4;0;2;1;1;1429;1364;5;60;20;0;27;3;31;96.2;95.8;99.0;97.9
-1238;Álvaro Ortiz Vera;DC;Partido Demócrata Cristiano;Masculino;105;101;4;0;4;0;0;1429;1370;0;59;25;0;34;4;34;96.2;95.9;100.0;98.2
-1205;Carlos Cuadrado Prats;PPD;Partido Por la Democracia;Masculino;105;102;3;0;3;0;0;1429;1177;0;252;212;0;40;3;40;97.1;82.4;100.0;84.7
-1249;Omar Sabat Guzmán;IND;Independientes;Masculino;105;102;3;0;0;3;0;1429;1250;0;179;152;0;0;3;27;97.1;87.5;100.0;89.2
-1223;Hans Marowski Cuevas;PNL;Partido Nacional Libertario;;105;102;3;0;1;1;1;1429;1286;0;143;105;0;22;2;33;97.1;90.0;99.0;92.1
-1239;Fabián Ossandón Briceño;PDG;Partido de la Gente;Masculino;105;102;3;0;0;3;0;1429;1312;0;117;85;0;0;3;32;97.1;91.8;100.0;93.9
-1226;José Montalva Feuerhake;IND;Independientes;Masculino;105;102;3;0;0;3;0;1429;1315;0;114;104;0;0;0;0;97.1;92.0;97.1;92.0
-1104;Chiara Barchiesi Chávez;PREP;Partido Republicano;Femenino;105;102;3;0;0;3;0;1429;1322;0;107;75;0;0;3;32;97.1;92.5;100.0;94.6
-1170;Luis Sánchez Ossa;PREP;Partido Republicano;Masculino;105;102;3;0;3;0;0;1429;1338;0;91;47;0;44;3;44;97.1;93.6;100.0;96.6
-1204;Francisco Crisóstomo Llanos;PS;Partido Socialista;Masculino;105;102;3;0;2;0;1;1429;1362;0;67;40;0;21;2;21;97.1;95.3;99.0;96.7
-1150;Benjamín Moreno Bascur;PREP;Partido Republicano;Masculino;105;102;3;0;1;2;0;1429;1363;0;66;34;0;14;3;32;97.1;95.4;100.0;97.6
-1242;Rodrigo Ramírez Parra;IND;Independientes;Masculino;105;102;3;0;2;1;0;1429;1381;0;48;35;0;4;3;13;97.1;96.6;100.0;97.5
-803;René Alinco Bustos;IND;Independientes;Masculino;105;103;2;0;0;2;0;1429;1081;0;348;330;0;0;2;18;98.1;75.6;100.0;76.6
-1054;Francesca Muñoz González;PCCH;Partido Cristiano de Chile;Femenino;105;103;2;0;0;2;0;1429;1164;0;265;248;0;0;2;17;98.1;81.5;100.0;82.4
-1159;Lorena Pizarro Sierra;PC;Partido Comunista;Femenino;105;103;2;0;0;1;1;1429;1172;0;257;249;0;0;1;5;98.1;82.0;99.0;82.3
-1110;Carlos Bianchi Chelech;IND;Independientes;Masculino;105;103;2;0;0;2;0;1429;1218;0;211;200;0;0;2;11;98.1;85.2;100.0;85.9
-1141;Luis Malla Valenzuela;PL;Partido Liberal de Chile;Masculino;105;103;2;0;0;2;0;1429;1251;0;178;155;0;0;2;23;98.1;87.5;100.0;89.0
-1208;Jorge Díaz Ibarra;DC;Partido Demócrata Cristiano;Masculino;105;103;2;0;0;2;0;1429;1298;0;131;104;0;0;2;27;98.1;90.8;100.0;92.6
-1059;Ximena Ossandón Irarrázabal;RN;Renovación Nacional;Femenino;105;103;2;0;0;2;0;1429;1307;7;115;103;0;0;2;12;98.1;91.9;100.0;92.7
-1060;Luis Pardo Sáinz;RN;Renovación Nacional;Masculino;105;103;2;0;0;2;0;1429;1317;0;112;106;0;0;2;6;98.1;92.2;100.0;92.6
-1257;Alejandra Valdebenito Torres;UDI;Unión Demócrata Independiente;Femenino;105;103;2;0;0;2;0;1429;1321;0;108;90;0;0;2;18;98.1;92.4;100.0;93.6
-1222;Andrea Macías Palma;PS;Partido Socialista;Femenino;105;103;2;0;0;2;0;1429;1328;0;101;83;0;0;2;18;98.1;92.9;100.0;94.1
-1171;Emilia Schneider Videla;FA;Frente Amplio;Femenino;105;103;2;0;0;1;1;1429;1338;0;91;83;0;0;1;5;98.1;93.6;99.0;94.0
-1191;Valentina Becerra Peña;PREP;Partido Republicano;Femenino;105;103;2;0;0;2;0;1429;1327;20;82;66;0;0;2;16;98.1;94.2;100.0;95.3
-1227;Claudia Mora Vega;RN;Renovación Nacional;Femenino;105;103;2;0;0;2;0;1429;1347;0;82;72;0;0;2;10;98.1;94.3;100.0;94.9
-1186;Ignacio Achurra Díaz;FA;Frente Amplio;;105;103;2;2;0;0;0;1429;1358;0;71;50;21;0;2;21;98.1;95.0;100.0;96.4
-1263;Sebastián Zamora Soto;IND;Independientes;;105;103;2;0;1;1;0;1429;1367;0;62;27;0;22;2;35;98.1;95.7;100.0;98.1
-915;Germán Verdugo Soto;PNL;Partido Nacional Libertario;Masculino;105;103;2;0;0;1;1;1429;1386;0;43;21;0;0;1;22;98.1;97.0;99.0;98.5
-1200;Cristian Contreras Radovic;PDG;Partido de la Gente;Masculino;105;103;2;0;0;0;2;1429;1403;0;26;17;0;0;0;0;98.1;98.2;98.1;98.2
-1013;Alejandro Bernales Maldonado;PL;Partido Liberal de Chile;Masculino;105;104;1;0;0;1;0;1429;1067;0;362;353;0;0;1;9;99.0;74.7;100.0;75.1
-1017;Álvaro Carter Fernández;PREP;Partido Republicano;Masculino;105;104;1;0;1;0;0;1429;1076;8;345;323;0;22;1;22;99.0;75.7;100.0;76.9
-1214;Constanza Hube Portus;UDI;Unión Demócrata Independiente;Femenino;105;104;1;0;0;1;0;1429;1107;0;322;318;0;0;1;4;99.0;77.5;100.0;77.7
-1028;Eduardo Durán Salinas;RN;Renovación Nacional;Masculino;105;104;1;0;0;1;0;1429;1145;0;284;282;0;0;1;2;99.0;80.1;100.0;80.2
-1235;Javier Olivares Avendaño;PDG;Partido de la Gente;Masculino;105;104;1;0;0;1;0;1429;1244;0;185;174;0;0;1;11;99.0;87.1;100.0;87.7
-1132;Jorge Guzmán Zepeda;EVOP;Evolución Política;Masculino;105;104;1;0;0;0;1;1429;1262;0;167;160;0;0;0;0;99.0;88.3;99.0;88.3
-1246;José Antonio Rivas Villalobos;PS;Partido Socialista;Masculino;105;104;1;0;0;1;0;1429;1271;0;158;158;0;0;1;0;99.0;88.9;100.0;88.9
-1174;Marco Antonio Sulantay Olivares;UDI;Unión Demócrata Independiente;Masculino;105;104;1;0;0;1;0;1429;1281;0;148;139;0;0;1;9;99.0;89.6;100.0;90.2
-1133;Juan Irarrázaval Rossel;PREP;Partido Republicano;Masculino;105;104;1;0;0;1;0;1429;1314;0;115;112;0;0;1;3;99.0;92.0;100.0;92.1
-1182;Sebastián Videla Castillo;IND;Independientes;Masculino;105;104;1;0;0;0;1;1429;1340;0;89;75;0;0;0;0;99.0;93.8;99.0;93.8
-1230;Alex Nahuelquin Nahuelquin;PDG;Partido de la Gente;Masculino;105;104;1;0;0;1;0;1429;1351;0;78;72;0;0;1;6;99.0;94.5;100.0;94.9
-1232;Cristian Neira Martínez;PREP;Partido Republicano;Masculino;105;104;1;0;0;0;1;1429;1352;0;77;68;0;0;0;0;99.0;94.6;99.0;94.6
-1203;Sebastián Cristoffanini Jaraquemada;PREP;Partido Republicano;Masculino;105;104;1;0;0;1;0;1429;1357;0;72;69;0;0;1;3;99.0;95.0;100.0;95.2
-1195;Carlos Carvajal Gallardo;IND;Independientes;Masculino;105;104;1;0;0;0;1;1429;1379;0;50;45;0;0;0;0;99.0;96.5;99.0;96.5
-1258;Guillermo Valdés Carmona;PDG;Partido de la Gente;Masculino;105;104;1;0;0;0;1;1429;1380;0;49;40;0;0;0;0;99.0;96.6;99.0;96.6
-1262;Diego Vergara Rodríguez;PREP;Partido Republicano;Masculino;105;104;1;0;0;1;0;1429;1384;0;45;37;0;0;1;8;99.0;96.9;100.0;97.4
-1173;Daniela Serrano Salazar;PC;Partido Comunista;Femenino;105;104;1;0;0;1;0;1429;1407;0;22;21;0;0;1;1;99.0;98.5;100.0;98.5
-1255;Eileen Urqueta Rojas;PDG;Partido de la Gente;Femenino;105;104;1;0;0;1;0;1429;1410;0;19;14;0;0;1;5;99.0;98.7;100.0;99.0
-1194;Daniel Bustos Leal;PREP;Partido Republicano;Masculino;105;105;0;0;0;0;0;1429;1085;0;344;344;0;0;0;0;100.0;75.9;100.0;75.9
-1233;Ricardo Neumann Bertín;UDI;Unión Demócrata Independiente;Masculino;105;105;0;0;0;0;0;1429;1177;0;252;252;0;0;0;0;100.0;82.4;100.0;82.4
-1260;César Valenzuela Maass;PS;Partido Socialista;Masculino;105;105;0;0;0;0;0;1429;1263;0;166;166;0;0;0;0;100.0;88.4;100.0;88.4
-1166;Natalia Romero Talguia;IND;Independientes;;105;105;0;0;0;0;0;1429;1286;0;143;143;0;0;0;0;100.0;90.0;100.0;90.0
-1237;Francisco Orrego Gutiérrez;RN;Renovación Nacional;Masculino;105;105;0;0;0;0;0;1429;1304;0;125;125;0;0;0;0;100.0;91.3;100.0;91.3
-1122;Luis Alberto Cuello Peña y Lillo;PC;Partido Comunista;Masculino;105;105;0;0;0;0;0;1429;1327;0;102;102;0;0;0;0;100.0;92.9;100.0;92.9
-1177;Carolina Tello Rojas;FA;Frente Amplio;Femenino;105;105;0;0;0;0;0;1429;1338;0;91;91;0;0;0;0;100.0;93.6;100.0;93.6
-1119;Sara Concha Smith;PCCH;Partido Cristiano de Chile;Femenino;105;105;0;0;0;0;0;1429;1339;0;90;90;0;0;0;0;100.0;93.7;100.0;93.7
-1184;Roberto Celedón Fernández;IND;Independientes;Masculino;105;105;0;0;0;0;0;1429;1341;0;88;88;0;0;0;0;100.0;93.8;100.0;93.8
-1202;Eduardo Cretton Rebolledo;UDI;Unión Demócrata Independiente;Masculino;105;105;0;0;0;0;0;1429;1349;0;80;80;0;0;0;0;100.0;94.4;100.0;94.4
-1229;Javier Muñoz Riquelme;DC;Partido Demócrata Cristiano;Masculino;105;105;0;0;0;0;0;1429;1349;11;69;69;0;0;0;0;100.0;95.1;100.0;95.1
-1199;Jaime Coloma Álamos;UDI;Unión Demócrata Independiente;Masculino;105;105;0;0;0;0;0;1429;1364;0;65;65;0;0;0;0;100.0;95.5;100.0;95.5
-1210;Gustavo Gatica Villarroel;IND;Independientes;Masculino;105;105;0;0;0;0;0;1429;1365;0;64;64;0;0;0;0;100.0;95.5;100.0;95.5
-1228;Paulina Muñoz Minte;PNL;Partido Nacional Libertario;Femenino;105;105;0;0;0;0;0;1429;1364;0;65;65;0;0;0;0;100.0;95.5;100.0;95.5
-1196;Priscilla Castillo Gerli;DC;Partido Demócrata Cristiano;Femenino;105;105;0;0;0;0;0;1429;1365;1;63;63;0;0;0;0;100.0;95.6;100.0;95.6
-1206;Carolina Cucumides Calderón;IND;Independientes;Femenino;105;105;0;0;0;0;0;1429;1369;0;60;60;0;0;0;0;100.0;95.8;100.0;95.8
-1198;Paz Charpentier Rajcevich;PREP;Partido Republicano;Femenino;105;105;0;0;0;0;0;1429;1371;0;58;58;0;0;0;0;100.0;95.9;100.0;95.9
-1187;Carlo Arqueros Pizarro;PREP;Partido Republicano;Masculino;105;105;0;0;0;0;0;1429;1373;0;56;56;0;0;0;0;100.0;96.1;100.0;96.1
-1215;Álvaro Jofré Cáceres;PNL;Partido Nacional Libertario;;105;105;0;0;0;0;0;1429;1373;0;56;56;0;0;0;0;100.0;96.1;100.0;96.1
-1190;Enrique Bassaletti Riess;IND;Independientes;Masculino;105;105;0;0;0;0;0;1429;1375;0;54;54;0;0;0;0;100.0;96.2;100.0;96.2
-1056;Emilia Nuyado Ancapichun;PS;Partido Socialista;Femenino;105;105;0;0;0;0;0;1429;1378;0;51;51;0;0;0;0;100.0;96.4;100.0;96.4
-1224;Cristian Mella Andaur;DC;Partido Demócrata Cristiano;Masculino;105;105;0;0;0;0;0;1429;1381;0;48;48;0;0;0;0;100.0;96.6;100.0;96.6
-1197;Carlos Chandía Alarcón;RN;Renovación Nacional;Masculino;105;105;0;0;0;0;0;1429;1388;0;41;41;0;0;0;0;100.0;97.1;100.0;97.1
-1201;Flor Contreras Vivallo;PDG;Partido de la Gente;Femenino;105;105;0;0;0;0;0;1429;1389;0;40;40;0;0;0;0;100.0;97.2;100.0;97.2
-1231;Ximena Naranjo Pinto;IND;Independientes;Femenino;105;105;0;0;0;0;0;1429;1399;0;30;30;0;0;0;0;100.0;97.9;100.0;97.9
-1209;Matías Fernández Hartwig;FA;Frente Amplio;Masculino;105;105;0;0;0;0;0;1429;1401;0;28;28;0;0;0;0;100.0;98.0;100.0;98.0
-1247;Javiera Rodríguez Pascual;PREP;Partido Republicano;;105;105;0;0;0;0;0;1429;1400;0;29;29;0;0;0;0;100.0;98.0;100.0;98.0
-1213;Irací Hassler Jacob;PC;Partido Comunista;Femenino;105;105;0;0;0;0;0;1429;1403;0;26;26;0;0;0;0;100.0;98.2;100.0;98.2
-1193;Patricio Briones Moller;PDG;Partido de la Gente;Masculino;105;105;0;0;0;0;0;1429;1404;0;25;25;0;0;0;0;100.0;98.3;100.0;98.3
-1253;Fernando Ugarte Tejeda;PREP;Partido Republicano;Masculino;105;105;0;0;0;0;0;1429;1407;0;22;22;0;0;0;0;100.0;98.5;100.0;98.5
-1218;José Antonio Kast Adriasola;PREP;Partido Republicano;Masculino;105;105;0;0;0;0;0;1429;1415;0;14;14;0;0;0;0;100.0;99.0;100.0;99.0
-1188;Marcos Barraza Gómez;PC;Partido Comunista;Masculino;105;105;0;0;0;0;0;1429;1416;0;13;13;0;0;0;0;100.0;99.1;100.0;99.1
+1107;María Francisca Bello Campos;FA;Frente Amplio;Femenino;107;3;104;104;0;0;0;1476;1;0;1475;3;1472;0;104;1472;2.8;0.1;;
+1148;Javiera Morales Alvarado;FA;Frente Amplio;Femenino;107;7;100;100;0;0;0;1476;104;0;1372;4;1368;0;100;1368;6.5;7.0;;96.3
+1153;Coca Ericka Ñanco Vásquez;FA;Frente Amplio;;107;34;73;72;0;0;1;1476;283;0;1193;30;1160;0;72;1160;31.8;19.2;97.1;89.6
+1021;Andrés Celis Montt;RN;Renovación Nacional;Masculino;107;61;46;38;0;4;4;1476;530;0;946;28;860;0;42;885;57.0;35.9;93.8;89.7
+1192;Lilian Betancurt Delgado;PDG;Partido de la Gente;Femenino;107;62;45;40;0;3;2;1476;863;0;613;220;333;0;43;375;57.9;58.5;96.9;78.4
+1012;Boris Barrera Moreno;PC;Partido Comunista;Masculino;107;69;38;15;0;19;4;1476;606;0;870;21;576;0;30;757;64.5;41.1;89.6;84.3
+1157;Marlene Pérez Cartes;IND;Independientes;Femenino;107;70;37;21;0;6;10;1476;616;0;860;114;445;0;27;576;65.4;41.7;87.5;68.4
+1117;Nathalie Castillo Rojas;PC;Partido Comunista;;107;83;24;13;0;5;6;1476;1149;0;327;82;85;0;18;123;77.6;77.8;93.3;84.9
+1039;Pamela Jiles Moreno;PDG;Partido de la Gente;Femenino;107;87;20;12;7;0;1;1476;639;0;837;158;495;141;19;636;81.3;43.3;98.9;76.1
+1152;Gloria Naveillan Arriagada;PNL;Partido Nacional Libertario;Femenino;107;87;20;7;0;11;2;1476;908;0;568;429;37;0;18;109;81.3;61.5;97.8;66.4
+1015;Jorge Brito Hasbún;FA;Frente Amplio;Masculino;107;87;20;15;4;1;0;1476;1225;0;251;83;134;26;20;168;81.3;83.0;100.0;93.7
+1074;Marisela Santibáñez Novoa;IND;Independientes;Femenino;103;86;17;4;0;9;4;1476;857;0;619;237;33;0;11;305;83.5;58.1;93.5;73.2
+872;Jaime Mulet Martínez;FRVS;Federación Regionalista Verde Social;Masculino;107;90;17;0;0;11;6;1476;820;0;656;298;0;0;8;46;84.1;55.6;90.9;57.3
+1009;Jorge Alessandri Vergara;UDI;Unión Demócrata Independiente;Masculino;107;93;14;0;7;7;0;1476;788;0;688;494;0;88;10;167;86.9;53.4;95.9;60.2
+1100;Cristián Araya Lerdo de Tejada;PREP;Partido Republicano;Masculino;107;93;14;0;7;6;1;1476;1219;0;257;66;0;98;10;125;86.9;82.6;95.9;90.2
+1236;Paula Olmos Contreras;PDG;Partido de la Gente;Femenino;107;93;14;4;2;8;0;1476;1253;0;223;103;49;12;14;120;86.9;84.9;100.0;92.4
+1212;Erich Grohs Marín;PNL;Partido Nacional Libertario;Masculino;107;94;13;5;0;8;0;1476;1118;0;358;227;66;0;13;131;87.9;75.7;100.0;83.1
+1240;Zandra Parisi Fernández;PDG;Partido de la Gente;Femenino;106;94;12;0;0;11;1;1476;1206;0;270;110;0;0;8;92;88.7;81.7;95.9;87.1
+1025;Catalina Del Real Mihovilovic;PREP;Partido Republicano;Femenino;107;95;12;0;0;11;1;1476;1250;0;226;105;0;0;7;57;88.8;84.7;95.0;88.1
+1086;Gonzalo Winter Etcheberry;FA;Frente Amplio;Masculino;107;96;11;0;5;5;1;1476;902;0;574;96;0;53;5;53;89.7;61.1;94.1;63.4
+1172;Stephan Schubert Rubio;PREP;Partido Republicano;Masculino;107;96;11;0;9;1;1;1476;1304;1;171;55;0;78;10;107;89.7;88.4;99.0;95.3
+1128;Ana María Gazmuri Vieira;PAH;Partido Acción Humanista;Femenino;107;96;11;0;0;11;0;1476;1325;0;151;52;0;0;4;36;89.7;89.8;93.2;92.0
+1102;Roberto Arroyo Muñoz;IND;Independientes;Masculino;107;97;10;7;0;3;0;1476;1247;0;229;128;53;0;7;53;90.7;84.5;97.0;87.6
+1176;Hotuiti Teao Drago;IND;Independientes;Masculino;107;97;10;0;0;9;1;1476;1262;0;214;113;0;0;9;92;90.7;85.5;99.0;91.2
+1077;Raúl Soto Mardones;PPD;Partido Por la Democracia;Masculino;107;98;9;0;4;5;0;1476;936;0;540;418;0;26;5;88;91.6;63.4;96.1;67.4
+1065;Guillermo Ramírez Diez;UDI;Unión Demócrata Independiente;Masculino;107;98;9;0;0;9;0;1476;1062;0;414;315;0;0;1;18;91.6;72.0;92.5;72.8
+1140;Daniel Lilayu Vivanco;UDI;Unión Demócrata Independiente;Masculino;107;98;9;0;0;9;0;1476;1170;0;306;169;0;0;9;137;91.6;79.3;100.0;87.4
+1175;Cristián Tapia Ramos;IND;Independientes;Masculino;107;98;9;0;1;6;2;1476;1208;0;268;178;0;15;7;82;91.6;81.8;98.0;86.7
+1234;Mario Olavarría Rodríguez;UDI;Unión Demócrata Independiente;Masculino;107;99;8;0;0;3;5;1476;1178;0;298;214;0;0;0;0;92.5;79.8;92.5;79.8
+1142;Daniel Manouchehri Lobos;PS;Partido Socialista;Masculino;107;99;8;0;0;8;0;1476;1193;0;283;238;0;0;0;0;92.5;80.8;92.5;80.8
+1131;Mauro González Villarroel;RN;Renovación Nacional;Masculino;107;99;8;0;2;6;0;1476;1201;20;255;189;0;16;5;33;92.5;82.5;97.1;84.4
+1183;Flor Weisse Novoa;UDI;Unión Demócrata Independiente;Femenino;107;99;8;0;8;0;0;1476;1273;0;203;155;0;48;8;48;92.5;86.2;100.0;89.1
+1252;Constanza Schonhaut Soto;FA;Frente Amplio;;107;99;8;4;0;1;3;1476;1295;0;181;45;47;0;4;47;92.5;87.7;96.1;90.6
+1180;Consuelo Veloso Ávila;FA;Frente Amplio;Femenino;107;99;8;0;2;4;2;1476;1298;0;178;116;0;21;6;53;92.5;87.9;98.0;91.2
+1216;Stephanie Jéldrez Ortiz;PREP;Partido Republicano;Femenino;107;99;8;3;0;4;1;1476;1332;0;144;91;38;0;7;50;92.5;90.2;99.0;93.4
+1211;Sofía González Cortés;PC;Partido Comunista;Femenino;107;99;8;0;4;3;1;1476;1410;0;66;8;0;26;7;50;92.5;95.5;99.0;98.9
+1143;Cristóbal Martínez Ramírez;UDI;Unión Demócrata Independiente;Masculino;107;100;7;0;0;7;0;1476;1196;0;280;236;0;0;1;9;93.5;81.0;94.3;81.5
+1116;Felipe Camaño Cárdenas;IND;Independientes;Masculino;107;100;7;4;0;2;1;1476;1239;0;237;164;41;0;6;53;93.5;83.9;99.0;87.1
+815;Sergio Bobadilla Muñoz;UDI;Unión Demócrata Independiente;Masculino;107;100;7;0;7;0;0;1476;1244;0;232;117;0;115;7;115;93.5;84.3;100.0;91.4
+1251;Macarena Santelices Cañas;IND;Independientes;Femenino;107;100;7;0;0;6;1;1476;1282;0;194;118;0;0;6;47;93.5;86.9;99.0;89.7
+1087;Gael Yeomans Araya;FA;Frente Amplio;Femenino;107;100;7;1;2;3;1;1476;1286;0;190;146;4;13;6;42;93.5;87.1;99.0;89.7
+1189;Jaime Bassa Mercado;FA;Frente Amplio;Masculino;107;100;7;5;0;1;1;1476;1337;0;139;79;48;0;6;55;93.5;90.6;99.0;94.1
+1250;Bernardo Salinas Maya;PC;Partido Comunista;Masculino;107;100;7;3;0;4;0;1476;1347;0;129;32;48;0;7;97;93.5;91.3;100.0;97.7
+1165;Agustín Romero Leiva;PREP;Partido Republicano;Masculino;107;100;7;0;0;7;0;1476;1351;0;125;87;0;0;3;12;93.5;91.5;96.2;92.3
+986;Marcela Hernando Pérez;PR;Partido Radical de Chile;Femenino;107;100;7;0;0;7;0;1476;1356;0;120;57;0;0;0;0;93.5;91.9;93.5;91.9
+1248;Felipe Ross Correa;PREP;Partido Republicano;Masculino;107;100;7;0;0;6;1;1476;1380;0;96;41;0;0;2;12;93.5;93.5;95.2;94.3
+1108;Juan Carlos Beltrán Silva;RN;Renovación Nacional;Masculino;107;100;7;1;0;5;1;1476;1386;0;90;50;2;0;6;39;93.5;93.9;99.0;96.5
+1044;Raúl Leiva Carvajal;PS;Partido Socialista;Masculino;107;101;6;0;2;3;1;1476;851;2;623;550;0;24;2;24;94.4;57.7;96.2;58.7
+1181;Nelson Venegas Salazar;PS;Partido Socialista;Masculino;107;101;6;0;2;3;1;1476;1027;0;449;366;0;47;5;80;94.4;69.6;99.0;73.6
+1225;Cristian Menchaca Pinochet;IND;Independientes;Masculino;107;101;6;6;0;0;0;1476;1065;0;411;318;93;0;6;93;94.4;72.2;100.0;77.0
+1207;Valentina Cáceres Monsálvez;IND;Independientes;Femenino;107;101;6;0;0;5;1;1476;1166;0;310;259;0;0;5;50;94.4;79.0;99.0;81.8
+1221;Benjamín Lorca Inzunza;PREP;Partido Republicano;Masculino;107;101;6;0;0;6;0;1476;1209;0;267;183;0;0;6;84;94.4;81.9;100.0;86.9
+1038;Marcos Ilabaca Cerda;PS;Partido Socialista;Masculino;107;101;6;0;5;1;0;1476;1259;0;217;150;0;53;5;53;94.4;85.3;99.0;88.5
+1219;Tomás Kast Sommerhoff;EVOP;Evolución Política;Masculino;107;101;6;0;0;6;0;1476;1264;7;205;147;0;0;6;58;94.4;86.0;100.0;89.6
+1105;Héctor Barría Angulo;DC;Partido Demócrata Cristiano;;107;101;6;0;0;5;1;1476;1273;0;203;143;0;0;5;52;94.4;86.2;99.0;89.4
+1061;Andrea Parra Sauterel;PPD;Partido Por la Democracia;Femenino;107;101;6;0;3;2;1;1476;1298;0;178;75;0;76;5;94;94.4;87.9;99.0;93.9
+1099;Jaime Araya Guerrero;IND;Independientes;;107;102;5;0;0;1;4;1476;959;0;517;467;0;0;1;9;95.3;65.0;96.2;65.4
+1062;Joanna Pérez Olea;DEM;Partido Demócratas Chile;Femenino;107;102;5;0;1;2;2;1476;1089;0;387;341;0;15;3;29;95.3;73.8;98.1;75.3
+1127;Lorena Fries Monleón;FA;Frente Amplio;Femenino;107;102;5;0;0;5;0;1476;1146;0;330;284;0;0;1;5;95.3;77.6;96.2;77.9
+1075;Diego Schalper Sepúlveda;RN;Renovación Nacional;Masculino;107;102;5;0;0;4;1;1476;1256;0;220;184;0;0;1;3;95.3;85.1;96.2;85.3
+1220;Leandro Kunstmann Collado;PREP;Partido Republicano;Masculino;107;102;5;3;0;2;0;1476;1295;0;181;52;111;0;5;129;95.3;87.7;100.0;96.1
+1114;Félix Bugueño Sotelo;FA;Frente Amplio;;107;102;5;0;0;4;1;1476;1329;0;147;112;0;0;4;32;95.3;90.0;99.0;92.0
+1254;Ignacio Urcullú Clèment-Lund;PREP;Partido Republicano;Masculino;107;102;5;0;4;1;0;1476;1395;0;81;28;0;26;5;53;95.3;94.5;100.0;98.0
+1082;Cristóbal Urruticoechea Ríos;PNL;Partido Nacional Libertario;Masculino;107;103;4;0;0;3;1;1476;832;0;644;626;0;0;3;15;96.3;56.4;99.0;56.9
+1178;Héctor Ulloa Aguilera;IND;Independientes;Masculino;107;103;4;0;0;4;0;1476;1153;0;323;298;0;0;4;25;96.3;78.1;100.0;79.5
+1073;Juan Santana Castillo;PS;Partido Socialista;Masculino;107;103;4;0;0;1;3;1476;1173;0;303;272;0;0;1;9;96.3;79.5;97.2;80.0
+843;René Manuel García García;RN;Renovación Nacional;Masculino;107;103;4;0;4;0;0;1476;1190;2;284;262;0;22;4;22;96.3;80.7;100.0;82.0
+1261;Daniel Valenzuela Salazar;IND;Independientes;Masculino;107;103;4;1;2;1;0;1476;1295;0;181;133;15;27;4;48;96.3;87.7;100.0;90.7
+1217;Pier Karlezi Hazleby;PNL;Partido Nacional Libertario;Masculino;107;103;4;0;0;4;0;1476;1304;0;172;130;0;0;0;0;96.3;88.3;96.3;88.3
+1146;José Carlos Meza Pereira;PREP;Partido Republicano;Masculino;107;103;4;4;0;0;0;1476;1342;0;134;103;31;0;4;31;96.3;90.9;100.0;92.9
+1256;Tatiana Urrutia Herrera;FA;Frente Amplio;;107;103;4;0;0;4;0;1476;1346;0;130;89;0;0;4;41;96.3;91.2;100.0;93.8
+1259;Juan Marcelo Valenzuela Henríquez;PDG;Partido de la Gente;Masculino;107;103;4;0;2;2;0;1476;1350;0;126;93;0;17;3;28;96.3;91.5;99.0;93.2
+1241;Patricio Pinilla Valencia;DC;Partido Demócrata Cristiano;Masculino;107;103;4;0;1;3;0;1476;1350;3;123;92;0;5;4;31;96.3;91.6;100.0;93.6
+1264;Fernando Zamorano Peralta;PPD;Partido Por la Democracia;Masculino;107;103;4;0;0;4;0;1476;1353;0;123;93;0;0;4;30;96.3;91.7;100.0;93.6
+1170;Luis Sánchez Ossa;PREP;Partido Republicano;Masculino;107;103;4;0;4;0;0;1476;1367;0;109;47;0;62;4;62;96.3;92.6;100.0;96.7
+1243;Tamara Ramírez Ramírez;PDG;Partido de la Gente;Femenino;107;103;4;3;0;1;0;1476;1378;0;98;75;10;0;4;23;96.3;93.4;100.0;94.8
+1244;Claudia Reyes Larenas;PREP;Partido Republicano;Femenino;107;103;4;4;0;0;0;1476;1384;0;92;51;41;0;4;41;96.3;93.8;100.0;96.4
+1204;Francisco Crisóstomo Llanos;PS;Partido Socialista;Masculino;107;103;4;0;2;0;2;1476;1393;0;83;40;0;21;2;21;96.3;94.4;98.1;95.7
+1245;Alejandro Riquelme Ducci;PREP;Partido Republicano;Masculino;107;103;4;0;2;1;1;1476;1411;5;60;20;0;27;3;31;96.3;95.9;99.0;98.0
+1238;Álvaro Ortiz Vera;DC;Partido Demócrata Cristiano;Masculino;107;103;4;0;4;0;0;1476;1417;0;59;25;0;34;4;34;96.3;96.0;100.0;98.3
+1205;Carlos Cuadrado Prats;PPD;Partido Por la Democracia;Masculino;107;104;3;0;3;0;0;1476;1221;0;255;215;0;40;3;40;97.2;82.7;100.0;85.0
+1249;Omar Sabat Guzmán;IND;Independientes;Masculino;107;104;3;0;0;3;0;1476;1295;0;181;154;0;0;3;27;97.2;87.7;100.0;89.4
+1223;Hans Marowski Cuevas;PNL;Partido Nacional Libertario;;107;104;3;0;1;1;1;1476;1332;0;144;106;0;22;2;33;97.2;90.2;99.0;92.3
+1239;Fabián Ossandón Briceño;PDG;Partido de la Gente;Masculino;107;104;3;0;0;3;0;1476;1359;0;117;85;0;0;3;32;97.2;92.1;100.0;94.1
+1104;Chiara Barchiesi Chávez;PREP;Partido Republicano;Femenino;107;104;3;0;0;3;0;1476;1363;0;113;81;0;0;3;32;97.2;92.3;100.0;94.4
+1226;José Montalva Feuerhake;IND;Independientes;Masculino;107;104;3;0;0;3;0;1476;1362;0;114;104;0;0;0;0;97.2;92.3;97.2;92.3
+1150;Benjamín Moreno Bascur;PREP;Partido Republicano;Masculino;107;104;3;0;1;2;0;1476;1410;0;66;34;0;14;3;32;97.2;95.5;100.0;97.6
+915;Germán Verdugo Soto;PNL;Partido Nacional Libertario;Masculino;107;104;3;0;1;1;1;1476;1417;0;59;21;0;16;2;38;97.2;96.0;99.0;98.5
+1242;Rodrigo Ramírez Parra;IND;Independientes;Masculino;107;104;3;0;2;1;0;1476;1428;0;48;35;0;4;3;13;97.2;96.7;100.0;97.6
+803;René Alinco Bustos;IND;Independientes;Masculino;107;105;2;0;0;2;0;1476;1116;0;360;342;0;0;2;18;98.1;75.6;100.0;76.5
+1054;Francesca Muñoz González;PCCH;Partido Cristiano de Chile;Femenino;107;105;2;0;0;2;0;1476;1204;0;272;255;0;0;2;17;98.1;81.6;100.0;82.5
+1159;Lorena Pizarro Sierra;PC;Partido Comunista;Femenino;107;105;2;0;0;1;1;1476;1217;0;259;251;0;0;1;5;98.1;82.5;99.1;82.7
+1110;Carlos Bianchi Chelech;IND;Independientes;Masculino;107;105;2;0;0;2;0;1476;1262;0;214;203;0;0;2;11;98.1;85.5;100.0;86.1
+1141;Luis Malla Valenzuela;PL;Partido Liberal de Chile;Masculino;107;105;2;0;0;2;0;1476;1297;0;179;156;0;0;2;23;98.1;87.9;100.0;89.3
+1208;Jorge Díaz Ibarra;DC;Partido Demócrata Cristiano;Masculino;107;105;2;0;0;2;0;1476;1343;0;133;106;0;0;2;27;98.1;91.0;100.0;92.7
+1060;Luis Pardo Sáinz;RN;Renovación Nacional;Masculino;107;105;2;0;0;2;0;1476;1348;0;128;122;0;0;2;6;98.1;91.3;100.0;91.7
+1059;Ximena Ossandón Irarrázabal;RN;Renovación Nacional;Femenino;107;105;2;0;0;2;0;1476;1354;7;115;103;0;0;2;12;98.1;92.2;100.0;92.9
+1257;Alejandra Valdebenito Torres;UDI;Unión Demócrata Independiente;Femenino;107;105;2;0;0;2;0;1476;1367;0;109;91;0;0;2;18;98.1;92.6;100.0;93.8
+1222;Andrea Macías Palma;PS;Partido Socialista;Femenino;107;105;2;0;0;2;0;1476;1375;0;101;83;0;0;2;18;98.1;93.2;100.0;94.3
+1171;Emilia Schneider Videla;FA;Frente Amplio;Femenino;107;105;2;0;0;1;1;1476;1382;0;94;86;0;0;1;5;98.1;93.6;99.1;93.9
+1191;Valentina Becerra Peña;PREP;Partido Republicano;Femenino;107;105;2;0;0;2;0;1476;1372;20;84;68;0;0;2;16;98.1;94.2;100.0;95.3
+1227;Claudia Mora Vega;RN;Renovación Nacional;Femenino;107;105;2;0;0;2;0;1476;1391;0;85;75;0;0;2;10;98.1;94.2;100.0;94.9
+1186;Ignacio Achurra Díaz;FA;Frente Amplio;;107;105;2;2;0;0;0;1476;1404;0;72;51;21;0;2;21;98.1;95.1;100.0;96.5
+1263;Sebastián Zamora Soto;IND;Independientes;;107;105;2;0;1;1;0;1476;1405;0;71;36;0;22;2;35;98.1;95.2;100.0;97.5
+1200;Cristian Contreras Radovic;PDG;Partido de la Gente;Masculino;107;105;2;0;0;0;2;1476;1450;0;26;17;0;0;0;0;98.1;98.2;98.1;98.2
+1013;Alejandro Bernales Maldonado;PL;Partido Liberal de Chile;Masculino;107;106;1;0;0;1;0;1476;1110;0;366;357;0;0;1;9;99.1;75.2;100.0;75.7
+1214;Constanza Hube Portus;UDI;Unión Demócrata Independiente;Femenino;107;106;1;0;0;1;0;1476;1120;0;356;352;0;0;1;4;99.1;75.9;100.0;76.1
+1017;Álvaro Carter Fernández;PREP;Partido Republicano;Masculino;107;106;1;0;1;0;0;1476;1120;8;348;326;0;22;1;22;99.1;76.3;100.0;77.5
+1028;Eduardo Durán Salinas;RN;Renovación Nacional;Masculino;107;106;1;0;0;1;0;1476;1187;0;289;287;0;0;1;2;99.1;80.4;100.0;80.5
+1235;Javier Olivares Avendaño;PDG;Partido de la Gente;Masculino;107;106;1;0;0;1;0;1476;1271;0;205;194;0;0;1;11;99.1;86.1;100.0;86.8
+1132;Jorge Guzmán Zepeda;EVOP;Evolución Política;Masculino;107;106;1;0;0;0;1;1476;1306;0;170;163;0;0;0;0;99.1;88.5;99.1;88.5
+1174;Marco Antonio Sulantay Olivares;UDI;Unión Demócrata Independiente;Masculino;107;106;1;0;0;1;0;1476;1310;0;166;157;0;0;1;9;99.1;88.8;100.0;89.3
+1246;José Antonio Rivas Villalobos;PS;Partido Socialista;Masculino;107;106;1;0;0;1;0;1476;1316;0;160;160;0;0;1;0;99.1;89.2;100.0;89.2
+1133;Juan Irarrázaval Rossel;PREP;Partido Republicano;Masculino;107;106;1;0;0;1;0;1476;1359;0;117;114;0;0;1;3;99.1;92.1;100.0;92.3
+1182;Sebastián Videla Castillo;IND;Independientes;Masculino;107;106;1;0;0;0;1;1476;1385;0;91;77;0;0;0;0;99.1;93.8;99.1;93.8
+1230;Alex Nahuelquin Nahuelquin;PDG;Partido de la Gente;Masculino;107;106;1;0;0;1;0;1476;1398;0;78;72;0;0;1;6;99.1;94.7;100.0;95.1
+1232;Cristian Neira Martínez;PREP;Partido Republicano;Masculino;107;106;1;0;0;0;1;1476;1398;0;78;69;0;0;0;0;99.1;94.7;99.1;94.7
+1203;Sebastián Cristoffanini Jaraquemada;PREP;Partido Republicano;Masculino;107;106;1;0;0;1;0;1476;1403;0;73;70;0;0;1;3;99.1;95.1;100.0;95.2
+1197;Carlos Chandía Alarcón;RN;Renovación Nacional;Masculino;107;106;1;0;1;0;0;1476;1419;0;57;41;0;16;1;16;99.1;96.1;100.0;97.2
+1195;Carlos Carvajal Gallardo;IND;Independientes;Masculino;107;106;1;0;0;0;1;1476;1426;0;50;45;0;0;0;0;99.1;96.6;99.1;96.6
+1258;Guillermo Valdés Carmona;PDG;Partido de la Gente;Masculino;107;106;1;0;0;0;1;1476;1427;0;49;40;0;0;0;0;99.1;96.7;99.1;96.7
+1262;Diego Vergara Rodríguez;PREP;Partido Republicano;Masculino;107;106;1;0;0;1;0;1476;1429;0;47;39;0;0;1;8;99.1;96.8;100.0;97.3
+1173;Daniela Serrano Salazar;PC;Partido Comunista;Femenino;107;106;1;0;0;1;0;1476;1454;0;22;21;0;0;1;1;99.1;98.5;100.0;98.6
+1255;Eileen Urqueta Rojas;PDG;Partido de la Gente;Femenino;107;106;1;0;0;1;0;1476;1457;0;19;14;0;0;1;5;99.1;98.7;100.0;99.0
+1194;Daniel Bustos Leal;PREP;Partido Republicano;Masculino;107;107;0;0;0;0;0;1476;1129;0;347;347;0;0;0;0;100.0;76.5;100.0;76.5
+1233;Ricardo Neumann Bertín;UDI;Unión Demócrata Independiente;Masculino;107;107;0;0;0;0;0;1476;1221;0;255;255;0;0;0;0;100.0;82.7;100.0;82.7
+1260;César Valenzuela Maass;PS;Partido Socialista;Masculino;107;107;0;0;0;0;0;1476;1308;0;168;168;0;0;0;0;100.0;88.6;100.0;88.6
+1166;Natalia Romero Talguia;IND;Independientes;;107;107;0;0;0;0;0;1476;1329;0;147;147;0;0;0;0;100.0;90.0;100.0;90.0
+1237;Francisco Orrego Gutiérrez;RN;Renovación Nacional;Masculino;107;107;0;0;0;0;0;1476;1349;0;127;127;0;0;0;0;100.0;91.4;100.0;91.4
+1119;Sara Concha Smith;PCCH;Partido Cristiano de Chile;Femenino;107;107;0;0;0;0;0;1476;1370;0;106;106;0;0;0;0;100.0;92.8;100.0;92.8
+1122;Luis Alberto Cuello Peña y Lillo;PC;Partido Comunista;Masculino;107;107;0;0;0;0;0;1476;1372;0;104;104;0;0;0;0;100.0;93.0;100.0;93.0
+1177;Carolina Tello Rojas;FA;Frente Amplio;Femenino;107;107;0;0;0;0;0;1476;1385;0;91;91;0;0;0;0;100.0;93.8;100.0;93.8
+1184;Roberto Celedón Fernández;IND;Independientes;Masculino;107;107;0;0;0;0;0;1476;1387;0;89;89;0;0;0;0;100.0;94.0;100.0;94.0
+1202;Eduardo Cretton Rebolledo;UDI;Unión Demócrata Independiente;Masculino;107;107;0;0;0;0;0;1476;1390;0;86;86;0;0;0;0;100.0;94.2;100.0;94.2
+1229;Javier Muñoz Riquelme;DC;Partido Demócrata Cristiano;Masculino;107;107;0;0;0;0;0;1476;1391;11;74;74;0;0;0;0;100.0;94.9;100.0;94.9
+1190;Enrique Bassaletti Riess;IND;Independientes;Masculino;107;107;0;0;0;0;0;1476;1407;0;69;69;0;0;0;0;100.0;95.3;100.0;95.3
+1199;Jaime Coloma Álamos;UDI;Unión Demócrata Independiente;Masculino;107;107;0;0;0;0;0;1476;1407;0;69;69;0;0;0;0;100.0;95.3;100.0;95.3
+1228;Paulina Muñoz Minte;PNL;Partido Nacional Libertario;Femenino;107;107;0;0;0;0;0;1476;1410;0;66;66;0;0;0;0;100.0;95.5;100.0;95.5
+1196;Priscilla Castillo Gerli;DC;Partido Demócrata Cristiano;Femenino;107;107;0;0;0;0;0;1476;1411;1;64;64;0;0;0;0;100.0;95.7;100.0;95.7
+1210;Gustavo Gatica Villarroel;IND;Independientes;Masculino;107;107;0;0;0;0;0;1476;1412;0;64;64;0;0;0;0;100.0;95.7;100.0;95.7
+1198;Paz Charpentier Rajcevich;PREP;Partido Republicano;Femenino;107;107;0;0;0;0;0;1476;1415;0;61;61;0;0;0;0;100.0;95.9;100.0;95.9
+1206;Carolina Cucumides Calderón;IND;Independientes;Femenino;107;107;0;0;0;0;0;1476;1416;0;60;60;0;0;0;0;100.0;95.9;100.0;95.9
+1215;Álvaro Jofré Cáceres;PNL;Partido Nacional Libertario;;107;107;0;0;0;0;0;1476;1416;0;60;60;0;0;0;0;100.0;95.9;100.0;95.9
+1187;Carlo Arqueros Pizarro;PREP;Partido Republicano;Masculino;107;107;0;0;0;0;0;1476;1418;0;58;58;0;0;0;0;100.0;96.1;100.0;96.1
+1056;Emilia Nuyado Ancapichun;PS;Partido Socialista;Femenino;107;107;0;0;0;0;0;1476;1425;0;51;51;0;0;0;0;100.0;96.5;100.0;96.5
+1224;Cristian Mella Andaur;DC;Partido Demócrata Cristiano;Masculino;107;107;0;0;0;0;0;1476;1425;0;51;51;0;0;0;0;100.0;96.5;100.0;96.5
+1201;Flor Contreras Vivallo;PDG;Partido de la Gente;Femenino;107;107;0;0;0;0;0;1476;1436;0;40;40;0;0;0;0;100.0;97.3;100.0;97.3
+1209;Matías Fernández Hartwig;FA;Frente Amplio;Masculino;107;107;0;0;0;0;0;1476;1447;0;29;29;0;0;0;0;100.0;98.0;100.0;98.0
+1231;Ximena Naranjo Pinto;IND;Independientes;Femenino;107;107;0;0;0;0;0;1476;1446;0;30;30;0;0;0;0;100.0;98.0;100.0;98.0
+1247;Javiera Rodríguez Pascual;PREP;Partido Republicano;;107;107;0;0;0;0;0;1476;1447;0;29;29;0;0;0;0;100.0;98.0;100.0;98.0
+1213;Irací Hassler Jacob;PC;Partido Comunista;Femenino;107;107;0;0;0;0;0;1476;1448;0;28;28;0;0;0;0;100.0;98.1;100.0;98.1
+1193;Patricio Briones Moller;PDG;Partido de la Gente;Masculino;107;107;0;0;0;0;0;1476;1449;0;27;27;0;0;0;0;100.0;98.2;100.0;98.2
+1253;Fernando Ugarte Tejeda;PREP;Partido Republicano;Masculino;107;107;0;0;0;0;0;1476;1452;0;24;24;0;0;0;0;100.0;98.4;100.0;98.4
+1188;Marcos Barraza Gómez;PC;Partido Comunista;Masculino;107;107;0;0;0;0;0;1476;1463;0;13;13;0;0;0;0;100.0;99.1;100.0;99.1
+1218;José Antonio Kast Adriasola;PREP;Partido Republicano;Masculino;107;107;0;0;0;0;0;1476;1462;0;14;14;0;0;0;0;100.0;99.1;100.0;99.1
