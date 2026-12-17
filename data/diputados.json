@@ -1,6 +1,6 @@
 {
  "resumen": {
-  "actualizado": "2026-12-16T19:46",
+  "actualizado": "2026-12-17T16:13",
   "periodo": "2026-2030",
   "sesiones": 108,
   "votaciones": 1656,
@@ -9177,9 +9177,9 @@
    "pct_votaciones_ajustado": 60.2,
    "motivos": {
     "Permiso especial Comités Parlamentarios": 4,
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3,
     "Misión oficial con aviso de salida del país (Art. 37)": 3,
     "Actividad oficial con el Presidente de la República (Art. 9)": 3,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3,
     "Gestión encomendada por la Corporación (Art. 42)": 1,
     "Impedimento grave (Art. 42)": 1
    },
@@ -9892,8 +9892,8 @@
    "pct_votaciones_ajustado": 90.1,
    "motivos": {
     "Misión oficial con aviso de salida del país (Art. 37)": 7,
-    "Permiso especial Comités Parlamentarios": 3,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3,
+    "Permiso especial Comités Parlamentarios": 3
    },
    "periodos": [
     {
@@ -14043,10 +14043,10 @@
    "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 95.4,
    "motivos": {
-    "Actividad oficial con el Presidente de la República (Art. 9)": 4,
     "Misión oficial con aviso de salida del país (Art. 37)": 4,
-    "Actividad propia de la labor parlamentaria (Art. 42)": 1,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
+    "Actividad oficial con el Presidente de la República (Art. 9)": 4,
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1,
+    "Actividad propia de la labor parlamentaria (Art. 42)": 1
    },
    "periodos": [
     {
@@ -16810,8 +16810,8 @@
    "pct_asistencia_ajustada": 96.1,
    "pct_votaciones_ajustado": 67.9,
    "motivos": {
-    "Permiso especial Comités Parlamentarios": 4,
     "Misión oficial con aviso de salida del país (Art. 37)": 4,
+    "Permiso especial Comités Parlamentarios": 4,
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
    },
    "periodos": [
@@ -18866,8 +18866,8 @@
    "pct_votaciones_ajustado": 86.8,
    "motivos": {
     "Impedimento grave (Art. 42)": 5,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1,
-    "Gestión encomendada por la Corporación (Art. 42)": 1
+    "Gestión encomendada por la Corporación (Art. 42)": 1,
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
    },
    "periodos": [
     {
@@ -23009,9 +23009,9 @@
    "pct_asistencia_ajustada": 98.0,
    "pct_votaciones_ajustado": 91.3,
    "motivos": {
-    "Misión oficial con aviso de salida del país (Art. 37)": 2,
+    "Impedimento grave (Art. 42)": 2,
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 2,
-    "Impedimento grave (Art. 42)": 2
+    "Misión oficial con aviso de salida del país (Art. 37)": 2
    },
    "periodos": [
     {
@@ -25777,8 +25777,8 @@
    "pct_asistencia_ajustada": 96.2,
    "pct_votaciones_ajustado": 58.7,
    "motivos": {
-    "Permiso especial Comités Parlamentarios": 3,
-    "Misión oficial con aviso de salida del país (Art. 37)": 3
+    "Misión oficial con aviso de salida del país (Art. 37)": 3,
+    "Permiso especial Comités Parlamentarios": 3
    },
    "periodos": [
     {
@@ -26474,8 +26474,8 @@
    "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 73.6,
    "motivos": {
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3,
-    "Misión oficial con aviso de salida del país (Art. 37)": 3
+    "Misión oficial con aviso de salida del país (Art. 37)": 3,
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3
    },
    "periodos": [
     {
@@ -56749,8 +56749,8 @@
    "pct_asistencia_ajustada": 99.1,
    "pct_votaciones_ajustado": 92.1,
    "motivos": {
-    "Actividad propia de la labor parlamentaria (Art. 42)": 1,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1,
+    "Actividad propia de la labor parlamentaria (Art. 42)": 1
    },
    "periodos": [
     {
@@ -60172,8 +60172,8 @@
    "pct_asistencia_ajustada": 99.1,
    "pct_votaciones_ajustado": 98.6,
    "motivos": {
-    "Impedimento grave (Art. 42)": 1,
-    "Actividad oficial con el Presidente de la República (Art. 9)": 1
+    "Actividad oficial con el Presidente de la República (Art. 9)": 1,
+    "Impedimento grave (Art. 42)": 1
    },
    "periodos": [
     {
@@ -64957,8 +64957,8 @@
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 92.8,
    "motivos": {
-    "Impedimento grave (Art. 42)": 1,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1,
+    "Impedimento grave (Art. 42)": 1
    },
    "periodos": [],
    "historial": [
@@ -65639,8 +65639,8 @@
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 91.8,
    "motivos": {
-    "Impedimento grave (Art. 42)": 1,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1,
+    "Impedimento grave (Art. 42)": 1
    },
    "periodos": [],
    "historial": [
@@ -71096,8 +71096,8 @@
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 97.5,
    "motivos": {
-    "Actividad propia de la labor parlamentaria (Art. 42)": 1,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1,
+    "Actividad propia de la labor parlamentaria (Art. 42)": 1
    },
    "periodos": [
     {
