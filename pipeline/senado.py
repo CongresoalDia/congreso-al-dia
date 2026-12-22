@@ -7,6 +7,7 @@ data/raw/senado/ y no se vuelve a pedir, salvo lo de la última semana.
 
 Uso: python pipeline/senado.py   (después de calcular.py y medios.py; requiere Pillow)
 """
+import atexit
 import io
 import json
 import re
@@ -43,7 +44,13 @@ CODIGO_ESTADO = {"asiste": "a", "licencia": "l", "trabajo": "t", "justificada": 
 OPCION = {"SI": "a", "NO": "c", "ABS": "b", "ABSTENCION": "b", "PAREO": "p"}  # p = pareo (acuerdo de no votar)
 
 
+_navegador = None  # ventana de Edge, solo si senado.cl pide verificar que hay una persona (ver navegador.py)
+
+
 def pedir(url, intentos=5):
+    global _navegador
+    if _navegador:
+        return _navegador.pedir(url)
     req = urllib.request.Request(url, headers=UA)
     for i in range(intentos):
         try:
@@ -51,6 +58,14 @@ def pedir(url, intentos=5):
                 datos = r.read()
             time.sleep(.3)
             return datos
+        except urllib.error.HTTPError as e:
+            if e.code != 403:
+                raise
+            print("senado.cl pide verificación (403): se abre Edge para que una persona la marque.", flush=True)
+            from navegador import Navegador
+            _navegador = Navegador()
+            atexit.register(_navegador.cerrar)
+            return _navegador.pedir(url)
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             if i == intentos - 1:
                 raise
@@ -102,7 +117,7 @@ def titulo_boletin(boletin):
     try:
         raiz = ET.fromstring(pedir(TRAMITACION + numero))
         return (raiz.findtext(".//titulo") or "").strip() or None
-    except (ET.ParseError, urllib.error.URLError):
+    except (ET.ParseError, urllib.error.URLError, ConnectionError):
         return None
 
 
@@ -182,11 +197,14 @@ def main():
                 if p["PARLID"] in posicion:
                     letras[posicion[p["PARLID"]]] = OPCION.get(clave.upper(), "n")
         sid = v["ID_SESION"]
-        fecha = iso(v["FECHA_VOTACION"])
-        # La API fecha algunas votaciones días después de su sesión (p. ej. 30 de la sesión del 19-may salen
-        # del 26 al 29-may, sin sesiones esos días); el orden de los ID y la hora calzan con la sesión: se usa su fecha.
-        if sid in sesiones and abs((date.fromisoformat(fecha) - date.fromisoformat(iso(sesiones[sid]["FECHA"]))).days) > 1:
-            desfase.append((vid, fecha, iso(sesiones[sid]["FECHA"])))
+        # FECHA_VOTACION es cuando la votación se cargó en la API (el 17 y 18-dic cargaron ~400 de oct-dic de una vez);
+        # HORA ("19/11/2026 18:25") es cuándo se votó y siempre calza con su sesión (o el día siguiente si la sesión
+        # pasó la medianoche). La votación queda con la fecha de su sesión, como la asistencia, y la hora de HORA.
+        cuando = v.get("HORA") or v["FECHA_VOTACION"]
+        fecha, hora = iso(cuando), cuando[11:16]
+        if sid in sesiones:
+            if abs((date.fromisoformat(fecha) - date.fromisoformat(iso(sesiones[sid]["FECHA"]))).days) > 1:
+                desfase.append((vid, fecha, iso(sesiones[sid]["FECHA"])))
             fecha = iso(sesiones[sid]["FECHA"])
         for pid in ids:  # quienes no aparecen en ninguna lista y estaban en la sesión: no votaron
             k = posicion[pid]
@@ -213,14 +231,14 @@ def main():
         codigo = (v.get("BOLETIN") or "").strip()
         boletin = codigo if re.fullmatch(r"\d+-\d+", codigo) else None  # "S 2.716" y similares son asuntos del Senado
         votaciones.append({
-            "id": vid, "fecha": f"{fecha}T{v['FECHA_VOTACION'][11:16]}",
+            "id": vid, "fecha": f"{fecha}T{hora}",
             "tipo": "Proyecto de Ley" if boletin else "Otros",
             "asunto": f"Asunto del Senado {codigo}" if codigo and not boletin else "Votación en Sala", "boletin": boletin,
             "materia": None, "articulo": tema or None, "tramite": None, "etapa": None, "quorum": v.get("QUORUM"),
             "resultado": None, "si": v["SI"], "no": v["NO"], "abst": v["ABS"], "disp": v.get("PAREO", 0),
             "votos": "".join(letras),
         })
-    votaciones.sort(key=lambda x: (x["fecha"], x["id"]), reverse=True)
+    votaciones.sort(key=lambda x: (x["fecha"][:10], x["id"]), reverse=True)  # después de medianoche sigue su sesión
 
     # Títulos de los proyectos votados
     titulos = en_cache("titulos.json", lambda: {})

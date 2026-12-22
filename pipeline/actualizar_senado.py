@@ -4,6 +4,9 @@ La API del Senado responde 403 a los servidores de GitHub Actions, así que esta
 (por ejemplo, con el Programador de tareas de Windows): trae lo último, corre senado.py y sube web/senado/
 si cambió algo. La Cámara y el presupuesto se actualizan solos en GitHub Actions.
 
+Si senado.cl muestra su verificación de Cloudflare, senado.py abre una ventana de Edge y espera (hasta 30 minutos)
+a que una persona marque la casilla; por eso la tarea debe correr con la sesión iniciada y alguien frente al PC.
+
 Uso: python pipeline/actualizar_senado.py
 """
 import subprocess

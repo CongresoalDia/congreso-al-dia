@@ -401,6 +401,18 @@ def main():
     for d in diputados.values():
         d.pop("en_lista", None)
 
+    # Ex diputados: la lista de asistencia trae a todos (también a los ausentes), así que quien estuvo antes y no
+    # aparece en la última dejó la Cámara (reemplazo, renuncia). La lista del período no trae fecha de término.
+    # Si salieran muchos de golpe sería una lista rara de la Cámara, y no se marca a nadie.
+    ultima_lista = sesiones[-1][2] if sesiones else {}
+    salieron = [did for did in activos if did not in ultima_lista]
+    if len(salieron) > 5:
+        alertas.append(f"{len(salieron)} diputados no aparecen en la última lista de asistencia (sesión {sesiones[-1][3]}): "
+                       "no se marcan como ex diputados")
+        salieron = []
+    for did in salieron:
+        print(f"Ex diputado: {diputados[did]['nombre']} ({did}), última sesión {max(h['fecha'] for h in reg[did]['historial'])}")
+
     filas = []
     for did, r in reg.items():
         if did not in diputados or not r["sesiones"]:
@@ -408,6 +420,7 @@ def main():
         r["historial"].sort(key=lambda h: (h["fecha"], h["sesion"]))
         filas.append({
             **diputados[did],
+            "ex_hasta": r["historial"][-1]["fecha"] if did in salieron else None,
             **{k: v for k, v in r.items() if k not in ("motivos", "historial")},
             "pct_asistencia": pct(r["asiste"], r["sesiones"]),
             "pct_votaciones": pct(r["vota"], r["votaciones"] - r["dispensado"]),

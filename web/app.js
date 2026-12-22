@@ -789,6 +789,9 @@ function pintarLista() {
           aria-label="Asistió a ${d.asiste} de ${d.sesiones} sesiones"></div>
       </a>`).join("")
     : `<p class="vacio">No hay resultados para esa búsqueda.</p>`;
+  const ex = DATOS.todos.filter((d) => d.ex_hasta);
+  if (ex.length) $("#lista").insertAdjacentHTML("beforeend", `<p class="nota-ex">También estuvieron en este período:
+    ${ex.map((d) => `<a href="${P}/d/${d.id}">${esc(d.nombre)}</a> (hasta el ${fecha(d.ex_hasta)})`).join(", ")}.</p>`);
 }
 
 function comparacion(valor, promedio) {
@@ -800,7 +803,7 @@ function comparacion(valor, promedio) {
 }
 
 function vistaDiputado(id) {
-  const d = DATOS.diputados.find((x) => x.id === id);
+  const d = DATOS.todos.find((x) => x.id === id);
   if (!d) {
     $("#app").innerHTML = `<p class="vacio">No encontramos a esa ${CAMARA.singular}. <a href="${P}/">Volver al listado</a></p>`;
     return;
@@ -847,6 +850,8 @@ function vistaDiputado(id) {
         <h1>${esc(d.nombre)}</h1>
         <p>${d.partido ? `<span class="partido grande ${colorPartido(d.partido) ? "con-color" : ""}"${estiloPartido(d.partido)}>${logoPartido(d.partido)}${esc(d.partido_nombre)}</span>` : "<span>Sin partido</span>"}<span>· Período ${esc(r.periodo)} ·</span>
           <a href="${CAMARA.ficha(d)}" rel="noopener" target="_blank">Ficha en ${CAMARA.sitio}</a></p>
+        ${d.ex_hasta ? `<p class="aviso-ex">Ya no está en ${CAMARA.la}: su última sesión fue el ${fecha(d.ex_hasta, { day: "numeric", month: "long", year: "numeric" })}.
+          Sus cifras llegan hasta esa fecha y no entran en los rankings.</p>` : ""}
       </div>
     </header>
 
@@ -1067,7 +1072,7 @@ function vistaVotacion(id) {
     const proyecto = v.boletin && VOTACIONES.proyectos[v.boletin];
     const porOpcion = { a: [], c: [], b: [], n: [], d: [], p: [] };
     const porPartido = {};
-    DATOS.diputados.forEach((d) => {
+    DATOS.todos.forEach((d) => {
       const op = v.votos[VOTACIONES.indice[d.id]];
       if (!op || op === "-") return;
       porOpcion[op].push(d);
@@ -1452,6 +1457,9 @@ async function cargarCamara(camara) {
   CAMARA = camara;
   P = camara.prefijo;
   DATOS = datos;
+  // Quienes dejaron la cámara (ex_hasta) no entran en rankings ni promedios, pero su ficha y sus votos siguen
+  DATOS.todos = datos.diputados;
+  DATOS.diputados = datos.diputados.filter((d) => !d.ex_hasta);
   MEDIOS = medios || { diputados: {}, partidos: {} };
   VOTACIONES = null;
   cargaVotaciones = null;
