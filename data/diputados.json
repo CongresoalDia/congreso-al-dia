@@ -1,12 +1,12 @@
 {
  "resumen": {
-  "actualizado": "2026-12-22T06:56",
+  "actualizado": "2026-12-22T17:22",
   "periodo": "2026-2030",
   "sesiones": 110,
-  "votaciones": 1678,
+  "votaciones": 1696,
   "promedio_asistencia": 92.7,
   "promedio_votaciones": 84.9,
-  "promedio_asistencia_ajustada": 98.6,
+  "promedio_asistencia_ajustada": 98.7,
   "promedio_votaciones_ajustado": 89.3,
   "fuente": "https://opendata.camara.cl"
  },
@@ -3713,25 +3713,25 @@
    "sesiones": 110,
    "asiste": 69,
    "inasistencias": 41,
-   "falta_licencia": 18,
+   "falta_licencia": 19,
    "falta_trabajo": 0,
    "falta_justificada": 19,
-   "falta_sin_justificar": 4,
+   "falta_sin_justificar": 3,
    "votaciones": 1517,
    "vota": 606,
    "dispensado": 0,
    "no_vota": 911,
    "no_vota_presente": 21,
-   "no_vota_licencia": 619,
+   "no_vota_licencia": 635,
    "no_vota_trabajo": 0,
-   "falta_excusada": 33,
-   "no_vota_excusado": 800,
+   "falta_excusada": 34,
+   "no_vota_excusado": 816,
    "pct_asistencia": 62.7,
    "pct_votaciones": 39.9,
-   "pct_asistencia_ajustada": 89.6,
-   "pct_votaciones_ajustado": 84.5,
+   "pct_asistencia_ajustada": 90.8,
+   "pct_votaciones_ajustado": 86.4,
    "motivos": {
-    "Licencia médica (Art. 42)": 18,
+    "Licencia médica (Art. 42)": 19,
     "Impedimento grave (Art. 42)": 15,
     "Permiso especial Comités Parlamentarios": 4
    },
@@ -3754,7 +3754,7 @@
      "estado": "licencia",
      "desde": "2026-12-15",
      "hasta": "2026-12-21",
-     "sesiones": 3,
+     "sesiones": 4,
      "motivo": "Licencia médica (Art. 42)"
     }
    ],
@@ -4398,8 +4398,8 @@
     {
      "fecha": "2026-12-15",
      "sesion": 4864,
-     "estado": "sin_justificar",
-     "motivo": null
+     "estado": "licencia",
+     "motivo": "Licencia médica (Art. 42)"
     },
     {
      "fecha": "2026-12-15",
@@ -8731,8 +8731,8 @@
    "inasistencias": 17,
    "falta_licencia": 4,
    "falta_trabajo": 0,
-   "falta_justificada": 10,
-   "falta_sin_justificar": 3,
+   "falta_justificada": 9,
+   "falta_sin_justificar": 4,
    "votaciones": 1517,
    "vota": 897,
    "dispensado": 0,
@@ -8749,7 +8749,7 @@
    "motivos": {
     "Impedimento grave (Art. 42)": 7,
     "Licencia médica (Art. 42)": 4,
-    "Permiso especial Comités Parlamentarios": 3
+    "Permiso especial Comités Parlamentarios": 2
    },
    "periodos": [
     {
@@ -9275,8 +9275,8 @@
     {
      "fecha": "2026-11-02",
      "sesion": 4846,
-     "estado": "justificada",
-     "motivo": "Permiso especial Comités Parlamentarios"
+     "estado": "sin_justificar",
+     "motivo": null
     },
     {
      "fecha": "2026-11-03",
@@ -9438,8 +9438,8 @@
     "Permiso especial Comités Parlamentarios": 4,
     "Misión oficial con aviso de salida del país (Art. 37)": 3,
     "Actividad oficial con el Presidente de la República (Art. 9)": 3,
-    "Impedimento grave (Art. 42)": 1,
-    "Gestión encomendada por la Corporación (Art. 42)": 1
+    "Gestión encomendada por la Corporación (Art. 42)": 1,
+    "Impedimento grave (Art. 42)": 1
    },
    "periodos": [
     {
@@ -11601,8 +11601,8 @@
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 83.5,
    "motivos": {
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 5,
     "Licencia médica (Art. 42)": 5,
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 5,
     "Impedimento grave (Art. 42)": 3
    },
    "periodos": [
@@ -13697,8 +13697,8 @@
    "pct_asistencia_ajustada": 94.3,
    "pct_votaciones_ajustado": 64.4,
    "motivos": {
-    "Misión oficial con aviso de salida del país (Art. 37)": 5,
-    "Permiso especial Comités Parlamentarios": 5
+    "Permiso especial Comités Parlamentarios": 5,
+    "Misión oficial con aviso de salida del país (Art. 37)": 5
    },
    "periodos": [
     {
@@ -14402,8 +14402,8 @@
    "motivos": {
     "Misión oficial con aviso de salida del país (Art. 37)": 4,
     "Actividad oficial con el Presidente de la República (Art. 9)": 4,
-    "Actividad propia de la labor parlamentaria (Art. 42)": 1,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1,
+    "Actividad propia de la labor parlamentaria (Art. 42)": 1
    },
    "periodos": [
     {
@@ -16508,8 +16508,8 @@
    "inasistencias": 10,
    "falta_licencia": 0,
    "falta_trabajo": 0,
-   "falta_justificada": 8,
-   "falta_sin_justificar": 2,
+   "falta_justificada": 9,
+   "falta_sin_justificar": 1,
    "votaciones": 1517,
    "vota": 1303,
    "dispensado": 0,
@@ -16517,15 +16517,15 @@
    "no_vota_presente": 113,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
-   "falta_excusada": 8,
-   "no_vota_excusado": 81,
+   "falta_excusada": 9,
+   "no_vota_excusado": 92,
    "pct_asistencia": 90.9,
    "pct_votaciones": 85.9,
-   "pct_asistencia_ajustada": 98.0,
-   "pct_votaciones_ajustado": 90.7,
+   "pct_asistencia_ajustada": 99.0,
+   "pct_votaciones_ajustado": 91.4,
    "motivos": {
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 5,
-    "Impedimento grave (Art. 42)": 3
+    "Impedimento grave (Art. 42)": 4
    },
    "periodos": [],
    "historial": [
@@ -17114,8 +17114,8 @@
     {
      "fecha": "2026-11-17",
      "sesion": 4855,
-     "estado": "sin_justificar",
-     "motivo": null
+     "estado": "justificada",
+     "motivo": "Impedimento grave (Art. 42)"
     },
     {
      "fecha": "2026-11-18",
@@ -18613,8 +18613,8 @@
    "pct_asistencia_ajustada": 96.2,
    "pct_votaciones_ajustado": 68.4,
    "motivos": {
-    "Permiso especial Comités Parlamentarios": 4,
     "Misión oficial con aviso de salida del país (Art. 37)": 4,
+    "Permiso especial Comités Parlamentarios": 4,
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
    },
    "periodos": [
@@ -20699,8 +20699,8 @@
    "inasistencias": 9,
    "falta_licencia": 4,
    "falta_trabajo": 0,
-   "falta_justificada": 1,
-   "falta_sin_justificar": 4,
+   "falta_justificada": 2,
+   "falta_sin_justificar": 3,
    "votaciones": 1517,
    "vota": 1314,
    "dispensado": 0,
@@ -20708,15 +20708,16 @@
    "no_vota_presente": 45,
    "no_vota_licencia": 47,
    "no_vota_trabajo": 0,
-   "falta_excusada": 4,
-   "no_vota_excusado": 47,
+   "falta_excusada": 5,
+   "no_vota_excusado": 69,
    "pct_asistencia": 91.8,
    "pct_votaciones": 86.6,
-   "pct_asistencia_ajustada": 95.3,
-   "pct_votaciones_ajustado": 89.4,
+   "pct_asistencia_ajustada": 96.2,
+   "pct_votaciones_ajustado": 90.7,
    "motivos": {
     "Licencia médica (Art. 42)": 4,
-    "Permiso especial Comités Parlamentarios": 1
+    "Permiso especial Comités Parlamentarios": 1,
+    "Impedimento grave (Art. 42)": 1
    },
    "periodos": [
     {
@@ -21399,8 +21400,8 @@
     {
      "fecha": "2026-12-21",
      "sesion": 4867,
-     "estado": "sin_justificar",
-     "motivo": null
+     "estado": "justificada",
+     "motivo": "Impedimento grave (Art. 42)"
     }
    ]
   },
@@ -26325,8 +26326,8 @@
    "pct_asistencia_ajustada": 98.1,
    "pct_votaciones_ajustado": 91.5,
    "motivos": {
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 2,
     "Impedimento grave (Art. 42)": 2,
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 2,
     "Misión oficial con aviso de salida del país (Art. 37)": 2
    },
    "periodos": [
@@ -28435,8 +28436,8 @@
    "pct_asistencia_ajustada": 96.3,
    "pct_votaciones_ajustado": 59.3,
    "motivos": {
-    "Permiso especial Comités Parlamentarios": 3,
-    "Misión oficial con aviso de salida del país (Art. 37)": 3
+    "Misión oficial con aviso de salida del país (Art. 37)": 3,
+    "Permiso especial Comités Parlamentarios": 3
    },
    "periodos": [
     {
@@ -43149,8 +43150,8 @@
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 90.9,
    "motivos": {
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 2,
     "Actividad propia de la labor parlamentaria (Art. 42)": 2,
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 2,
     "Licencia médica (Art. 42)": 1
    },
    "periodos": [
@@ -59278,8 +59279,8 @@
    "pct_asistencia_ajustada": 99.1,
    "pct_votaciones_ajustado": 92.2,
    "motivos": {
-    "Actividad propia de la labor parlamentaria (Art. 42)": 1,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1,
+    "Actividad propia de la labor parlamentaria (Art. 42)": 1
    },
    "periodos": [
     {
@@ -64154,8 +64155,8 @@
    "pct_asistencia_ajustada": 99.1,
    "pct_votaciones_ajustado": 98.6,
    "motivos": {
-    "Impedimento grave (Art. 42)": 1,
-    "Actividad oficial con el Presidente de la República (Art. 9)": 1
+    "Actividad oficial con el Presidente de la República (Art. 9)": 1,
+    "Impedimento grave (Art. 42)": 1
    },
    "periodos": [
     {
@@ -68337,8 +68338,8 @@
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 91.9,
    "motivos": {
-    "Impedimento grave (Art. 42)": 1,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1,
+    "Impedimento grave (Art. 42)": 1
    },
    "periodos": [],
    "historial": [
@@ -73204,8 +73205,8 @@
    "pct_asistencia_ajustada": 100.0,
    "pct_votaciones_ajustado": 97.6,
    "motivos": {
-    "Actividad propia de la labor parlamentaria (Art. 42)": 1,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1,
+    "Actividad propia de la labor parlamentaria (Art. 42)": 1
    },
    "periodos": [
     {
@@ -79457,8 +79458,8 @@
    "inasistencias": 1,
    "falta_licencia": 0,
    "falta_trabajo": 0,
-   "falta_justificada": 0,
-   "falta_sin_justificar": 1,
+   "falta_justificada": 1,
+   "falta_sin_justificar": 0,
    "votaciones": 1517,
    "vota": 1312,
    "dispensado": 0,
@@ -79466,13 +79467,15 @@
    "no_vota_presente": 194,
    "no_vota_licencia": 0,
    "no_vota_trabajo": 0,
-   "falta_excusada": 0,
-   "no_vota_excusado": 0,
+   "falta_excusada": 1,
+   "no_vota_excusado": 11,
    "pct_asistencia": 99.1,
    "pct_votaciones": 86.5,
-   "pct_asistencia_ajustada": 99.1,
-   "pct_votaciones_ajustado": 86.5,
-   "motivos": {},
+   "pct_asistencia_ajustada": 100.0,
+   "pct_votaciones_ajustado": 87.1,
+   "motivos": {
+    "Impedimento grave (Art. 42)": 1
+   },
    "periodos": [],
    "historial": [
     {
@@ -80060,8 +80063,8 @@
     {
      "fecha": "2026-11-17",
      "sesion": 4855,
-     "estado": "sin_justificar",
-     "motivo": null
+     "estado": "justificada",
+     "motivo": "Impedimento grave (Art. 42)"
     },
     {
      "fecha": "2026-11-18",
