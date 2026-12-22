@@ -574,7 +574,9 @@ function vistaInicio() {
 
   $("#app").innerHTML = `
     <section class="hero">
-      <span class="etiqueta-hero"><span class="vivo"></span>Período ${esc(r.periodo)} · actualizado ${fecha(r.actualizado.slice(0, 10))}</span>
+      ${(Date.now() - new Date(r.actualizado)) / 864e5 > 3
+        ? `<span class="etiqueta-hero atrasado" title="La fuente oficial no está respondiendo a la actualización automática">Datos al ${fecha(r.actualizado.slice(0, 10))} · la fuente oficial no está entregando datos nuevos</span>`
+        : `<span class="etiqueta-hero"><span class="vivo"></span>Período ${esc(r.periodo)} · actualizado ${fecha(r.actualizado.slice(0, 10))}</span>`}
       ${selectorCamara()}
       <h1>${CAMARA.titulo}, <em>sesión a sesión</em></h1>
       <p class="bajada">Asistencia y votaciones de cada ${CAMARA.singular.replace(" o ", " y ")} de Chile, con los datos oficiales ${CAMARA.de}.</p>

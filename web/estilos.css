@@ -257,6 +257,7 @@ body.interior .paisaje::after { height: 30%; }
   border-radius: 999px;
   margin-bottom: 22px;
 }
+.etiqueta-hero.atrasado { background: #fff4d6; color: #6b4a00; border-color: #e8c66a; max-width: 100%; white-space: normal; text-align: center; text-shadow: none !important; }
 .etiqueta-hero .vivo { width: 7px; height: 7px; border-radius: 50%; background: var(--rojo-chile); box-shadow: 0 0 0 3px rgba(213, 43, 30, .2); }
 .hero h1 {
   font-size: clamp(2.6rem, 7.5vw, 5.2rem);

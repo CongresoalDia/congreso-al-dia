@@ -156,7 +156,11 @@ def main():
     datos = json.loads((WEB / "datos.json").read_text(encoding="utf-8"))
     medios = {"diputados": {}, "partidos": {}}
 
-    bcn = fotos_bcn()
+    try:
+        bcn = fotos_bcn()
+    except Exception as e:  # noqa: BLE001 - la BCN a veces responde 404 a GitHub Actions: se conservan las fotos que ya hay
+        print("Aviso: la BCN no respondió, se mantienen las fotos actuales:", e)
+        bcn = {}
     nuevas = 0
     for d in datos["diputados"]:
         clave = str(d["id"])

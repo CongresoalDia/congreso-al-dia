@@ -67,6 +67,15 @@ def cargar_diputados():
 
 MAX_CAMBIOS = 3  # más cambios de identidad en una actualización no son correcciones: la fuente entregó datos rotos
 normal = lambda s: unicodedata.normalize("NFD", s or "").encode("ascii", "ignore").decode().casefold().split()
+apellidos = lambda s: normal(s)[-2:]  # la Cámara a veces agrega el segundo nombre: la persona se reconoce por los apellidos
+MINUSCULAS = {"de", "del", "la", "las", "los", "y", "van", "von", "da"}
+
+
+def bonito(nombre):
+    """Las fuentes a veces escriben en MAYÚSCULAS: 'MARÍA DE LA LUZ ROJAS' -> 'María de la Luz Rojas'."""
+    if not nombre.isupper():
+        return nombre
+    return " ".join(p.lower() if k and p.lower() in MINUSCULAS else p.capitalize() for k, p in enumerate(nombre.split()))
 
 
 def proteger_identidades(diputados, activos):
@@ -85,19 +94,26 @@ def proteger_identidades(diputados, activos):
         alertas.append(f"La lista de diputados de la Cámara no trae a {len(fuera)} de los {len(activos)} diputados con "
                        "asistencia (¿lista de otro período?).")
 
-    nombres = [i for i in conocidos if normal(diputados[i]["nombre"]) != normal(ref[i]["nombre"])]
+    # Desde dic-2026 la Cámara agrega el segundo nombre y escribe en MAYÚSCULAS: mismos apellidos = misma persona,
+    # y se conserva la escritura publicada
+    nombres = [i for i in conocidos if apellidos(diputados[i]["nombre"]) != apellidos(ref[i]["nombre"])]
     for i in conocidos:
         if i not in nombres:
-            diputados[i]["nombre"] = ref[i]["nombre"]  # mismo nombre: se conserva la escritura publicada (no MAYÚSCULAS)
+            diputados[i]["nombre"] = bonito(ref[i]["nombre"])
     if len(nombres) > MAX_CAMBIOS:
         for i in nombres:
-            diputados[i]["nombre"], diputados[i]["sexo"] = ref[i]["nombre"], ref[i].get("sexo", diputados[i]["sexo"])
+            diputados[i]["nombre"], diputados[i]["sexo"] = bonito(ref[i]["nombre"]), ref[i].get("sexo", diputados[i]["sexo"])
         ejemplos = "; ".join(f"{i}: {ref[i]['nombre']}" for i in nombres[:3])
         alertas.append(f"La Cámara entregó {len(nombres)} nombres distintos para los mismos diputados ({ejemplos}...); "
                        "se mantienen los publicados.")
     else:
         for i in nombres:
             print(f"Aviso: el diputado {i} cambió de nombre: {ref[i]['nombre']} -> {diputados[i]['nombre']}")
+            diputados[i]["nombre"] = bonito(diputados[i]["nombre"])
+    for i in activos:
+        if i not in ref:  # diputado nuevo (reemplazo): nombre de la fuente, sin MAYÚSCULAS
+            print(f"Aviso: diputado nuevo {i}: {diputados[i]['nombre']}")
+            diputados[i]["nombre"] = bonito(diputados[i]["nombre"])
 
     sin_partido = [i for i in conocidos if not diputados[i]["partido"] and ref[i].get("partido")]
     cambio_partido = [i for i in conocidos if diputados[i]["partido"] and diputados[i]["partido"] != ref[i].get("partido")]

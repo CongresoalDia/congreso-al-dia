@@ -82,16 +82,19 @@ es_gasto = lambda f: int(f["Subtítulo"]) >= 21  # 05-15 son ingresos
 
 def main():
     hoy = date.today()
-    anio = hoy.year
-    # Último mes publicado (la DIPRES publica con un mes o más de desfase)
+    # Último mes publicado (la DIPRES publica con un mes o más de desfase). En enero y febrero aún no hay datos del año
+    # nuevo: se sigue mostrando el año anterior hasta que aparezcan
     ley, n_mes = None, 0
-    for m in range(hoy.month, 0, -1):
-        ley = csv_capitulo("ley", MESES[m - 1], anio)
-        if ley and csv_capitulo("ejecucion", MESES[m - 1], anio):
-            n_mes = m
+    for anio, desde in ((hoy.year, hoy.month), (hoy.year - 1, 12)):
+        for m in range(desde, 0, -1):
+            ley = csv_capitulo("ley", MESES[m - 1], anio)
+            if ley and csv_capitulo("ejecucion", MESES[m - 1], anio):
+                n_mes = m
+                break
+        if n_mes:
             break
     if not n_mes:
-        raise SystemExit(f"No hay datos de la DIPRES para {anio}")
+        raise SystemExit(f"No hay datos de la DIPRES para {hoy.year} ni {hoy.year - 1}")
     mes = MESES[n_mes - 1]
     print(f"Presupuesto {anio}, datos a {mes}")
 
