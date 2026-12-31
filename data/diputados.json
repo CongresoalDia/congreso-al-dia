@@ -1,6 +1,6 @@
 {
  "resumen": {
-  "actualizado": "2026-12-30T22:46",
+  "actualizado": "2026-12-31T17:40",
   "periodo": "2026-2030",
   "sesiones": 113,
   "votaciones": 1715,
@@ -8289,8 +8289,8 @@
     "Permiso especial Comités Parlamentarios": 4,
     "Misión oficial con aviso de salida del país (Art. 37)": 3,
     "Actividad oficial con el Presidente de la República (Art. 9)": 3,
-    "Gestión encomendada por la Corporación (Art. 42)": 1,
-    "Impedimento grave (Art. 42)": 1
+    "Impedimento grave (Art. 42)": 1,
+    "Gestión encomendada por la Corporación (Art. 42)": 1
    },
    "periodos": [
     {
@@ -10450,8 +10450,8 @@
    "pct_asistencia_ajustada": 98.0,
    "pct_votaciones_ajustado": 82.9,
    "motivos": {
-    "Licencia médica (Art. 42)": 5,
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 5,
+    "Licencia médica (Art. 42)": 5,
     "Impedimento grave (Art. 42)": 3
    },
    "periodos": [
@@ -11180,8 +11180,8 @@
    "pct_votaciones_ajustado": 90.5,
    "motivos": {
     "Misión oficial con aviso de salida del país (Art. 37)": 7,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3,
     "Permiso especial Comités Parlamentarios": 3,
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3,
     "Gestión encomendada por la Corporación (Art. 42)": 1
    },
    "periodos": [
@@ -11919,8 +11919,8 @@
     "Impedimento grave (Art. 42)": 5,
     "Licencia médica (Art. 42)": 4,
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3,
-    "Actividad propia de la labor parlamentaria (Art. 42)": 1,
-    "Actividad oficial con el Presidente de la República (Art. 9)": 1
+    "Actividad oficial con el Presidente de la República (Art. 9)": 1,
+    "Actividad propia de la labor parlamentaria (Art. 42)": 1
    },
    "periodos": [
     {
@@ -20550,8 +20550,8 @@
    "pct_asistencia_ajustada": 99.0,
    "pct_votaciones_ajustado": 74.2,
    "motivos": {
-    "Misión oficial con aviso de salida del país (Art. 37)": 4,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 4
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 4,
+    "Misión oficial con aviso de salida del país (Art. 37)": 4
    },
    "periodos": [
     {
@@ -21984,8 +21984,8 @@
    "pct_votaciones_ajustado": 86.9,
    "motivos": {
     "Impedimento grave (Art. 42)": 5,
-    "Gestión encomendada por la Corporación (Art. 42)": 1,
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 1,
+    "Gestión encomendada por la Corporación (Art. 42)": 1
    },
    "periodos": [
     {
@@ -22706,8 +22706,8 @@
    "pct_votaciones_ajustado": 90.9,
    "motivos": {
     "Licencia médica (Art. 42)": 4,
-    "Permiso especial Comités Parlamentarios": 1,
-    "Impedimento grave (Art. 42)": 1
+    "Impedimento grave (Art. 42)": 1,
+    "Permiso especial Comités Parlamentarios": 1
    },
    "periodos": [
     {
@@ -26290,8 +26290,8 @@
    "pct_asistencia_ajustada": 97.2,
    "pct_votaciones_ajustado": 84.9,
    "motivos": {
-    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3,
     "Acuerdo de Comités Parlamentarios": 3,
+    "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 3,
     "Actividad oficial con el Presidente de la República (Art. 9)": 2
    },
    "periodos": [
@@ -27739,9 +27739,9 @@
    "pct_asistencia_ajustada": 98.1,
    "pct_votaciones_ajustado": 91.6,
    "motivos": {
-    "Impedimento grave (Art. 42)": 2,
+    "Misión oficial con aviso de salida del país (Art. 37)": 2,
     "Permiso por motivos particulares sin goce de Dieta (Art. 42)": 2,
-    "Misión oficial con aviso de salida del país (Art. 37)": 2
+    "Impedimento grave (Art. 42)": 2
    },
    "periodos": [
     {
@@ -29182,8 +29182,8 @@
    "pct_asistencia_ajustada": 96.4,
    "pct_votaciones_ajustado": 59.9,
    "motivos": {
-    "Misión oficial con aviso de salida del país (Art. 37)": 3,
-    "Permiso especial Comités Parlamentarios": 3
+    "Permiso especial Comités Parlamentarios": 3,
+    "Misión oficial con aviso de salida del país (Art. 37)": 3
    },
    "periodos": [
     {
